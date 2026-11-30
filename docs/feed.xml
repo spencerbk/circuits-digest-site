@@ -5,8 +5,104 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>An open-source 3D-printed split-flap display</title>
+      <link>https://blog.adafruit.com/2026/11/30/an-open-source-3d-printed-split-flap-display/</link>
+      <description>ivan-marchand has released OpenFlaps on GitHub. It’s an open-source split-flap display that’s mostly 3D printed. A Raspberry Pi Pico W runs it. Each character module has its own stepper motor. The motor turns a wheel of 45 printed flaps. A limit switch tells the module where the wheel is. The Pico W serves a web […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-a1384bf1cca517b2</guid>
+      <pubDate>Mon, 30 Nov 2026 14:43:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Porting Rockbox to an undocumented $9 Aliexpress ‘YP3’ MP3 player</title>
+      <link>https://blog.adafruit.com/2026/11/30/porting-rockbox-to-an-undocumented-9-aliexpress-yp3-mp3-player/</link>
+      <description>Rockbox is a custom firmware for MP3 players and iPods. Jayden Milne has ported it to an unbranded $9 AliExpress player called the YP3. Claude, running as a coding agent, did almost all of the work. The writeup is on jayd.ml. The player has 512 KiB of SRAM. That’s less than any earlier Rockbox target. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-edfb67cf0144c570</guid>
+      <pubDate>Mon, 30 Nov 2026 14:35:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>The first open source silicon meetup in Shenzhen</title>
+      <link>https://blog.adafruit.com/2026/11/30/the-first-open-source-silicon-meetup-in-shenzhen/</link>
+      <description>Stephan Bökelmann writes about the first Shenzhen Open Source Silicon Meetup, SZOSS. It was held at the Chaihuo Maker Space. About 60 people came for an afternoon of talks about open chip design tools. Bökelmann co-founded Outerfab, the company that organized it. Four talks were recorded. Bökelmann’s own talk was called “From bare die to […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-e57bbd1c03faeeae</guid>
+      <pubDate>Mon, 30 Nov 2026 14:26:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>A new approach to Raspberry Pi OS releases</title>
+      <link>https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/</link>
+      <description>Keeping Raspberry Pi OS images up to date with the latest security fixes. Every day. The post A new approach to Raspberry Pi OS releases appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-0755356fa9b14290</guid>
+      <pubDate>Mon, 30 Nov 2026 14:12:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>EdelWorks' USBload-S Keeps Your Power Banks Ticking Even on Low Loads — And Blocks Juice-Jacking</title>
+      <link>https://www.hackster.io/news/edelworks-usbload-s-keeps-your-power-banks-ticking-even-on-low-loads-and-blocks-juice-jacking-ff89ff6c3d59</link>
+      <description>Two-in-one gadget offers a configurable intermittent load to stop power banks going to sleep, while also disconnecting USB data lines.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-aa607bb04176433a</guid>
+      <pubDate>Mon, 30 Nov 2026 12:42:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rotating String Instrument</title>
+      <link>https://hackaday.com/2026/11/30/rotating-string-instrument/</link>
+      <description>What do you get when you cross a bicycle wheel with a harp? If you’re lucky, something like [Keizo Ishibashi]’s new, as-yet-unnamed rotating stringed instrument, which you can hear in action …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-6f1e990baf9d39c5</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0</title>
+      <link>https://www.cnx-software.com/2026/11/30/sbc-os-releases-armbian-26-11-dietpi-v10-9-and-plaid-pi-plus-7-0/</link>
+      <description>SBC vendor images are not always up to the task, but there are projects like Armbian, DietPi, or even board-specific images like Plaid Pi Plus that can provide a better experience. The most popular option is probably Armbian, which provides Debian- and Ubuntu-based images for a wide range of boards, and the Armbian 26.11 release was out on November 25. That said, I’ve also seen the lightweight, Debian-based DietPi project used in a range of projects, with the latest version 10.9 released on November 21, 2026, and if you own an Orange Pi 5 Plus, the audio-focused Plaid Pi Plus 7.0 desktop image might be worth a look. Armbian 26.11 release Armbian is released every quarter. The latest Armbian 26.11 release focuses on three main topics: a kernel CVE backporting program, a new first-run experience, and board and bootloader modernization across the Rockchip, Sunxi, and Qualcomm families. Armbian 26.11 highlights: [...] The post SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0 appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-1f2587ffa5a6680f</guid>
+      <pubDate>Mon, 30 Nov 2026 07:49:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>EEVblog 1788 – AI put in a PCB Spark Gap, will it work?</title>
+      <link>https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/</link>
+      <description>Answering a question from X, will this PCB Spark Gap put in by Fable AI actually do anything? https://x.com/Michaelskywal/status/2126349958160732327 00:00 – Question , will this PCB Spark Gap put in by Fable AI actually do anything? 04:49 – What does a PCB Spark Gap do? 06:25 – Rule of thumb spark gap formula 08:07 – …</description>
+      <category>eevblog</category>
+      <guid isPermaLink="false">circuits-15402d8d9237ce29</guid>
+      <pubDate>Mon, 30 Nov 2026 06:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>EEVblog 1787 – Top 5 Jellybean Diodes</title>
+      <link>https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/</link>
+      <description>Dave’s Top 5 Jellybean Diodes 00:00 – The Top 5 Jelly Bean Diodes 01:19 – What is a Jellybean component? 04:53 – The 1N4148 / 1N914 Signal diode 16:03 – BAT54 Dual Schottky signal diode 24:52 – Beware of non-industry standard prefixes and suffixes 25:50 – BAV99 Dual PN diode 29:02 – 1N400x Power PN …</description>
+      <category>eevblog</category>
+      <guid isPermaLink="false">circuits-55a61f5ef44f7316</guid>
+      <pubDate>Mon, 30 Nov 2026 06:05:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>EEVblog 1786 – OWON ADS3500A 500MHz Oscilloscope TEARDOWN</title>
+      <link>https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/</link>
+      <description>Teardown of the OWON ADS3500A 12 bit 500MHz android based oscilloscope. https://en.owon.com.cn/productsdetail/ads3000a-series-12-bits-multifunction-digital-oscilloscope.html 00:00 – OWON ADS3500A 12 bit 500MHz android based oscilloscope 01:02 – Is it secretly recording your lab conversations? 03:36 – Teardown 04:36 – Bodge! 08:27 – Thermal analysis 09:38 – WTF, thermal pads going NOWHERE? 13:07 – Talking Dave head PCB analysis …</description>
+      <category>eevblog</category>
+      <guid isPermaLink="false">circuits-55ac12c9719f2b0e</guid>
+      <pubDate>Mon, 30 Nov 2026 06:02:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP-IDF User Guide for ESP32-P4, SDK v5.4.5</title>
+      <link>https://www.espressif.com/en/node/11693</link>
+      <description>Language English ESP32-P4The ESP-IDF Programming Guide provides an extensive overview of official development framework by Espressif for its SoCs, enabling the creation of robust and efficient embedded applications. It covers everything from setting up the development environment to advanced features like network protocols, security, and peripheral drivers, offering developers the tools they need for seamless integration and development.v5.4.5Monday, November 30, 2026https://docs.espressif.com/projects/esp-idf/en/v5.4.5/esp32p4/index.htmlSend add/update notification to subscribers: Product type: SoCsDocument Type: GuideDoc Status: Show</description>
+      <category>espressif</category>
+      <guid isPermaLink="false">circuits-5e8903086e7c9690</guid>
+      <pubDate>Mon, 30 Nov 2026 04:19:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP-IDF User Guide for ESP32-H2, SDK v5.4.5</title>
+      <link>https://www.espressif.com/en/node/11689</link>
+      <description>Language English ESP32-H2The ESP-IDF Programming Guide provides an extensive overview of official development framework by Espressif for its SoCs, enabling the creation of robust and efficient embedded applications. It covers everything from setting up the development environment to advanced features like network protocols, security, and peripheral drivers, offering developers the tools they need for seamless integration and development.v5.4.5Monday, November 30, 2026https://docs.espressif.com/projects/esp-idf/en/v5.4.5/esp32h2/index.htmlSend add/update notification to subscribers: Product type: SoCsDocument Type: GuideDoc Status: Show</description>
+      <category>espressif</category>
+      <guid isPermaLink="false">circuits-1c679a40fbbc84e8</guid>
+      <pubDate>Mon, 30 Nov 2026 04:17:29 +0000</pubDate>
+    </item>
     <item>
       <title>3D Printed Pocket Watch For People With Big Pockets</title>
       <link>https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/</link>
@@ -710,102 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-46de2b4950c1cd61</guid>
       <pubDate>Wed, 18 Nov 2026 14:35:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>datasette-maplibre is a new geospatial plugin for Datasette</title>
-      <link>https://blog.adafruit.com/2026/11/18/datasette-maplibre-is-a-new-geospatial-plugin-for-datasette/</link>
-      <description>Simon Willison has released datasette-maplibre 0.1a0 on his blog, the first new geospatial plugin for Datasette in a while. It pairs the MapLibre GL library with OpenFreeMap, the free vector map server run by Zsolt Ero, and combines what the datasette-cluster-map and datasette-leaflet-geojson plugins do: clustered latitude and longitude points plus GeoJSON shapes, drawn on […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-c2adc21d035fb3a5</guid>
-      <pubDate>Wed, 18 Nov 2026 14:25:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>InMachines Launches its "100% Open" Desktop-Scale Picolla CNC Mill Into Crowdfunding</title>
-      <link>https://www.hackster.io/news/inmachines-launches-its-100-open-desktop-scale-picolla-cnc-mill-into-crowdfunding-f19ab8a74d76</link>
-      <description>Fully open mill comes with the choice of open or enclosed variants and up to a 200W brushless spindle motor.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-8dfbfba29b78646e</guid>
-      <pubDate>Wed, 18 Nov 2026 12:12:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Web-based breadboard simulator lets you build circuits, fix errors, and monitor designs with a built-in oscilloscope</title>
-      <link>https://www.cnx-software.com/2026/11/18/web-based-breadboard-simulator-lets-you-build-circuits-fix-errors-and-monitor-designs-with-a-built-in-oscilloscope/</link>
-      <description>Dev Kapadia’s de:volt is a breadboard simulator that runs in your browser. You can place parts and wires on a breadboard, and the circuit runs live the whole time as you build it. The project aims to be as close as a real breadboard would be. It reports errors and warnings, and you can monitor pins with its built-in oscilloscope and/or multimeter. For instance, an LED with no resistor burns out, a weak battery sags under load, a motor pulls current, and a 555 on the 4-channel scope shows its timing capacitor charging and discharging. de:volt highlights: Build circuits on a virtual breadboard using the 105 parts available from the interface: resistors, capacitors, diodes, transistors, LEDs, 555 timers, 74-series and CD4000 logic, EEPROMs, motor drivers, sensors, and more. Four Arduino, BBC micro:bit, and RP2040 MCU boards are also available, and you can write and run MicroPython code from the web [...] The post Web-based breadboard simulator lets you build circuits, fix errors, and monitor designs with a built-in oscilloscope appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-91d697f43dafc6f2</guid>
-      <pubDate>Wed, 18 Nov 2026 08:04:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>artport: A History of Internet Art</title>
-      <link>https://blog.adafruit.com/2026/11/17/artport-a-history-of-internet-art/</link>
-      <description>artport: A History of Internet Art collage via the Whitney Museum of American Art artport: A History of Internet Art explores how artists have used the internet as both a site and a medium for artistic production. The exhibit will be on view from November 21, 2026 through Mar 28, 2027 at the Whitney Museum […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-c4edc632f234b794</guid>
-      <pubDate>Tue, 17 Nov 2026 21:00:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>ICYMI: The Python on Microcontrollers Newsletter: CircuitPython 11.0.0-alpha.3 Released, Remembering Tim Peters, Python 3.16 Alpha 2 and More!</title>
-      <link>https://blog.adafruit.com/2026/11/17/icymi-the-python-on-microcontrollers-newsletter-circuitpython-11-0-0-alpha-3-released-remembering-tim-peters-python-3-16-alpha-2-and-more/</link>
-      <description>If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,340 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best way to keep […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-6507d9e98452e171</guid>
-      <pubDate>Tue, 17 Nov 2026 14:30:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rockchip's RK3668 SoC Gets a Downgrade, as Arm's Cortex-A730, -A530 Cores Remain Unavailable</title>
-      <link>https://www.hackster.io/news/rockchip-s-rk3668-soc-gets-a-downgrade-as-arm-s-cortex-a730-a530-cores-remain-unavailable-3be0fe48f801</link>
-      <description>10-core chip is now an eight-core model using Arm's last-generation Cortex-A725 and -A520 cores.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-800106f36e92cb50</guid>
-      <pubDate>Tue, 17 Nov 2026 12:15:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Newer Rigol Scopes Get a Custom Linux Firmware</title>
-      <link>https://hackaday.com/2026/11/17/newer-rigol-scopes-get-a-custom-linux-firmware/</link>
-      <description>Electronics test equipment is a topic near and dear to many Hackaday readers. The average reader of this article is most likely within 50 feet of a multimeter, and it …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-ff2f82a24759e4c9</guid>
-      <pubDate>Tue, 17 Nov 2026 12:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Researchers Unveil the $450 3D Bioprinter, Built Using a Low-Cost FFF 3D Printer and Syringes</title>
-      <link>https://www.hackster.io/news/researchers-unveil-the-450-3d-bioprinter-built-using-a-low-cost-fff-3d-printer-and-syringes-10a1bf322be6</link>
-      <description>Low-cost printer modification, combined with new materials, could open bioprinting up to even the most budget-conscious research labs.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-2848ed33e511a40c</guid>
-      <pubDate>Tue, 17 Nov 2026 11:56:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Review of Seeed Studio 4.26″ Mono and 7.3″ Color e-paper Kit with OpenDisplay and Home Assistant</title>
-      <link>https://www.cnx-software.com/2026/11/17/review-seeed-studio-4-26-mono-and-7-3-color-e-paper-kit-with-opendisplay-and-home-assistant/</link>
-      <description>Seeed Studio sent us two e-paper kits preloaded with OpenDisplay open-source firmware for review: the OpenDisplay 4.26″ Mono Kit and OpenDisplay 7.3″ Color Kit, both powered by a Nordic nRF52840 low-power Bluetooth LE microcontroller. This review focuses on practical use of the preinstalled OpenDisplay firmware: sending images from a browser, configuring the devices with OpenDisplay Toolbox, and connecting them to Home Assistant to create dashboards that update automatically with data from around the home. Unboxing Seeed Studio OpenDisplay e-paper kits and hardware overview Both models arrive fully assembled, with a display, a driver board, a XIAO nRF52840 Plus board, a battery, and a white 3D-printed enclosure. The only difference between the two kits is the display; the MCU, 2,000 mAh battery, and number of buttons are the same. Both models have a power switch, a reset button, three push buttons, a USB-C port, and one mounting hole. The 3D enclosure [...] The post Review of Seeed Studio 4.26″ Mono and 7.3″ Color e-paper Kit with OpenDisplay and Home Assistant appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-c185eaffa0ceea18</guid>
-      <pubDate>Tue, 17 Nov 2026 11:05:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>750 MHz GigaDevice GD32H7 Cortex-M7 MCU family gets up to 9.5MB Flash, EtherCAT for industrial applications</title>
-      <link>https://www.cnx-software.com/2026/11/17/750-mhz-gigadevice-gd32h7-cortex-m7-mcu-family-gets-up-to-9-5mb-flash-ethercat-for-industrial-applications/</link>
-      <description>GigaDevice adds new industrial parts to the GD32H7 series of Cortex-M7 MCUs, running at up to 750 MHz. The new lineup includes the GD32H77R for robotic joint control, GD32H78D/77D for industrial HMI applications, GD32H78E/77E for real-time motion control, and GD32H789/779 for general industrial automation. The MCUs feature up to 9728KB of on-chip Flash, 1152KB SRAM including 640KB tightly coupled memory (TCM), and hardware accelerators for mathematical operations and digital signal processing. Depending on the variant, they also integrate a MIPI DSI display interface, an EtherCAT slave controller, industrial encoder interfaces, dual Ethernet, and three CAN-FD controllers. The devices target servo drives, humanoid robots, industrial displays, CNC machines, PLCs, and digital power systems. GigaDevice GD32H7 new-generation industrial MCU specifications: MCU Core – 32-bit ARM Cortex-M7 core Up to 750 MHz (GD32H78D, GD32H78E, GD32H789 only) Up to 600 MHz (GD32H77R, GD32H77D, GD32H77E, GD32H779 only) Up to 3,736 CoreMark GPU – Image Processing Accelerator [...] The post 750 MHz GigaDevice GD32H7 Cortex-M7 MCU family gets up to 9.5MB Flash, EtherCAT for industrial applications appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-5bf9852b3e3657fd</guid>
-      <pubDate>Tue, 17 Nov 2026 07:53:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Forlinx OK8275AA-C – A Qualcomm QCS8275 industrial SBC with 12GB LPDDR5, 256GB UFS storage</title>
-      <link>https://www.cnx-software.com/2026/11/17/forlinx-ok8275aa-c-a-qualcomm-qcs8275-industrial-sbc-with-12gb-lpddr5-256gb-ufs-storage/</link>
-      <description>Forlinx OK8275AA-C is an industrial-grade single board computer (SBC) based on the company’s FET8275AA-C SoM, powered by a Qualcomm Dragonwing QCS8275 SoC, delivering up to 40 TOPS for Edge AI workloads, and paired with 12GB LPDDR5 memory and 256GB UFS 3.1 storage. While it’s based on the same processor as the Arduino VENTUNO Q SBC, the Forlinx OK8275AA-C SBC targets industrial applications with dual Ethernet (GbE + 2.5GbE), four isolated CAN-FD, 2x isolated RS485, three MIPI CSI camera connectors, a MIPI DSI display connector, a -40 to +85°C temperature range, and 24V DC power input. Forlinx FET8275AA-C – A Qualcomm QCS8275 system-on-module Before checking the SBC in detail, let’s have a look at the system-on-module first. FET8275AA-C specifications: SoC – Qualcomm Dragonwing QCS8275-AA (highest performance, as opposed to QCS8275-AC with lower CPU and GPU frequency and only 20 TOPS AI) Octa-core CPU 2x Kryo Gold Prime (Cortex-A78) @ 2.35 GHz [...] The post Forlinx OK8275AA-C – A Qualcomm QCS8275 industrial SBC with 12GB LPDDR5, 256GB UFS storage appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-fca30c101fc5402d</guid>
-      <pubDate>Tue, 17 Nov 2026 04:47:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>The PASTA/80 Pascal cross-compiler reaches version 1.00</title>
-      <link>https://blog.adafruit.com/2026/11/16/the-pasta-80-pascal-cross-compiler-reaches-version-1-00/</link>
-      <description>pleumann has released version 1.00 of PASTA/80, a Pascal cross-compiler for Z80 systems, published on GitHub. The project took six years and 1000 commits. A cross-compiler runs on a modern machine and makes code for an older one. PASTA/80 is highly compatible with Turbo Pascal 3 for CP/M, so old source usually recompiles with few […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-16460bd2037bf041</guid>
-      <pubDate>Mon, 16 Nov 2026 22:16:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
