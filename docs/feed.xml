@@ -5,8 +5,80 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>retro-bionic: a circuit board to run retro hardware CPUs</title>
+      <link>https://blog.adafruit.com/2026/12/01/retro-bionic-a-circuit-board-to-run-retro-hardware-cpus/</link>
+      <description>Tadashi G. Takaoka has published Bionic on GitHub. It runs real vintage processors, a great many different ones. A chip like the Z80 goes into a ZIF socket. It can be stepped one bus cycle at a time from a terminal. A Teensy 4.1 is wired to all of the pins of the processor. It […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-1adaf626b5f80f6e</guid>
+      <pubDate>Tue, 01 Dec 2026 14:26:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>ICYMI: The Python on Microcontrollers Newsletter: CircuitPython 11 Beta, VS Code Decline, 700 CP Boards, Dabao Support and More!</title>
+      <link>https://blog.adafruit.com/2026/12/01/icymi-the-python-on-microcontrollers-newsletter-circuitpython-11-beta-vs-code-decline-700-cp-boards-dabao-support-and-more/</link>
+      <description>If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,335 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-274278f89ca3fc9f</guid>
+      <pubDate>Tue, 01 Dec 2026 14:16:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter</title>
+      <link>https://www.cnx-software.com/2026/12/01/sonoff-launches-pro-ct-pro-3pct120-three-phase-wi-fi-power-meter/</link>
+      <description>SONOFF has finally launched its first three-phase Wi-Fi smart power meter: the Pro CT (PRO-3PCT120), equipped with three 120A current transformers (CTs). That means people with a three-phase, four-wire installation can now use one device instead of three separate single-phase devices like the POW Ring. The company says active energy measurement meets IEC Class 0.5 accuracy requirements, and the device supports both Wi-Fi and Ethernet connectivity, along with Modbus TCP (Ethernet) and Modbus RTU (RS485) for easy integration with Building Management Systems (BMS) and Energy Management Systems (EMS). SONOFF Pro CT (PRO-3PCT120) specifications: Current transformer Type – Clip-on CT sensor Inner Diameter – 16mm Measurement Type – Real-time measurement of electrical parameters in three-phase AC systems (voltage / current / active power / apparent power / energy / power factor / frequency) Voltage Range – 100~260V ±0.5% Current Range – 0~120A ±1% (0.1~0.25A) and ±0.5% (0.25~120A) Power Accuracy – ±1% [...] The post SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-e3cf886348c5849f</guid>
+      <pubDate>Tue, 01 Dec 2026 13:40:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Commodore That Lives Up to Its Name</title>
+      <link>https://www.hackster.io/news/a-commodore-that-lives-up-to-its-name-34f536711b97</link>
+      <description>AIS4CBM puts a 40-year-old Commodore 128 back to work as a real-time ship tracking system capable of monitoring 1,000 vessels.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-7805c6ea04277071</guid>
+      <pubDate>Tue, 01 Dec 2026 13:39:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Arduino UNO Q Gets a Little Protection, in the Form of a Brand-New Official Enclosure</title>
+      <link>https://www.hackster.io/news/the-arduino-uno-q-gets-a-little-protection-in-the-form-of-a-brand-new-official-enclosure-260234029220</link>
+      <description>A combination of hard acrylic and soft silicone provides bump protection, improved friction, and retains carrier board compatibility.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-45b53f552842f3b5</guid>
+      <pubDate>Tue, 01 Dec 2026 13:21:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>54 mirror-polished metallic spheres and inscribed memorial wall anchor remembrance garden in Riga  #ArtTuesday</title>
+      <link>https://blog.adafruit.com/2026/12/01/54-mirror-polished-metallic-spheres-and-inscribed-memorial-wall-anchor-remembrance-garden-in-riga-arttuesday/</link>
+      <description>ALPS Landscape Workshop and Design Studio H2E built the Zolitūde Remembrance Garden in Riga, Latvia. It’s a memorial for the 2013 store roof collapse. The design came out of talks with the Zolitūde 21.11. association. The group represents survivors and bereaved families. The park is also an everyday neighborhood green space. At the center is […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-1e914e4874b99eb8</guid>
+      <pubDate>Tue, 01 Dec 2026 12:25:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Air Quality Monitor Runs For Months On Batteries</title>
+      <link>https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries/</link>
+      <description>Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don’t create any detectable visual change. If you’re interested in …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-50555e300f3d71da</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC</title>
+      <link>https://www.cnx-software.com/2026/12/01/geekom-a5-2027-edition-review-part-3-ubuntu-26-04-on-an-amd-ryzen-7-7730u-mini-pc/</link>
+      <description>After checking out the GEEKOM A5 2027 Edition hardware with an unboxing and a teardown in the first part of the review, we tested the AMD Ryzen 7 7730U mini PC on Windows 11 in the second part. We’ve now had time to test it with Ubuntu 26.04, so we’ll report our experience with Linux. This Ubuntu 26.04 review includes a system overview, several benchmarks, storage and networking (2.5GbE/WiFi 6) performance evaluation, a CPU stress test, and measurement of fan noise and power consumption under various conditions. Installing Ubuntu 26.04.1 on GEEKOM A5 2027 Edition Since we wanted to install Ubuntu 26.04.1 LTS alongside Windows 11, we first shrank the Windows (C:) partition by approximately half to make room for Linux. After that, we plugged in the USB drive containing the Ubuntu 26.04.1 LTS ISO and started the installation process. Everything went smoothly, and we have nothing specific to report on [...] The post GEEKOM A5 2027 Edition review – Part 3: Ubuntu 26.04 on an AMD Ryzen 7 7730U mini PC appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-f1076a7f66d70dda</guid>
+      <pubDate>Tue, 01 Dec 2026 07:36:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card</title>
+      <link>https://www.cnx-software.com/2026/12/01/geniatech-apc3588-v2-edge-ai-box-combines-rockchip-rk3588-soc-and-rk1828-llm-accelerator-card/</link>
+      <description>Geniatech APC3588-V2 is a Rockchip RK3588-powered “Edge AI computing box” also equipped with a Rockchip RK1828 accelerator card, delivering up to 20 TOPS of AI computing power for LLM workloads. The embedded system ships with up to 32GB DDR and 256GB eMMC flash, and offers two HDMI 2.1 outputs, one HDMI input (if the RK1828 is not populated), dual GbE, WiFI 6 and Bluetooth 5.4, optional 4G LTE/5G cellular connectivity, five USB-A/C ports, a terminal block with RS232, RS485, CAN bus, and GPIO, and more. Geniatech APC3588-V2 specifications: SoC – Rockchip RK3588 octa-core processor with CPU – 4x Cortex‑A76 cores @ up to 2.4 GHz, 4x Cortex‑A55 cores @ 1.8 GHz GPU – Arm Mali-G610 MP4 GPU Video decoder – 8Kp60 H.265, VP9, AVS2, 8Kp30 H.264 AVC/MVC, 4Kp60 AV1, 1080p60 MPEG-2/-1, VC-1, VP8 Video encoder – 8Kp30 H.265/H.264 video encoder AI accelerator – 6 TOPS NPU suitable for computer vision AI accelerator card – M.2 [...] The post Geniatech APC3588-V2 Edge AI Box combines Rockchip RK3588 SoC and RK1828 LLM accelerator card appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-ef6e49fc991eab00</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:08 +0000</pubDate>
+    </item>
     <item>
       <title>An open-source 3D-printed split-flap display</title>
       <link>https://blog.adafruit.com/2026/11/30/an-open-source-3d-printed-split-flap-display/</link>
@@ -734,78 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-d979a32959e78d7a</guid>
       <pubDate>Thu, 19 Nov 2026 14:19:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Christmas Tree Cake Holder #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/11/19/christmas-tree-cake-holder-3dthursday-3dprinting/</link>
-      <description>Every week we’ll 3D print designs from the community and showcase slicer settings, use cases and of course, Time-lapses! This Week: Christmas Tree Cake Holder By hyperfixed makerworld.com/en/models/3596406-christmas-tree-cake-holder-hype-chain-locket Bambu X1C PolyMaker PLA 1hr 16mins X:203 Y:203 Z:18mm .2mm layer / .4mm Nozzle 10% Infill / 1mm Retraction 200C / 60C 42g 230mm/s Every Thursday is […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-94f5585f8f17017d</guid>
-      <pubDate>Thu, 19 Nov 2026 14:00:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mechatronics engineering as a form of artistic expression</title>
-      <link>https://www.raspberrypi.com/news/mechatronics-engineering-as-a-form-of-artistic-expression/</link>
-      <description>"What started as me sharing my projects became a way to keep building and connect with people." The post Mechatronics engineering as a form of artistic expression appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-96f72a547930a954</guid>
-      <pubDate>Thu, 19 Nov 2026 13:57:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>3D printed dinosaur variations</title>
-      <link>https://blog.adafruit.com/2026/11/19/3d-printed-dinosaur-variations/</link>
-      <description>Ed, writing at The Smell of Molten Projects in the Morning, turned a laser-cut Tiny T-Rex into a 3D printed one. Fixing the little dinosaur’s legs produced a set of aligned shapes in LightBurn, which took a detour through Inkscape to name them, then became a solid model in OpenSCAD. A few linear_extrude() operations give […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-42d77b66558da3ce</guid>
-      <pubDate>Thu, 19 Nov 2026 13:14:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Revopoint's New MIRACO 2 3D Scanner Comes with Six Scanning Modes, Standalone Operation</title>
-      <link>https://www.hackster.io/news/revopoint-s-new-miraco-2-3d-scanner-comes-with-six-scanning-modes-standalone-operation-a736af31a2a9</link>
-      <description>For more performance, meanwhile, the second entry in the MIRACO range can be connected to an NVIDIA GPU-equipped PC.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-c418eeffbfe84fc3</guid>
-      <pubDate>Thu, 19 Nov 2026 13:03:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>How Apple’s HomeView Actively Resists Repairs</title>
-      <link>https://hackaday.com/2026/11/19/how-apples-homeview-actively-resists-repairs/</link>
-      <description>Over the past years there have been hopeful noises about Apple devices becoming easier to service and repair, but as [iFixit] found with their teardown of the new HomeView devices, …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-0df6ed23cf037300</guid>
-      <pubDate>Thu, 19 Nov 2026 12:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Raspberry Pi SBCs get an open-source hardware I2C TPM 2.0 security module (Crowdfunding)</title>
-      <link>https://www.cnx-software.com/2026/11/19/raspberry-pi-sbcs-get-an-open-source-hardware-i2c-tpm-2-0-security-module/</link>
-      <description>ANAVI I2C TPM 2.0 is an open-source hardware I2C TPM 2.0 security module for Raspberry Pi single board computers based on the Infineon Optiga SLB 9673 TPM 2.0 chip. It’s an alternative to the earlier ANAVI TPM 2.0 module using an Optiga SLB 9672 SPI chip. The add-on board is designed for developers, hobbyists, and professionals who require enhanced security for Raspberry Pi-based projects. It’s especially useful for disk encryption, secure key storage, and cryptographic operations, but can also work as a True Hardware Random Number Generator (TRNG) for security-critical applications. ANAVI I2C TPM 2.0 security module specifications: Compatibility – Works with all Raspberry Pi single board computers (and can probably be adapted for other SBCs with a compatible 40-pin GPIO header) Host interface 5-pin header with I2C, Reset, 3.3V, and GND pins Two configurations: Horizontal version with a standard 5-pin (2.54 mm pitch) female header Vertical version with a [...] The post Raspberry Pi SBCs get an open-source hardware I2C TPM 2.0 security module (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-84502d0257eebc7b</guid>
-      <pubDate>Thu, 19 Nov 2026 09:43:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>EINSTAR EZ GO: Your First AI-Powered Mobile 3D Scanner (Sponsored)</title>
-      <link>https://www.cnx-software.com/2026/11/19/einstar-ez-go-your-first-ai-powered-mobile-3d-scanner/</link>
-      <description>Start Here. Start Easy. For more than 20 years, SHINING 3D has been advancing high-precision 3D digitization, building deep technical expertise and a solid foundation in precision metrology. Through EINSTAR, this professional 3D technology has now entered a more accessible space—bringing trusted scanning capabilities closer to makers, 3D printing enthusiasts, and everyday creators. That commitment now takes shape in EINSTAR EZ GO—the first AI-powered mobile 3D scanner. Combining wireless mobile scanning, versatile laser and infrared technologies, and AI-powered tracking and assistance, EZ GO makes 3D scanning easier to start and easier to use. Scanning is only the beginning. With cloud-powered 3D Gaussian Splatting processing and seamless integration with the SHINING 3D software ecosystem, including ShiningSpace, EXModel, and EXMeasure, EZ GO helps turn real-world objects into digital assets and digital ideas into creations. EZ to Go: Mobile Scanning, Wherever Inspiration Happens EZ GO is built around the freedom to scan where [...] The post EINSTAR EZ GO: Your First AI-Powered Mobile 3D Scanner (Sponsored) appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-ff48c9b6d43a6a1d</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hello World #31 out now: Physical computing and robotics</title>
-      <link>https://www.raspberrypi.org/blog/hello-world-31-out-now-physical-computing-and-robotics/</link>
-      <description>As we scramble to stay informed and ahead of AI’s place in education, is physical computing still important in computer science? According to the educators in our latest issue of Hello World, the answer is a resounding, “Yes!” Educators from all over the world shared how they use physical computing to make abstract concepts concrete.… The post Hello World #31 out now: Physical computing and robotics appeared first on Raspberry Pi Foundation.</description>
-      <category>raspberry-pi-foundation</category>
-      <guid isPermaLink="false">circuits-8b6d05080aec7652</guid>
-      <pubDate>Wed, 18 Nov 2026 15:24:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Voyager 1 reaches ‘one light-day’ milestone</title>
-      <link>https://blog.adafruit.com/2026/11/18/voyager-1-reaches-one-light-day-milestone/</link>
-      <description>Christopher K. Walker writes in Scientific American that on November 18, Voyager 1 became the first human-made object to reach one light-day from Earth: 16 billion miles. A radio command sent that day takes 24 hours to arrive, and the reply takes another 24 hours to come back. NASA launched the probe in September 1977. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-46de2b4950c1cd61</guid>
-      <pubDate>Wed, 18 Nov 2026 14:35:31 +0000</pubDate>
     </item>
   </channel>
 </rss>
