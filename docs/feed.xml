@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:45:05 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>How to build a ZX48 8-bit computer on a CYD ESP32</title>
+      <link>https://blog.adafruit.com/2026/12/03/how-to-build-a-zx48-8-bit-computer-on-a-cyd-esp32/</link>
+      <description>Hacktuber has built a ZX48 home computer on a CYD. The CYD is a cheap ESP32 board with a 2.8 inch color display built in. It sells for a few dollars on AliExpress. The board carries the display, the touch panel and the microcontroller together, so it’s a common starting point for small projects. Hacktuber […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-57c08581e67e5df7</guid>
+      <pubDate>Thu, 03 Dec 2026 14:43:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>A DIY indoor air quality monitor running ESPHome</title>
+      <link>https://blog.adafruit.com/2026/12/03/a-diy-indoor-air-quality-monitor-running-esphome/</link>
+      <description>Salim Benbouziyane has published iaq-monitor on GitHub, a DIY indoor air quality monitor he built for his workshop. It’s based on an ESP32-C6. A Sensirion SEN66 sensor reads dust, CO2, humidity and temperature in one package. The board has a custom e-paper display and a diffused status light that shows the overall air quality score. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-0bd5d8c7cd8e8fdc</guid>
+      <pubDate>Thu, 03 Dec 2026 14:36:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Colorful ancient Roman altars recreated using X-ray scans</title>
+      <link>https://blog.adafruit.com/2026/12/03/colorful-ancient-roman-altars-recreated-using-x-ray-scans/</link>
+      <description>Andrew Paul, writing for Popular Science, reports on a University of Glasgow team that worked out the original colors of Roman sculptures at the National Museum of Scotland. Archaeologist Louisa Campbell and her colleagues scanned the stone with portable X-ray scanners to find traces of chemicals. They matched the traces to pigments Roman artisans used. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-35d9f07bd6e34765</guid>
+      <pubDate>Thu, 03 Dec 2026 14:25:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dragon Labs Launches Crowdfunding for the CR-8 Eight-Channel Coherent SDR — Priced at Just $650</title>
+      <link>https://www.hackster.io/news/dragon-labs-launches-crowdfunding-for-the-cr-8-eight-channel-coherent-sdr-priced-at-just-650-048f1ef0ce4c</link>
+      <description>Board outperforms its closes rival, Dragon Labs claims, while undercutting it in price by $100.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-d0862f9c4ca317c1</guid>
+      <pubDate>Thu, 03 Dec 2026 12:40:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>$10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs</title>
+      <link>https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/</link>
+      <description>Sipeed’s SPI2HDMI is a tiny GOWIN GW1NSR FPGA module that allows any microcontroller with SPI to connect to an HDMI monitor or TV for under $10. The SPI part is compatible with the ILI9341 display controller commands, so you can use your existing SPI driver implementation, and the HDMI part supports up to 720p. Performance should be decent as everything is handled by the small FPGA. Sipeed SPI2HDMI specifications: FPGA – Gowin GW1NSR-LV4C as found in the Sipeed Tang Nano 4K board 4608 logical units (LUTs) 3456 registers 16 multiplier parameters 180Kbit block SRAM, 64Mbit PSRAM (used for the framebuffer in this board) 2x PLL Up to 44x user I/O Arm Cortex-M3 hard processor Video and audio output HDMI up to 640×480 @ 60 Hz or 1280×720 @ 30 Hz Color depth – RGB565, 256 colors, grey, and monochrome Integer pixel zoom Audio – 48 kHz 16-bit mono Host interface [...] The post $10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-910dd498fe2c5acf</guid>
+      <pubDate>Thu, 03 Dec 2026 11:08:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator</title>
+      <link>https://www.cnx-software.com/2026/12/03/wch-based-miniware-ts1c-cordless-soldering-station-gets-open-source-firmware-web-based-simulator/</link>
+      <description>Miniware TS1C is a cordless soldering station using Bluetooth connectivity between the supercapacitor soldering iron and a station, both based on a WCH CH579M Cortex-M0 BLE microcontroller. Vlad Zaytsev decided to rewrite “the bad firmware of Miniware’s excellent hardware“, so we now have an open-source firmware implementation, as well as a web-based simulator to try the user interface without the hardware. The TS1C station works on any USB-C source (the stock one shows CONFIG without USB PD), the iron takes PD up to 12 V and heats straight from the cable, charges even from a 5V/2A charger, heats without the station on a press of its button, and a Web Bluetooth page (aka “Phone app”) can replace the station. Here are the main differences between the stock (v1.40) firmware and the new open-source firmware for the iron itself… … and for the station. As noted in the introduction, you can [...] The post WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-3f4b6d1654af0a9c</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block</title>
+      <link>https://www.cnx-software.com/2026/12/03/mekotronics-r52-a-compact-rockchip-rk3572-embedded-arm-pc-with-30-pole-gpio-terminal-block/</link>
+      <description>Mekotronics R52 Arm PC is powered by a Rockchip RK3572 octa-core Cortex-A73/A55 “HMI” SoC designed for digital signage, edge computing, and other AIoT applications. The embedded system features up to 8GB of RAM, 64GB eMMC flash, a 4K-capable HDMI 2.1 video output, a 3.5mm audio jack, Gigabit Ethernet, WiFi 6, four USB 3.2 ports, and a 30-pole GPIO terminal block for expansion, with everything housed in a fanless metal enclosure. Mekotronics R52 specifications: SoC – Rockchip RK3572 Octa-core CPU – 2x Arm Cortex-A73 @ up to 2.2 GHz+ 2x Arm Cortex-A53 @ up to 2.1 GHz + 4x Arm Cortex-A53 @ up to 2.1 GHz GPU – Arm Mali-G310V2 MC1 with support for OpenGL ES 1.1/2.0/3.2, OpenCL 3.0, and Vulkan 1.2 VPU Hardware Encoding – H.264, H265, 4K @ 40fps; MJPEG up to 4K @ 60fps Hardware Decoding – H.265, VP9, AV1, AVS2, 8K @ 30fps or 4K @ 120fps; [...] The post Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-554bec4c124ed828</guid>
+      <pubDate>Thu, 03 Dec 2026 07:14:46 +0000</pubDate>
+    </item>
     <item>
       <title>Altair 8800 simulator: front panel, 8080 assembler and 4K BASIC</title>
       <link>https://blog.adafruit.com/2026/12/02/altair-8800-simulator-front-panel-8080-assembler-and-4k-basic/</link>
@@ -750,62 +806,6 @@
       <category>hackster-news</category>
       <guid isPermaLink="false">circuits-c24e0400245d94bb</guid>
       <pubDate>Fri, 20 Nov 2026 21:37:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>John Park’s CircuitPython Parsec: Display Shapes: Arc</title>
-      <link>https://blog.adafruit.com/2026/11/20/john-parks-circuitpython-parsec-display-shapes-arc/</link>
-      <description>#circuitpythonparsec Create beautiful arcs with CircuitPython display shapes’s arc command. Try out the code example To learn about CircuitPython: https://circuitpython.org</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-c0f72aab23706187</guid>
-      <pubDate>Fri, 20 Nov 2026 18:20:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>A KIM-1 tape conversion program for modern computers #OpenSource</title>
-      <link>https://blog.adafruit.com/2026/11/20/a-kim-1-tape-conversion-program-for-modern-computers-opensource/</link>
-      <description>Hans Otten has published a Free Pascal port of KIMTAPE 0.5, Ed Smeda’s DOS utility for converting KIM-1 and SYM-1 cassette tape audio into program files and back. The Free Pascal source means it builds on Windows, Linux and macOS, and the command line matches the original with some additions. The interesting part is a […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-b351c91eb873e99a</guid>
-      <pubDate>Fri, 20 Nov 2026 16:04:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>PC Shadow Model PCT 5000 video terminal</title>
-      <link>https://blog.adafruit.com/2026/11/20/pc-shadow-model-pct-5000-video-terminal/</link>
-      <description>A post on emergent.unpythonic.net covers a PC Shadow Model PCT 5000, a green screen CRT terminal that arrived along with a large stack of 8″ single sided, single density floppy disks. The terminal is in reasonably good shape apart from dead and dying RIFA capacitors, the mains filter caps of that era that crack and […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-e9f77b3b5b5551df</guid>
-      <pubDate>Fri, 20 Nov 2026 15:54:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ask an Engineer – Raspberry Pi Official Magazine issue 172</title>
-      <link>https://blog.adafruit.com/2026/11/20/ask-an-engineer-raspberry-pi-official-magazine-issue-172/</link>
-      <description>Issue 172 of Raspberry Pi Official Magazine leads with Ask an Engineer, a set of interviews with the Raspberry Pi engineers who design the boards, collecting their advice for makers. The projects cover a range of builds. Kat Shann, a documentation specialist at Raspberry Pi, made a Raspberry Pi-controlled ouija board. Tara Carter built a […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-448da41a9aafe17f</guid>
-      <pubDate>Fri, 20 Nov 2026 14:32:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>NEW GUIDE: Adafruit MCP2222 Breakout #AdafruitLearningSystem @Adafruit</title>
-      <link>https://blog.adafruit.com/2026/11/20/new-guide-adafruit-mcp2222-breakout-adafruitlearningsystem-adafruit/</link>
-      <description>What can the MCP2222 chip do? This chip from Microchip is similar to a USB to serial converter chips but adds a GPIO, UART Serial, SPI and I2C interface as well. The I2C interface is great for talking to OLEDs, sensors, PWM drivers, it’s the most popular interface for small devices. SPI is for more […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-2e642c2c9c678209</guid>
-      <pubDate>Fri, 20 Nov 2026 14:20:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bringing AI education to 300,000 young people across Canada</title>
-      <link>https://www.raspberrypi.org/blog/bringing-ai-education-to-300000-young-people-across-canada/</link>
-      <description>We’re pleased to share that we will expand Experience AI across Canada to train 7,000 educators who will reach an estimated 300,000 young people across the country by 2028. This is made possible through our partnerships with Canadian education organisations Actua and Digital Moment, and generously supported by $2 million in funding from Google.org. Together… The post Bringing AI education to 300,000 young people across Canada appeared first on Raspberry Pi Foundation.</description>
-      <category>raspberry-pi-foundation</category>
-      <guid isPermaLink="false">circuits-74234c4a71ea1806</guid>
-      <pubDate>Fri, 20 Nov 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Geographical History of Native Americans</title>
-      <link>https://blog.adafruit.com/2026/11/20/a-geographical-history-of-native-americans/</link>
-      <description>via National Geographic Kids National Geographic Kids has child-friendly resources on the history of Native Americans by geographical location.</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-2e84f921488d812d</guid>
-      <pubDate>Fri, 20 Nov 2026 13:30:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
