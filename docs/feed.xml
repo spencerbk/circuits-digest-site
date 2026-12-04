@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 14:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/04/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-4-2/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-61841579e2d66c4a</guid>
+      <pubDate>Fri, 04 Dec 2026 14:38:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>NEW GUIDE: Adafruit Fruit Jam Touch Deck #AdafruitLearningSystem @Adafruit</title>
+      <link>https://blog.adafruit.com/2026/12/04/new-guide-adafruit-fruit-jam-touch-deck-adafruitlearningsystem-adafruit/</link>
+      <description>This is the Adafruit Fruit Jam Touch Deck and is the first add-on attachment designed to fit nicely onto Adafruit Fruit Jam. It’s a 2.8″ 320×240 TFT Resistive Touch Display that plugs into the 32 pin block header on the Fruit Jam, giving you direct interaction with whatever fun apps you have loaded onto it. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-2420f235c21589e2</guid>
+      <pubDate>Fri, 04 Dec 2026 14:35:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>NEW PRODUCT – CircuitPython 11 Poster – Turbo Blinka!</title>
+      <link>https://blog.adafruit.com/2026/12/04/new-product-circuitpython-11-poster-turbo-blinka/</link>
+      <description>NEW PRODUCT – CircuitPython 11 Poster – Turbo Blinka! __________________________________________________________________________________________________ It goes to 11. Blinka’s behind the wheel for CircuitPython 11, and we gave our favorite coding snake a whole 24″ × 18″ poster to put the pedal down. We sometimes look to the past for inspiration, so we’re celebrating this new release in “software […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-fba846efc4e1e6ad</guid>
+      <pubDate>Fri, 04 Dec 2026 14:30:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unleashing an ESP32-Powered Quadruped</title>
+      <link>https://www.hackster.io/news/unleashing-an-esp32-powered-quadruped-efdd946d4300</link>
+      <description>Domino is a DIY ESP32-powered robot dog with a virtual counterpart that lets you teach it new tricks without breaking any hardware.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-64106a9482f95ecf</guid>
+      <pubDate>Fri, 04 Dec 2026 12:57:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Examining Counterfeit Micro SD Cards in Linux</title>
+      <link>https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/</link>
+      <description>As the cost of storage climbs, so to do does the likelihood that you’ll come across counterfeit hardware in the wild. Unfortunately these fake storage devices are also becoming increasingly …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-b09e3bc2f382df63</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Microsoft Makes Every Xbox a Developer's Kit via XRAD — With a Few Restrictions</title>
+      <link>https://www.hackster.io/news/microsoft-makes-every-xbox-a-developer-s-kit-via-xrad-with-a-few-restrictions-327085a876ba</link>
+      <description>Xbox boss Asha Sharma is looking to boost independent game development on the platform.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-b595eb770582d016</guid>
+      <pubDate>Fri, 04 Dec 2026 11:42:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meet the UI designer for Raspberry Pi OS</title>
+      <link>https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/</link>
+      <description>Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-c563ebbae813505b</guid>
+      <pubDate>Fri, 04 Dec 2026 09:39:48 +0000</pubDate>
+    </item>
     <item>
       <title>How to build a ZX48 8-bit computer on a CYD ESP32</title>
       <link>https://blog.adafruit.com/2026/12/03/how-to-build-a-zx48-8-bit-computer-on-a-cyd-esp32/</link>
@@ -750,62 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-7a02496faef5c057</guid>
       <pubDate>Sun, 22 Nov 2026 03:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>A USB Graphics Card for Just 20 Cents</title>
-      <link>https://www.hackster.io/news/a-usb-graphics-card-for-just-20-cents-7381b439acd2</link>
-      <description>Bitluni created a USB graphics adapter for just 20 cents using a tiny RISC-V chip to display text and grayscale graphics on an old TV.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-eb46608ac9cc7e27</guid>
-      <pubDate>Sat, 21 Nov 2026 22:35:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>ChatGPT for the SNES</title>
-      <link>https://blog.adafruit.com/2026/11/21/chatgpt-for-the-snes/</link>
-      <description>Will fitting ChatGPT onto hardware become the new “does it run Doom?” Benj Edwards worked to put chat onto a Super Nintendo! ChatGPT for SNES is an unofficial experiment designed by Benj Edwards and coded by AI agents: a ChatGPT-style chat program for the Super Nintendo. Its training conversations were written by gpt-oss-120b, OpenAI’s open-weight […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-00840958326e833f</guid>
-      <pubDate>Sat, 21 Nov 2026 18:07:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adafruit New Products this Week: Featuring Adafruit VL53L7CX Time-of-Flight Distance 8×8 Pixel Camera – STEMMA QT / Qwiic</title>
-      <link>https://blog.adafruit.com/2026/11/21/adafruit-new-products-this-week-featuring-adafruit-vl53l7cx-time-of-flight-distance-8x8-pixel-camera-stemma-qt-qwiic/</link>
-      <description>We’ve got the New nEw NEW for you right here This week we debut 4 New Products. Visit www.adafruit.com/new for more info.</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-61913554f31866da</guid>
-      <pubDate>Sat, 21 Nov 2026 17:58:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Custom Firmware For The CMU200</title>
-      <link>https://hackaday.com/2026/11/21/custom-firmware-for-the-cmu200/</link>
-      <description>The Rhode &amp; Schwarz CMU200 and CMU300 communications analyzers are useful tools for a variety of tasks in the RF space. However, [iu2frl] decided that they could be a little …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-7a88d1f64894c8d8</guid>
-      <pubDate>Sat, 21 Nov 2026 12:00:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>HDMI to CSI For Anyone</title>
-      <link>https://hackaday.com/2026/11/21/hdmi-to-csi-for-anyone/</link>
-      <description>Digitizing an HDMI source should in theory be straightforward, but the interfaces on offer are often disappointing. But happily there’s another way, which is to transform the HDMI into CSI …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-d155576e4c3b613d</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Timekettle LiveTalk review – Open-ear earbuds with real-time AI translation of videos, phone calls, face-to-face conversations</title>
-      <link>https://www.cnx-software.com/2026/11/21/timekettle-livetalk-review-open-ear-earbuds-with-real-time-ai-translation-of-videos-phone-calls-face-to-face-conversations/</link>
-      <description>We’ve received a review sample for the Timekettle LiveTalk, a pair of open-ear earbuds that supports real-time AI translation and AI-powered conversation summaries. It supports 53 languages and 107 accents, including 25 language pairs available offline. I’ll start with an unboxing, share my experience using the LiveTalk as standard earbuds, then focus on the AI translation features by watching videos in German and Thai and discussing in Thai and French, both face-to-face and over the phone. Timekettle LiveTalk unboxing The retail package highlights the key features of the Timekettle “LiveTalk AI translation Earbuds”, which support Bluetooth connectivity, AI, and up to 8 hours/35 hours (with case) of battery life. It also mentions 53 supported languages, AI live summaries, privacy protection/GDPR compliance, and an “all-day comfort” open-ear design. You’ll find the charging case, a USB-C to USB-A charging cable, a Quick Start Guide in English, and a multilingual safety sheet in [...] The post Timekettle LiveTalk review – Open-ear earbuds with real-time AI translation of videos, phone calls, face-to-face conversations appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-ad51f6ff4fe88d32</guid>
-      <pubDate>Sat, 21 Nov 2026 04:40:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>High-Speed Camera Robot Can Track a Bee in Real-Time</title>
-      <link>https://www.hackster.io/news/high-speed-camera-robot-can-track-a-bee-in-real-time-f8cc477ac408</link>
-      <description>Jeremy Fielding built this high-speed camera robot that can track a flying bee in real-time.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-c24e0400245d94bb</guid>
-      <pubDate>Fri, 20 Nov 2026 21:37:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
