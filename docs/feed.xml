@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:45:04 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>SPICE, Only Better</title>
+      <link>https://www.hackster.io/news/spice-only-better-cb00db10129a</link>
+      <description>BetterSPICE brings circuits to life in your web browser, letting you see voltages and currents change in real-time as you tweak your design.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-18ce167dbbadd0e6</guid>
+      <pubDate>Sat, 05 Dec 2026 13:08:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>FreeBSD Removes i386. Will Anyone Notice?</title>
+      <link>https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/</link>
+      <description>A little aside which almost passed by unnoticed in a GitHub commit message, support for the i386 is disappearing from FreeBSD. If you’re old enough to remember the days when …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-75aa105a73b1b65f</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>11 Maker Gifts for the Holidays</title>
+      <link>https://makezine.com/article/maker-news/11-maker-gifts-for-the-holidays/</link>
+      <description>11 handpicked gifts for the holidays for the makers in your life. The post 11 Maker Gifts for the Holidays appeared first on Make: DIY Projects and Ideas for Makers.</description>
+      <category>makezine</category>
+      <guid isPermaLink="false">circuits-2458bf1da6f7c836</guid>
+      <pubDate>Sat, 05 Dec 2026 01:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>An interactive reading of the leaked Windows XP code</title>
+      <link>https://blog.adafruit.com/2026/12/04/an-interactive-reading-of-the-leaked-windows-xp-code/</link>
+      <description>A blog post on lr0.org works through the Windows XP SP1 source that leaked in 2020. The writer ported several pieces to JavaScript so they run as demos in the browser. Some demos load the original data, including the boot bitmap from the kernel. One find is an unshipped full-screen Start page, switched on by […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-05011f62f354f8d2</guid>
+      <pubDate>Fri, 04 Dec 2026 22:31:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>What animal is Krampus supposed to be? Scientists and scholars weigh in</title>
+      <link>https://blog.adafruit.com/2026/12/04/what-animal-is-krampus-supposed-to-be-scientists-and-scholars-weigh-in/</link>
+      <description>Jennifer Byrne asked folklorists, anthropologists and a zoo director what animal Krampus is meant to be, writing for Popular Science. In Austrian and southern German folklore, Krampus is St. Nicholas’s horned, hoofed enforcer who punishes badly behaved children on Krampusnacht. Austria’s Zoo Linz runs a tour where children hunt for the animals that inspired him. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-19402880194a2052</guid>
+      <pubDate>Fri, 04 Dec 2026 22:27:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHub commit history exposes 80,409 espionage commands from hackers</title>
+      <link>https://blog.adafruit.com/2026/12/04/github-commit-history-exposes-80409-espionage-commands-from-hackers/</link>
+      <description>The Hacker News reports on an analysis from security firm Apiiro that found 80,409 espionage commands hidden in the commit history of public GitHub repositories. The commands came from Operation ShadowCloud, an attack cluster that targeted government agencies in Asia and Africa. It uses backdoors called GitDoor and GraphDoor. Kaspersky documented the campaign last month. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-ebad56842025bde8</guid>
+      <pubDate>Fri, 04 Dec 2026 22:19:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6</title>
+      <link>https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/</link>
+      <description>M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module. The controller also includes two MEMS microphones with acoustic echo cancellation (AEC) support, a 1W speaker, a 6-axis IMU, an RTC, IR transmission and reception, and a microSD card slot. Expansion interfaces include three USB ports, a 30-pin M5-Bus connector, a Grove port, a two-lane MIPI CSI camera interface, and a connector for PoE expansion, making it suitable for smart home control panels, voice interaction terminals, and industrial HMI applications. M5Stack CoreP4X specifications: Core module – Stamp-P4X SoC – Espressif Systems ESP32-P4NRW32X CPU Dual-core 32-bit RISC-V high-performance processor @ 400 MHz Single-core RISC-V low-power processor @ 40 MHz GPU – 2D Pixel Processing Accelerator (PPA) VPU – H.264 and [...] The post M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6 appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-e216391274f87353</guid>
+      <pubDate>Fri, 04 Dec 2026 17:01:13 +0000</pubDate>
+    </item>
     <item>
       <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
       <link>https://blog.adafruit.com/2026/12/04/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-4-2/</link>
@@ -56,12 +112,28 @@
       <pubDate>Fri, 04 Dec 2026 11:42:41 +0000</pubDate>
     </item>
     <item>
+      <title>Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications</title>
+      <link>https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/</link>
+      <description>Allwinner V883 is an industrial vision SoC comprised of five RISC-V cores (four 64-bit application cores at 1.8GHz, one MCU core at 600 MHz). It supports up to 4K video encoding and decoding, and features a 4 TOPS NPU. The company says the V883 can be integrated into solutions connecting to up to sixteen HD cameras and two HD displays. Target applications include handheld cameras, dash cams, AI livestreaming cameras, multi-channel edge detection devices, and machine control. Allwinner V883 specifications: CPU – Quad-Core RISC-V XuanTie C907, up to 1.8GHz MCU – RISC-V XuanTie E907, up to 600MHz VPU Video Encoder – H.265 4K @ 75fps; H.264 4K @ 40fps; JPEG 4K @ 60fps Video Decoder – H.265 4K @ 60fps; H.264 4K @ 30fps; JPEG 4K @ 30fps ISP 4K @ 30fps AI-ISP Multi-spectral fusion EIS – 1x 4K @ 60fps or 2x 4K @ 30fps PDAF (phase-detect autofocus) up [...] The post Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-0a3c8b9cbce37ef0</guid>
+      <pubDate>Fri, 04 Dec 2026 11:00:32 +0000</pubDate>
+    </item>
+    <item>
       <title>Meet the UI designer for Raspberry Pi OS</title>
       <link>https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/</link>
       <description>Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi.</description>
       <category>raspberry-pi</category>
       <guid isPermaLink="false">circuits-c563ebbae813505b</guid>
       <pubDate>Fri, 04 Dec 2026 09:39:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>BetterSPICE – An open-source circuit editor and simulator with MCU code support</title>
+      <link>https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/</link>
+      <description>BetterSPICE is an open-source circuit simulator working natively on Windows, Linux, and macOS, and a web-based version is also available. The way it works is that you build the circuit in the drag-and-drop user interface, write the code for the microcontroller (if any), and run the firmware inside the circuit against the real pin voltages for GPIO, ADC, DAC, PWM, timers, UART, I2C, SPI, and CAN Bus. The circuit runs live while you draw with wires colored by voltage, current moving through the parts, and the developer, Arwid Vasilev, says it’s fast enough to keep a 578-part board running live. BetterSPICE highlights: Circuit schematic editor Create and edit circuits using components, wires, hierarchical sheets, and interactive controls Import schematics from KiCad, LTspice, EasyEDA Pro, Altium, and Multisim. Live simulation – Watch voltages, currents, and waveforms change in real time as you draw or modify a circuit. Adjust component values and [...] The post BetterSPICE – An open-source circuit editor and simulator with MCU code support appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-c5a636b3ba06e9dc</guid>
+      <pubDate>Fri, 04 Dec 2026 08:20:20 +0000</pubDate>
     </item>
     <item>
       <title>How to build a ZX48 8-bit computer on a CYD ESP32</title>
@@ -734,78 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-47e95cfd9f280903</guid>
       <pubDate>Mon, 23 Nov 2026 14:41:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>LocalDot: drop-in replacement board for the Echo Dot 3rd gen</title>
-      <link>https://blog.adafruit.com/2026/11/23/localdot-drop-in-replacement-board-for-the-echo-dot-3rd-gen/</link>
-      <description>ale1800 has published LocalDot on GitHub, an open source replacement mainboard for the 3rd generation Amazon Echo Dot. The board drops into the original enclosure without changes to the case, and it reuses the four-microphone array, the speaker, the buttons and the LED ring that are already in the Dot. With LocalDot inside, the Dot […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-a4c3398b8251cc16</guid>
-      <pubDate>Mon, 23 Nov 2026 14:38:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>No MicroDrive? No Problem!</title>
-      <link>https://hackaday.com/2026/11/23/no-microdrive-no-problem/</link>
-      <description>The Sinclair ZX Spectrum and QL computers contained many of Sir Clive’s signature quirks, but perhaps chief among them was their take on mass storage. The Microdrive was something similar …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-6082fb5810f37941</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>M5Stack Says "Aye, Aye" to Its Chain Bus Ecosystem with the All-In-One Chain Captain Dev Kit</title>
-      <link>https://www.hackster.io/news/m5stack-says-aye-aye-to-its-chain-bus-ecosystem-with-the-all-in-one-chain-captain-dev-kit-ecf00bfe8ce6</link>
-      <description>Espressif ESP32-S3-powered development kit offers Grove and 0.1"-header expansion, but its real focus is on controlling Chain Bus add-ons.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-855226fa1e4288d8</guid>
-      <pubDate>Mon, 23 Nov 2026 11:39:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Citizen science with Raspberry Pi</title>
-      <link>https://www.raspberrypi.com/news/citizen-science-with-raspberry-pi/</link>
-      <description>This Maker Monday, we look at ways environmentalists are using Raspberry Pi to understand the world around them. The post Citizen science with Raspberry Pi appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-7fd552b8bfb5e470</guid>
-      <pubDate>Mon, 23 Nov 2026 10:26:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tessera open-source dashboard for Home Assistant runs on ESP32 touchscreen devkits</title>
-      <link>https://www.cnx-software.com/2026/11/23/tessera-open-source-dashboard-for-home-assistant-runs-on-esp32-touchscreen-devkits/</link>
-      <description>The open-source Tessera project enables neat dashboards for Home Assistant on affordable 2.8-inch to 10.1-inch ESP32 touchscreen (development) kits from CYD, Guition, and Waveshare. The Tessera firmware adds a layer to ESPHome firmware for display management, touchscreen handling, dashboard rendering, tiles, plugins, and more. It works in conjunction with the Tessera Screen Manager, which provides the Home Assistant interface to configure screens, manage layouts, install firmware, and push updates. The whole solution is supposed to be easy to use thanks to a drag-and-drop editor, and users don’t need to know anything about YAML or MQTT. Tessera features highlights: Hardware support – Various ESP32 touchscreen platforms from 2.8-inch Cheap Yellow Displays (CYD) to 10.1-inch Guition panels. Drag-and-drop dashboard editor Configure screens, pages and tiles from Home Assistant. No YAML knowledge is needed. Multi-page dashboards – Organize controls across multiple pages Customizable layouts – Configure grid dimensions, tile sizes, icons, colours and [...] The post Tessera open-source dashboard for Home Assistant runs on ESP32 touchscreen devkits appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-a8d7ddab975088d0</guid>
-      <pubDate>Mon, 23 Nov 2026 09:38:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Piccola CNC – An open-source hardware desktop milling machine with PCB auto-leveling and integrated CAM (Crowdfunding)</title>
-      <link>https://www.cnx-software.com/2026/11/23/piccola-cnc-open-source-desktop-milling-machine-with-pcb-auto-leveling-and-integrated-cam/</link>
-      <description>InMachines Ingrassia GmbH has launched the Piccola CNC, an open-source hardware desktop CNC milling machine designed for PCB prototyping and machining wood, plastics, and soft metals such as aluminum, brass, and copper. Built in Germany, the machine features a 150 × 150 × 70 mm work area, belt-driven ball screws on all three axes, ER11 collets, and a choice of 100W or 200W spindles. The machine comes in three versions, which include the Basic, Pro, and Ultimate. The Pro variant adds a full enclosure and safety interlocks, while the Ultimate model further adds a brushless spindle and laser distance sensor. Other features include USB-C and Wi-Fi connectivity, built-in CAM software for PCB, 2D, 3D, and rotary milling, and laser-based PCB height mapping on the Ultimate, with the sensor available as an accessory for Basic and Pro. Piccola CNC specifications: Work area – 150 × 150 × 70 mm (X × [...] The post Piccola CNC – An open-source hardware desktop milling machine with PCB auto-leveling and integrated CAM (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-88d1962c1aafca49</guid>
-      <pubDate>Mon, 23 Nov 2026 08:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>VZMORE iX9 Max Mini PC Black Friday Deal: Now Only $797 (Sponsored)</title>
-      <link>https://www.cnx-software.com/2026/11/23/vzmore-ix9-max-mini-pc-black-friday-deal-now-only-797-sponsored/</link>
-      <description>VZMORE has a Black Friday 2026 sale for the 16-core/22-thread Intel Core Ultra 185H-powered iX9 Max mini PC, which follows a similar promotion for the AMD Ryzen AI 9 HX 470-based AX9 Max mini PC earlier this month (still ongoing). The mini PC comes with 24 GB of LPDDR5-5600 memory and a 1 TB NVMe SSD. It supports up to four simultaneous displays via HDMI 2.0 and USB4 ports, offers six USB Type-A ports, two 40 Gbps USB4 ports, and two 2.5 GbE ports, as well as Wi-Fi 7 and Bluetooth 5.4 wireless connectivity. It’s now available for $797.16 ($151.84 OFF) with the coupon code IX9CNXBFOFF. VZMORE iX9 Max specifications: SoC – Intel Core Ultra 9 185H CPU – 16-core (6P+8E+2LPE)/22-thread Meteor Lake-H processor @ up to 5.1 GHz with 24 MB cache GPU – Intel Arc graphics AI accelerator – Intel AI Boost NPU up to 11 TOPS (INT8); [...] The post VZMORE iX9 Max Mini PC Black Friday Deal: Now Only $797 (Sponsored) appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-78d92c83e509d2f7</guid>
-      <pubDate>Mon, 23 Nov 2026 04:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Potatoes Grow in Simulated Lunar Soil as Well as on Earth</title>
-      <link>https://hackaday.com/2026/11/22/potatoes-grow-in-simulated-lunar-soil-as-well-as-on-earth/</link>
-      <description>Popularized by a certain book about a Martian, growing potatoes in very non-Earth-like environments has become somewhat of a meme. Perhaps unsurprisingly, it’s not so far from actual science being …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-57c17fb8b38ce3e9</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>4-in-1 Raspberry Pi HAT combines RTL-SDR, LoRa, GPS, and RTC</title>
-      <link>https://www.cnx-software.com/2026/11/22/4-in-1-raspberry-pi-hat-combines-rtl-sdr-lora-gps-and-rtc/</link>
-      <description>Guangzhou-based HackerGadgets has launched a 4-in-1 Raspberry Pi HAT that offers RTL-SDR and LoRa connectivity, GPS and Beidou/GLONASS GNSS, and a PCF85063A real-time clock (RTC). The SDR part is implemented through an RTL2832U+R860 combo supporting 100 kHz to 1.74 GHz frequency and 100 kHz-28.8 MHz HF direct sampling. The HAT also features a Semtech SX1262 LoRa transceiver supporting the 860-960 MHz frequency band, 22 dBm max output power, and Meshtastic firmware. Users can select between U.FL and SMA versions depending on the type of antennas they plan to use. RTL-SDR/LoRa/GPS/RTC HAT specifications: Compatibility Raspberry Pi 3B, 4B, and 5 – Direct installation. Raspberry Pi Zero and Zero 2 W – Direct installation if the board has a 40-pin header; check overall height and power capacity. Software-defined radio (SDR) module Chips – Realtek RTL2832U + Rafael Micro R860 as used in many RTL-SDR USB dongles Frequency Range – 100 kHz – [...] The post 4-in-1 Raspberry Pi HAT combines RTL-SDR, LoRa, GPS, and RTC appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-7a02496faef5c057</guid>
-      <pubDate>Sun, 22 Nov 2026 03:40:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
