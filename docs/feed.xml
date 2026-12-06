@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:45:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:45:05 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Stop Motion and Modern 3D Printing</title>
+      <link>https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/</link>
+      <description>Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-f28fe3ebc585245b</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Freaking Metal Bending Lasers</title>
+      <link>https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/</link>
+      <description>For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But what if you used this warping …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-0bdf547bad5ffd43</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards</title>
+      <link>https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/</link>
+      <description>Radxa has introduced the CM-A7, a Raspberry Pi CM5-compatible Compute Module powered by an Allwinner A733 octa-core Arm Cortex-A76/A55 SoC with a 3 TOPS NPU, paired with up to 16GB of LPDDR5 memory and optional eMMC flash. The 55 x 40 mm compute module supports the Raspberry Pi Compute Module 5 IO board and other CM5 carrier boards, and targets embedded vision, robotics, and edge AI applications. The module also integrates a Gigabit Ethernet PHY, WiFi 6 and Bluetooth 5.4 wireless connectivity, and an audio codec, while HDMI 2.0, DisplayPort 1.4, MIPI DSI and CSI, USB 3.1 Gen 2, PCIe Gen 3, UFS 3.0 storage, and various low-speed peripherals are accessible through three 100-pin board-to-board connectors. Radxa CM-A7 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Coprocessor – Single-core RISC-V E902 real-time core @ up to 200 [...] The post Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-cea38ade68e46381</guid>
+      <pubDate>Sun, 06 Dec 2026 03:02:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adafruit New Products 12/4/2026 – Adafruit Newxie &amp; more!</title>
+      <link>https://blog.adafruit.com/2026/12/05/adafruit-new-products-12-4-2026-adafruit-newxie-more/</link>
+      <description>We’ve got the New nEw NEW for you right here This week we debuted 12 New Products. Visit www.adafruit.com/new for more info. Want to get new products info beamed straight into your inbox? New nEw NEWs From Adafruit is an email newsletter sent once a week to subscribers only. It features new products, special offers, […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-bd226a2537d04193</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Little LiDAR Goes a Long Way</title>
+      <link>https://www.hackster.io/news/a-little-lidar-goes-a-long-way-2cffe7f1582f</link>
+      <description>Add high-resolution LiDAR to your next project for less than $50 with this tiny, open source USB-C sensor.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-40352f4a83dcfaf2</guid>
+      <pubDate>Sat, 05 Dec 2026 20:22:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Artport: A History of Internet Art at The Whitney</title>
+      <link>https://blog.adafruit.com/2026/12/05/artport-a-history-of-internet-art-at-the-whitney/</link>
+      <description>Screenshots from select projects commissioned by the Whitney Museum of American Art for its artport website. Image courtesy New Information, via Whitney.org The Whitney is putting the internet on the walls. For 25 years the museum has collected net art through its online gallery space, and now Artport is bringing the works off the […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-2d5351f329bbbf0e</guid>
+      <pubDate>Sat, 05 Dec 2026 19:31:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems: adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support</title>
+      <link>https://blog.adafruit.com/2026/12/05/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support/</link>
+      <description>Developer ages2001 has released WINDRV, a driver pack for DOS, Windows 3.1 and Windows 9x on current PCs, as reported by Tom’s Hardware. It supports hardware as new as Socket AM5. WINAUDIO handles wave playback and recording, and it emulates a Sound Blaster 16 on integrated audio. WINDISK covers IDE, SATA and NVMe storage along […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-ef718d37cafa2b70</guid>
+      <pubDate>Sat, 05 Dec 2026 19:23:28 +0000</pubDate>
+    </item>
     <item>
       <title>SPICE, Only Better</title>
       <link>https://www.hackster.io/news/spice-only-better-cb00db10129a</link>
@@ -750,62 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-7a760d77184f1ff3</guid>
       <pubDate>Tue, 24 Nov 2026 14:35:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amiga never before heard stories with Rob Gemmell</title>
-      <link>https://blog.adafruit.com/2026/11/24/amiga-never-before-heard-stories-with-rob-gemmell/</link>
-      <description>Boing And Beyond has posted the full audio presentation from the AmiWest 2026 banquet, featuring industrial designer Rob Gemmell. The talk runs about 41 minutes. Gemmell designed the Amiga 500 case, and he covers that along with Amiga projects that didn’t ship. He also talks about his earlier work with George Lucas on Star Wars […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-ee4662114f243418</guid>
-      <pubDate>Tue, 24 Nov 2026 14:31:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>ICYMI: Python on Microcontrollers Newsletter: CircuitPython displayio on LVGL, MicroPython v1.30 Nears, Breadboard Simulator and More!</title>
-      <link>https://blog.adafruit.com/2026/11/24/icymi-python-on-microcontrollers-newsletter-circuitpython-displayio-on-lvgl-micropython-v1-30-nears-breadboard-simulator-and-more/</link>
-      <description>If you missed Monday’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! You’ll get one terrific newsletter each Monday, ad-free and spam-free. Note Thanksgiving Week (US) will have an abbreviated newsletter due to the holiday. From the Editor: Welcome to the latest […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-447b852da15d7927</guid>
-      <pubDate>Tue, 24 Nov 2026 14:29:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who is WEIRD? Thoughts on teaching with generative AI tools</title>
-      <link>https://www.raspberrypi.org/blog/who-is-weird-thoughts-on-teaching-with-generative-ai-tools/</link>
-      <description>Teaching is one of the most creative professions, and that creativity is reflected in the many innovative ways educators use generative AI tools in education. Many of us are experimenting with AI tools to help draft lesson plans, adapt activities for different learners, create code examples, and reduce some of the repetitive work that is… The post Who is WEIRD? Thoughts on teaching with generative AI tools appeared first on Raspberry Pi Foundation.</description>
-      <category>raspberry-pi-foundation</category>
-      <guid isPermaLink="false">circuits-18112f2c9af26019</guid>
-      <pubDate>Tue, 24 Nov 2026 11:36:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>ST VL53LB is the smallest FlightSense ToF ranging sensor at just 4.0 × 1.8 × 1.0 mm</title>
-      <link>https://www.cnx-software.com/2026/11/24/st-vl53lb-is-the-smallest-flightsense-tof-ranging-sensor-at-just-4-0-x-1-8-x-1-0-mm/</link>
-      <description>STMicroelectronics has just introduced the VL53LB (VL53LBCA), its smallest Time-of-Flight (ToF) ranging sensor, part of the FlightSense portfolio, with a size of just 4.0 × 1.8 × 1.0 mm. Like the earlier VL53L0X and VL53L1X models, it’s a single-zone ToF sensor featuring a 940 nm invisible vertical-cavity surface-emitting laser (VCSEL), but it offers a longer range of up to 8 meters and supports multi-object detection. It’s 30% smaller than the previous generation (VL53L3) and consumes just 50 µW in ULP mode, which makes it ideal for smartphones and space-constrained robotics and industrial systems. ST VL53LB key features and specifications: Low-power microcontroller running digital firmware Emitter – 940 nm invisible vertical-cavity surface-emitting laser (VCSEL) and its analog driver Distance ranging Histogram-based technology, with the possibility to output distance and raw histograms from the chip Detection Range 5mm up to 8+ m with up to 1% accuracy Longer range in dark room [...] The post ST VL53LB is the smallest FlightSense ToF ranging sensor at just 4.0 × 1.8 × 1.0 mm appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-9179d8d153659ed2</guid>
-      <pubDate>Tue, 24 Nov 2026 10:48:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>STMicroelectronics' VL53LB Shrinks Direct Time-of-Flight Distance Sensing — And Its Power Needs</title>
-      <link>https://www.hackster.io/news/stmicroelectronics-vl53lb-shrinks-direct-time-of-flight-distance-sensing-and-its-power-needs-352bb53c2d42</link>
-      <description>New entry in the FlightSense portfolio is the smallest yet, and draws just 50µW in its "ultra-low power" operating mode.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-ca35c511affdf3de</guid>
-      <pubDate>Tue, 24 Nov 2026 10:24:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>ASRock Industrial Univels the Intel-Powered Dual-Arm RBK-100 Robotics-in-a-Box Kit</title>
-      <link>https://www.hackster.io/news/asrock-industrial-univels-the-intel-powered-dual-arm-rbk-100-robotics-in-a-box-kit-5cb94feed937</link>
-      <description>Leader-and-follower arm system with depth-sensing camera links to a compact PC powered by an Intel Core Ultra chip.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-201d3bc8f36883e4</guid>
-      <pubDate>Tue, 24 Nov 2026 10:09:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>A real-time collaborative KiCAD</title>
-      <link>https://blog.adafruit.com/2026/11/23/github-junctioneda-junction-real-time-collaborative-kicad/</link>
-      <description>JunctionEDA has released Junction, a fork of KiCad where several people edit the same schematic and PCB at once, on the desktop or in a browser. It’s open source under GPLv3, the same license as KiCad. Projects are ordinary KiCad files, and files from KiCad 6 through 10 open as they are. The current release […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-47e95cfd9f280903</guid>
-      <pubDate>Mon, 23 Nov 2026 14:41:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
