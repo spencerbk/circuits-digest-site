@@ -5,8 +5,88 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Examining a vintage RAM chip, I find a counterfeit with an entirely different die inside</title>
+      <link>https://blog.adafruit.com/2026/12/07/examining-a-vintage-ram-chip-i-find-a-counterfeit-with-an-entirely-different-die-inside/</link>
+      <description>Ken Shirriff analyzed the die of a 74LS189, a static RAM chip from 1976. Robert Baruch bought the chip on eBay and took the die photos. The die held two small ROMs and a resistor ladder where rows of memory cells should be. Other details were off as well. The power and ground pads are […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-96de58435874e4cb</guid>
+      <pubDate>Mon, 07 Dec 2026 14:35:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>USB-LiDAR-VL53L9: USB accessory device with VL53L9 Time of Flight sensor</title>
+      <link>https://blog.adafruit.com/2026/12/07/github-remifm-usb-lidar-vl53l9-usb-accessory-device-with-vl53l9-time-of-flight-sensor-dtof-3d-lidar-6-axis-imu/</link>
+      <description>Remi De Coster has published USB-LiDAR-VL53L9 on GitHub. The USB-C board pairs STMicroelectronics’ VL53L9 time-of-flight LiDAR with a 6-axis motion sensor. The LiDAR measures distance by timing light pulses. It’s aimed at mobile robots and small drones. He designed the hardware in KiCad. The board shows up as a virtual serial port and sends data […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-5f50086bf539e1c4</guid>
+      <pubDate>Mon, 07 Dec 2026 14:29:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>MicroGUI: design ESP32 touch screens in your browser, no code needed</title>
+      <link>https://blog.adafruit.com/2026/12/07/microgui-design-esp32-touch-screens-in-your-browser-no-code-needed/</link>
+      <description>Rui Santos has released MicroGUI, firmware that turns an ESP32 touch display into its own screen editor. The display serves the editor, so screens are designed from a browser on a computer or phone. The firmware is flashed over USB once with a web flash tool. On first boot the board opens a setup network […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-40cbac2e14b4368c</guid>
+      <pubDate>Mon, 07 Dec 2026 14:10:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Purism Boosts the Librem 5 v2's Performance, Compatibility with Free SpacemiT K3 Chip Upgrade</title>
+      <link>https://www.hackster.io/news/purism-boosts-the-librem-5-v2-s-performance-compatibility-with-free-spacemit-k3-chip-upgrade-3d83ec450b2d</link>
+      <description>Plans to use the RVA22-based K1 have been shelved, and all Librem 5 v2 phones will now ship with the RVA23 K3 instead.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-2f127e3fb67ae02c</guid>
+      <pubDate>Mon, 07 Dec 2026 12:34:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>The z86_pc Puts a '90s Intel Pentium Pro PC into an Inexpensive AMD FPGA Board</title>
+      <link>https://www.hackster.io/news/the-z86-pc-puts-a-90s-intel-pentium-pro-pc-into-an-inexpensive-amd-fpga-board-c08d7cd7f462</link>
+      <description>The SystemVerilog project, created by "nand2mario," is positioned as the first open-source superscalar out-of-order x86 design.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-340b8d6a60ffc62e</guid>
+      <pubDate>Mon, 07 Dec 2026 12:05:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Our Favorite Atompunk Nipkow Drum Wristwatch</title>
+      <link>https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/</link>
+      <description>Granted, we’ve only ever seen one atomic-age Nipkow-drum-based wristwatch, but even if we had seen plenty, we would still showcase this one. [Sebastian Kraus]’s stunning timepiece is a beautiful mix …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-23a6aa51be978145</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>There is no AI without CS</title>
+      <link>https://www.raspberrypi.org/blog/there-is-no-ai-without-cs/</link>
+      <description>This Computer Science Education Week (CSEdWeek), I’m heading into classrooms in Georgia to spend time with students and teachers exploring how artificial intelligence (AI) actually works. Two of our Experience AI fellows will be there too, helping students understand what’s going on behind the AI models they hear about every day. Where does the data… The post There is no AI without CS appeared first on Raspberry Pi Foundation.</description>
+      <category>raspberry-pi-foundation</category>
+      <guid isPermaLink="false">circuits-6566d3fbc0972ab7</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display</title>
+      <link>https://www.cnx-software.com/2026/12/07/esp32-s3-watch-like-development-kit-features-1-69-inch-full-color-round-e-paper-display/</link>
+      <description>We’ve seen plenty of ESP32-based round display boards and rectangular e-paper display boards, but we had yet to see an ESP32-S3-powered circular color e-paper development kit. That’s just what the Waveshare ESP32-S3-ePaper-1.69-ER2 has to offer. The watch-like board offers 8MB PSRAM, 32MB SPI flash, two MEMS microphones, an external speaker, a 6-axis motion sensor, an RTC, and a USB-C port for power and programming. You can also connect a small 3.7V Li-ion battery for power with charging/discharging handled through a proper PMIC. Waveshare ESP32-S3-ePaper-1.69-ER2 specifications: SoC – Espressif ESP32-S3R8 CPU – Dual-core Tensilica LX7 microcontroller up to 240 MHz with vector instructions for AI acceleration Memory – 8MB PSRAM Wireless – WiFi 4 and Bluetooth 5.0 LE + Mesh connectivity Storage – 32MB SPI NOR flash, microSD card socket Display – 1.69-inch E6 full-color e-paper screen Resolution – 400 × 400 pixels Display color – E6 full color (E Ink Spectra [...] The post ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-4e0736ce587f2ef5</guid>
+      <pubDate>Mon, 07 Dec 2026 09:14:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)</title>
+      <link>https://www.cnx-software.com/2026/12/07/purism-librem-5-v2-risc-v-linux-smartphone-features-rva23-compliant-spacemit-k3-soc/</link>
+      <description>Purism Librem 5 v2 is a privacy-focused Linux smartphone powered by an RVA23-compliant SpacemiT K3 octa-core RISC-V processor paired with 8GB of RAM and 128GB of storage. The RISC-V Linux smartphone also features a 5.7-inch touchscreen display, 4G LTE, GPS, WiFi, and Bluetooth connectivity, front-facing and rear cameras, a microSD card slot, a 3.5mm audio jack, and hardware kill switches for camera/microphone, WiFi/Bluetooth, and cellular. Librem 5 v2 specifications: SoC – SpacemiT K3 CPU 8x 64-bit RISC-V X100 “big” cores clocked up to 2.4 GHz, RVA23 compliance; 130 KDMIPS performance (similar to RK3588) 8x RISC-V A100 AI Cores with support for up to 1024-bit RVV1.0 parallel computing, optimized for matrix operations. GPU – Imagination Technologies BXM4-64-MC1 GPU with Vulkan 1.3, OpenCL 3.0, and OpenGL ES 1.1/2.0/3.2 support VPU Video decoder – H.265, H.264, VP9 up to 4K @ 120 FPS Video encoder – H.265, H.264 up to 4K @ 60 FPS [...] The post Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-ec7acdbac0b994d1</guid>
+      <pubDate>Mon, 07 Dec 2026 04:35:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Suspend to RAM comes to Raspberry Pi 5</title>
+      <link>https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/</link>
+      <description>We’re releasing a preview of suspend to RAM for some Raspberry Pi 5 models and we'd like you to try it. The post Suspend to RAM comes to Raspberry Pi 5 appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-1fe0b8fbe4c6802b</guid>
+      <pubDate>Mon, 07 Dec 2026 04:17:00 +0000</pubDate>
+    </item>
     <item>
       <title>Stop Motion and Modern 3D Printing</title>
       <link>https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/</link>
@@ -726,86 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-28f380c3ebc6beee</guid>
       <pubDate>Wed, 25 Nov 2026 21:00:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Keep calm and carry Raspberry Pi: the computer in my three-day kit</title>
-      <link>https://www.raspberrypi.com/news/keep-calm-and-carry-raspberry-pi-the-computer-in-my-three-day-kit/</link>
-      <description>This Raspberry Pi kit will come in handy if the broadband or power goes out at home. The post Keep calm and carry Raspberry Pi: the computer in my three-day kit appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-404daf070e41b3d9</guid>
-      <pubDate>Wed, 25 Nov 2026 16:32:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adafruit Holiday Shipping Deadlines 2026</title>
-      <link>https://blog.adafruit.com/2026/11/25/adafruit-holiday-shipping-deadlines-2026/</link>
-      <description>Our team ships fast but the skies get crowded this time of year. With our early sale and clear shipping guidelines we hope to help you get ahead with time to spare; and avoid any holiday meltdowns. We’ve laid out our shipping deadlines for the 2026 season. Order early, build happy, and sleep tight. Adafruit […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-1690e6ff198072ac</guid>
-      <pubDate>Wed, 25 Nov 2026 14:00:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications</title>
-      <link>https://www.cnx-software.com/2026/11/25/graperain-allwinner-a733-system-on-module-and-development-board/</link>
-      <description>Graperain has recently launched the GR_A733_CV1 system-on-module powered by the Allwinner A733 octa-core Cortex-A76/A55 Edge AI SoC with a 3 TOPS NPU, and paired with up to 16GB DDR5 and up to 256GB eMMC flash or UFS storage. The company also introduced the GR_A733MB_V1.1 carrier and development board for the module, featuring HDMI, MIPI DSI, and DP USB-C display interfaces, GbE, WiFi 6, and Bluetooth 5.4 connectivity, various USB ports, UART connectors, a GPIO header, and more. Graperain GR_A733_CV1 – Allwinner A733 system-on-module Graperain GR_A733_CV1 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Single-core RISC-V E902 real-time core GPU – Imagination Technologies BXM-4-64 MC1 GPU with support for OpenGL ES 3.2, Vulkan 1.3, and OpenCL 3.0 VPU 4Kp60/8Kp24 H.265/VP9/AVS2 decoding, 4Kp30 H.264 decoding, 1080p60 MJPEG decoder 4Kp30 H.265/H.264 decoding, 4Kp15 MJPEG encoding AI accelerator – 3 TOPS [...] The post Graperain launches Allwinner A733 system-on-module and development board for Edge AI applications appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-f989482d626ca9fd</guid>
-      <pubDate>Wed, 25 Nov 2026 13:46:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hellbender's Tendryl Puts a Raspberry Pi CM5 and Hailo-8 Coprocessor to Work as a 12MP Smart Camera</title>
-      <link>https://www.hackster.io/news/hellbender-s-tendryl-puts-a-raspberry-pi-cm5-and-hailo-8-coprocessor-to-work-as-a-12mp-smart-camera-ba7398873e9a</link>
-      <description>Boxy edge-computing vision system includes Wi-Fi, Bluetooth, and wired Ethernet connectivity with PoE+ support.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-17f2f235731bfb6e</guid>
-      <pubDate>Wed, 25 Nov 2026 12:47:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Noetix Robotics' Boomy Is a Compact Humanoid Robot Targeting Newcomers' Programming Experiments</title>
-      <link>https://www.hackster.io/news/noetix-robotics-boomy-is-a-compact-humanoid-robot-targeting-newcomers-programming-experiments-9a9fa5034f7c</link>
-      <description>21-DoF bipedal platform can be controlled directly from a companion app, or programmed in a block-based environment, Python, or C++.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-9a8dc30adabfd206</guid>
-      <pubDate>Wed, 25 Nov 2026 12:05:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Game Boy Museum on a Cart Gives the Gift of Knowledge</title>
-      <link>https://hackaday.com/2026/11/25/game-boy-museum-on-a-cart-gives-the-gift-of-knowledge/</link>
-      <description>What’s in a name? Clearly a device named the Game Boy was designed to play games. The handheld game system has successfully done so for decades since releasing in the …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-db2eeacc31bc012f</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Shop This Year’s Holiday Sale!</title>
-      <link>https://blog.adafruit.com/2026/11/25/ohfudge15/</link>
-      <description>Shop this year’s holiday sale with code OhFudge15 for 15% off! The code is valid from Wednesday, November 25th through Monday, November 30th at 11:59 PM EST. We cannot retroactively apply the discount after your order has been placed so please remember to use the code! Discount does not apply to gift certificates, subscriptions, […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-51cfb8882dcec883</guid>
-      <pubDate>Wed, 25 Nov 2026 05:01:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Compact Edge AI camera packs Raspberry Pi CM5, Hailo-8 NPU, 12MP sensor, speaker and microphone</title>
-      <link>https://www.cnx-software.com/2026/11/25/compact-tendryl-edge-ai-camera-packs-raspberry-pi-cm5-hailo-8-npu-12mp-sensor-speaker-and-microphone/</link>
-      <description>Hellbender Tendryl Camera is an edge AI camera that integrates a Raspberry Pi CM5 module, a Hailo-8 AI accelerator, and a 12MP Raspberry Pi Camera Module 3, as well as a speaker and microphone, into a compact fanless enclosure. The camera features a CM5 module with 4GB of RAM, a 16GB eMMC flash, and a wireless module for WiFi 5 and Bluetooth 5.0 connectivity. Other features include a Gigabit Ethernet with PoE+, a full-sized HDMI output port, three USB-C ports for power, data, and OS flashing, a 6-axis IMU, and a temperature, humidity, and pressure sensor. The company says the Tendryl Camera is designed to quickly prototype and build computer vision applications. Tendryl Camera specifications: Compute Module – Raspberry Pi CM5 (CM5104016) SoC – Broadcom BCM2712 CPU – Quad-core Arm Cortex-A76 @ 2.4 GHz GPU – VideoCore VII @ 800 MHz with H.265 hardware video decoding Memory – 4GB RAM [...] The post Compact Edge AI camera packs Raspberry Pi CM5, Hailo-8 NPU, 12MP sensor, speaker and microphone appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-54ed420abb4ad6a6</guid>
-      <pubDate>Wed, 25 Nov 2026 04:21:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>TNY-360: the open-hardware quadruped robot dog that fixes itself</title>
-      <link>https://blog.adafruit.com/2026/11/24/tny-360-the-open-hardware-quadruped-robot-dog-that-fixes-itself/</link>
-      <description>Paul Loisil has designed the TNY-360, an open-hardware quadruped robot dog for education, written up on Open Electronics. It uses an ESP32-S3 to control the dog and the firmware has a function to calibrate itself. It also checks the build and tells the maker how to correct assembly mistakes. The leg servos are modified with […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-5979a49534daa879</guid>
-      <pubDate>Tue, 24 Nov 2026 22:45:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Giving my forgotten Android device a desk job</title>
-      <link>https://blog.adafruit.com/2026/11/24/giving-my-forgotten-android-device-a-desk-job/</link>
-      <description>Nick Indge, writing for Ars Technica, turned an old AllDoCube tablet into a desk display with PhoneBox, an open-source program that pairs an Android device with a PC. The tablet shows live performance and diagnostic information from the computer, along with other content. It’s MIT-licensed, runs on Android 5.0 or later, and the app is […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-7a760d77184f1ff3</guid>
-      <pubDate>Tue, 24 Nov 2026 14:35:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
