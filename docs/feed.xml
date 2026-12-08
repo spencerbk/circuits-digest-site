@@ -5,8 +5,72 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:45:05 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>ICYMI: The Python on Microcontrollers Newsletter: MicroPythonOS 0.23.0, Daily Pi OS Builds, MicroPython AI Policy Update and More!</title>
+      <link>https://blog.adafruit.com/2026/12/08/icymi-the-python-on-microcontrollers-newsletter-micropythonos-0-23-0-daily-pi-os-builds-micropython-ai-policy-update-and-more/</link>
+      <description>If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,328 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-f5b9e30cd511266a</guid>
+      <pubDate>Tue, 08 Dec 2026 14:43:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Graduate class introduces little-known Dutch artworks to the world #ArtTuesday</title>
+      <link>https://blog.adafruit.com/2026/12/08/graduate-class-introduces-little-known-dutch-artworks-to-the-world-arttuesday/</link>
+      <description>Peter Dizikes reports at MIT News on a graduate art history class that built a public exhibition from MIT’s own 17th-century Dutch and Flemish art. The works came to MIT decades ago through a donor’s bequest, and they stayed in storage for years. The show is “Appetite for Art: 17th-Century Dutch Works from the MIT […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-49d05d6123c40c07</guid>
+      <pubDate>Tue, 08 Dec 2026 14:28:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Raspberry Pi children’s NFC music player</title>
+      <link>https://blog.adafruit.com/2026/12/08/a-raspberry-pi-childrens-nfc-music-player/</link>
+      <description>Matthew Harmon built an NFC music player, featured in the Raspberry Pi Official Magazine. It’s a Raspberry Pi jukebox in a 3D printed case shaped like a robot, and it plays the tracks loaded onto it. Tapping an NFC tag starts the music. A child can pick a song by tapping one. It’s Matthew’s second […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-eb273ce7cef30c3f</guid>
+      <pubDate>Tue, 08 Dec 2026 14:14:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>CircuitPython Cranks It Up to 11</title>
+      <link>https://www.hackster.io/news/circuitpython-cranks-it-up-to-11-667b2e277415</link>
+      <description>CircuitPython 11 is here with 3D graphics, faster displays, USB camera support, and more room to run complex projects.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-a850bd201c16f230</guid>
+      <pubDate>Tue, 08 Dec 2026 13:08:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>The MiniForge A4 Puts an Ultra-Compact Four-Axis CNC Mill on Your Desk</title>
+      <link>https://www.hackster.io/news/the-miniforge-a4-puts-an-ultra-compact-four-axis-cnc-mill-on-your-desk-75f64a86921b</link>
+      <description>The footprint of a piece of A4 paper, if you don't count the optional dust collector, the MiniForge A4 takes aim at smaller projects.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-372defe6d1b4d58b</guid>
+      <pubDate>Tue, 08 Dec 2026 12:55:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Careful Cuts Hack the SwitchBot Dashboard</title>
+      <link>https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/</link>
+      <description>The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-3400e865c6980058</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller</title>
+      <link>https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller/</link>
+      <description>GIGABYTE’s latest family of BRIX mini PCs is based on Intel Core Series 3 “Wildcat Lake” processors and includes the GB-BRC7-350 (Core 7 350), GB-BRC5-320 (Core 5 320), and GB-BRC3-304 (Core 3 304). I would have said that it was yet another Wildcat Lake mini PC were it not for three oddities in the specs. First, the company claims it can support up to 96 GB of DDR5 SO-DIMM memory in a single slot (a Wildcat Lake limitation), and second, the M.2 Key-M socket lists UFS 3.1 alongside PCIe and SATA. Finally, the mini PC features a new Realtek RTL9151 2.5GbE controller/bridge instead of the more common RTL8125 2.5GbE controller. GIGABYTE BRIX Wildcat Lake specifications: SoC – Intel Core Series 3 “Wildcat Lake” processors GB-BRC7-350 – Intel Core 7 350 CPU – 6-core (2x P-cores + 4x LP-E cores), up to 4.8 GHz GPU – 2-core Intel Xe3 Graphics @ [...] The post GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-b17dfbe5f143d7cd</guid>
+      <pubDate>Tue, 08 Dec 2026 11:01:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block</title>
+      <link>https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/</link>
+      <description>The HiSilicon Hi3403V100 is a quad-core Cortex-A55 processor designed for 4K AI Vision applications such as smart cameras and drones, with 10.4 TOPS of AI performance and a motor control block for PTZ and autofocus. The chip also integrates a 4Kp60 H.265/H.264 video encoder/decoder, a 4K ISP with digital image stabilization and rolling-shutter correction, and a graphics engine for scaling and stitching multiple camera streams. It supports up to 8GB of memory and offers a range of interfaces such as MIPI CSI, HDMI Tx, Gigabit Ethernet, SDIO 3.0 for SD card and WiFi, PCIe and so on. HiSilicon Hi3403V100 specifications: CPU cores Quad-core Arm Cortex-A55 processor @ 1.4 GHz with 32KB I-Cache, 32KB D-Cache / 512KB L3 cache 32-bit MCU @ 500MHz with 32KB I-Cache, 32KB D-Cache / 64KB TCM ISP Time-division multiplexed processing of multiple sensor inputs 3A (AE/AWB/AF), user-adjustable Fixed pattern noise (FPN) removal Defective pixel correction and [...] The post HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-d13d9752fc6d789d</guid>
+      <pubDate>Tue, 08 Dec 2026 04:39:39 +0000</pubDate>
+    </item>
     <item>
       <title>Examining a vintage RAM chip, I find a counterfeit with an entirely different die inside</title>
       <link>https://blog.adafruit.com/2026/12/07/examining-a-vintage-ram-chip-i-find-a-counterfeit-with-an-entirely-different-die-inside/</link>
@@ -742,70 +806,6 @@
       <category>hackaday</category>
       <guid isPermaLink="false">circuits-a160a298d291a546</guid>
       <pubDate>Thu, 26 Nov 2026 12:00:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Coolest Projects Spain 2026: Young creators shine in Gavà</title>
-      <link>https://www.raspberrypi.org/blog/coolest-projects-spain-2026-young-creators-shine-in-gava/</link>
-      <description>On Saturday 24 October, young tech creators gathered at Espai Jove La Casa Gran in Gavà for Coolest Projects Spain, a lively celebration of young people and their digital projects. Organised by DEQ4Future, the event welcomed 29 creators who shared projects ranging from games to hardware builds to web apps. Here are some project highlights… The post Coolest Projects Spain 2026: Young creators shine in Gavà appeared first on Raspberry Pi Foundation.</description>
-      <category>raspberry-pi-foundation</category>
-      <guid isPermaLink="false">circuits-e381315dcc022f64</guid>
-      <pubDate>Thu, 26 Nov 2026 11:03:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>VZMORE iX9 Max review – Part 2: An Intel Core Ultra 9 185H Windows 11 mini PC tested with different power modes</title>
-      <link>https://www.cnx-software.com/2026/11/26/vzmore-ix9-max-review-part-2-an-intel-core-ultra-9-185h-windows-11-mini-pc-tested-with-different-power-modes/</link>
-      <description>When we checked out the hardware of the VZMORE iX9 Max mini PC with an unboxing and a teardown in this first part of the review, we noted that the Intel Core Ultra 9 185H mini PC’s motherboard was identical to the one found in the GEEKOM IT13 Max. So in the more detailed Windows 11 Pro review, we’ve decided to focus on the main differences, notably the NVMe SSD, the wireless module, and cooling solution. The VZMORE mini PC also implements three power modes at 20W, 40W, and 65W, so we’ll run our usual benchmarks such as PCMark 10, 3DMark, and PassMark PerformanceTest 11 at different power levels, as well as measure fan noise and power consumption in different conditions. We will compare our results with the GEEKOM IT13 Max throughout the review. Software overview and features testing The System-&gt;About menu confirms we have an iX9_Max mini PC powered [...] The post VZMORE iX9 Max review – Part 2: An Intel Core Ultra 9 185H Windows 11 mini PC tested with different power modes appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-94fc89fee4e31c1b</guid>
-      <pubDate>Thu, 26 Nov 2026 10:06:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Toolkit For Identifying RFID Tags</title>
-      <link>https://hackaday.com/2026/11/26/a-toolkit-for-identifying-rfid-tags/</link>
-      <description>Let’s say you happen across a random RFID or NFC tag. You look at it… it’s in a form factor you haven’t seen before and it’s not easily describable enough …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-6c8c36bcfff79df3</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>From the mail bag…</title>
-      <link>https://blog.adafruit.com/2026/11/26/from-the-mail-bag-815/</link>
-      <description>From the mail bag! I just have to say that I love everything about Adafruit and its founder LadyAda. In the process of tinkering and building various things over the years, I’ve come to just accept that every piece of electronics I buy is going to be cheap import junk with probably a 20%+ failure […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-e2f1a9d56b2a2531</guid>
-      <pubDate>Thu, 26 Nov 2026 06:30:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU</title>
-      <link>https://www.cnx-software.com/2026/11/26/banana-pi-bpi-m2c-sbc-features-unisoc-uis7885-soc-with-5g-cellular-connectivity-8-tops-npu/</link>
-      <description>I don’t think we’ve ever seen an SBC based on a UNISOC mobile chip, but the Banana Pi BPI-M2C offers exactly that, with a UIS7885 octa-core Arm Cortex-A76/A55 SoC featuring an 8 TOPS NPU and 5G cellular + GNSS connectivity. The SBC also comes with 4GB LPDDR4X, 128GB eMMC flash, HDMI and MIPI DSI display interfaces, a 3.5mm audio jack, a MIPI CSI camera connector, Gigabit Ethernet, WiFi 5, Bluetooth 5.4, four USB 2.0 ports, and a 40-pin GPIO header for expansion. Banana Pi BPI-M2C specifications: SoC – UNISOC T820 (UIS7885) Octa-core CPU – 1x Cortex-A76 core @ 2.7 GHz + 3x Cortex-A76 cores @ 2.3 GHz + 4x Cortex-A55 cores @ 2.1 GHz GPU – Arm Mali-G57, up to 850 MHz NPU – IMG AX3596, up to 988 MHz, up to 8 TOPS VDSP – VQ7 DSP, up to 1014 MHz Manufacturing process – 6 nm System Memory – [...] The post Banana Pi BPI-M2C SBC features UNISOC UIS7885 SoC with 5G cellular connectivity, 8 TOPS NPU appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-6728a24007321944</guid>
-      <pubDate>Thu, 26 Nov 2026 03:29:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
-      <link>https://blog.adafruit.com/2026/11/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-25/</link>
-      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-c121c98ada905ba8</guid>
-      <pubDate>Wed, 25 Nov 2026 22:12:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>PSA: Staying Safe on Hackster</title>
-      <link>https://www.hackster.io/news/psa-staying-safe-on-hackster-29afb2219309</link>
-      <description>Stay safe on Hackster by spotting suspicious messages, avoiding risky links, protecting your account, and reporting anything that looks off.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-1867fe89d8281d63</guid>
-      <pubDate>Wed, 25 Nov 2026 21:39:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>From the Adafruit Learn System: Thanksgiving Robotic Turkey Hand</title>
-      <link>https://blog.adafruit.com/2026/11/25/from-the-adafruit-learn-system-thanksgiving-robotic-turkey-hand/</link>
-      <description>This project expands upon the well-worn technique of using a hand tracing to make a turkey, but adapts it to create a moving, talking, interactive piece of Thanksgiving art. Check out the learn guide and make your own before guests arrive!</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-28f380c3ebc6beee</guid>
-      <pubDate>Wed, 25 Nov 2026 21:00:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
