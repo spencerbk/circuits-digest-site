@@ -5,8 +5,88 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/09/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-9-2/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-b77e6bad58d68333</guid>
+      <pubDate>Wed, 09 Dec 2026 14:14:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>DOS Without the Bloat</title>
+      <link>https://www.hackster.io/news/dos-without-the-bloat-b4d6c04c41ed</link>
+      <description>BM-DOS turns your Raspberry Pi into a bare-metal vintage PC, complete with a retro BIOS interface, tunable specs, and networking.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-d61e324638e924b4</guid>
+      <pubDate>Wed, 09 Dec 2026 13:50:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications</title>
+      <link>https://www.cnx-software.com/2026/12/09/efinix-titanium-edge-ti125-fpga-development-kit-targets-vision-and-edge-ai-applications/</link>
+      <description>Efinix’s Titanium Edge Ti125 F225 development kit is designed to help developers evaluate and prototype FPGA-based embedded vision and edge AI applications. Based on the new Titanium Ti125 FPGA introduced last July, the kit features two high-speed MIPI interfaces for image sensor connectivity, 8 Gbit DDR3/3L memory, 128 Mbit SPI flash, a USB 3.2 Type-C port, a USB-C debug connector, and various buttons and LEDs. Efinix Titanium Edge Ti125 F225 Development Kit specifications: FPGA – Efinix Ti125F225C4 112,792 logic elements 5.9 Mb 10K RAM blocks 288 DSP blocks 7 PLLs 36 high-voltage I/Os 95 high-speed I/Os (MIPI 1.5 Gbps) 110 high-soeed I/O (MIPI 2.5 Gbps) Package – 225-ball BGA Memory – 8-Gbit x 16 DDR3/3L memory 1.5-V/1.35-V power supply Supports x8 width, up to 1,333 MT/s or x16 width, up to 800 MT/s Storage 128-Mbit SPI NOR flash memory MicroSD card slot USB – USB 3.2 Gen 1 interface and [...] The post Efinix Titanium Edge Ti125 FPGA development kit targets Vision and Edge AI applications appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-e20681e8aafed0c3</guid>
+      <pubDate>Wed, 09 Dec 2026 13:33:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>NYPL TechConnect Classes #CSEdWeek #CSEdWeek #CSBelongsInEveryClassroom</title>
+      <link>https://blog.adafruit.com/2026/12/09/nypl-techconnect-classes-csedweek/</link>
+      <description>Join the New York Public Library for their TechConnect classes. The program runs throughout the year – expand on what you’ve picked up during CSEdWeek all year long! The New York Public Library‘s TechConnect program helps adults develop confidence in their computer skills and grow more comfortable in today’s digital world. TechConnect offers more than […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-024cadc851b380f1</guid>
+      <pubDate>Wed, 09 Dec 2026 13:30:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>PINE64 Announces a "Pilot Batch" Production Run of PineTime Pro Watches — and a FOSDEM '27 Giveaway</title>
+      <link>https://www.hackster.io/news/pine64-announces-a-pilot-batch-production-run-of-pinetime-pro-watches-and-a-fosdem-27-giveaway-02d1b4b56830</link>
+      <description>With hardware finalized, attention turns — as always — to software, with community developers invited to assist.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-58ff2b5e985632ea</guid>
+      <pubDate>Wed, 09 Dec 2026 13:13:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Run a local LLM – AI Projects with Raspberry Pi</title>
+      <link>https://www.raspberrypi.com/news/run-a-local-llm-ai-projects-with-raspberry-pi/</link>
+      <description>Enjoy this snippet from a chapter in ‘AI Projects with Raspberry Pi’, one of the newer titles from Raspberry Pi Press. The post Run a local LLM – AI Projects with Raspberry Pi appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-a87fa65bc8542671</guid>
+      <pubDate>Wed, 09 Dec 2026 12:42:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exploring the Intel 8087’s Logarithm Algorithms</title>
+      <link>https://hackaday.com/2026/12/09/exploring-the-intel-8087s-logarithm-algorithms/</link>
+      <description>Among the instructions provided by Intel’s 8087 FPU the logarithm algorithms were probably the most daunting to implement, requiring a relatively slow approximation approach which [Ken Shirriff] deciphers in a …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d4cf8395cf9ba922</guid>
+      <pubDate>Wed, 09 Dec 2026 12:16:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW</title>
+      <link>https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/</link>
+      <description>Raspberry Pi has released a preview of suspend-to-RAM for the Raspberry Pi 5, Raspberry Pi Compute Module 5 (CM5), Raspberry Pi 500, and Raspberry Pi 500+ running Raspberry Pi OS, basically all devices with BCM2712 chips. The new low-power (sleep) mode reduces power consumption to 230 mW–370 mW on the Raspberry Pi 5 while preserving the operating system and application state in RAM, allowing the system to resume without going through the usual boot process. The feature works by shutting down the CPU and most peripherals while keeping the SDRAM in self-refresh mode, which alone consumes around 25mW. Most of the remaining power is consumed by the BCM2712 SoC, RP1 I/O controller, and Ethernet PHY. When used with the official Raspberry Pi USB-C power supply, the total power consumption at the wall is typically around 450mW and remains below 600mW in suspend-to-RAM mode. Raspberry Pi suspend-to-RAM features and requirements: Supported [...] The post Raspberry Pi 5’s suspend-to-RAM support lowers power consumption to as low as 230mW appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-9149a4f3f883b9d4</guid>
+      <pubDate>Wed, 09 Dec 2026 09:33:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Shop the 2026 Holiday Gift Guide Sale</title>
+      <link>https://blog.adafruit.com/2026/12/09/littletree15/</link>
+      <description>Add the code LittleTree15 to your cart to get 15% off in stock items featured in this year’s holiday gift guide through Sunday, December 20th at 11:59PM ET! Some restrictions apply. This code is only applicable to products featured in our 2026 Holiday Gift Guide. We cannot add the discount after your order is placed […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-040d21ff582c8008</guid>
+      <pubDate>Wed, 09 Dec 2026 05:01:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module</title>
+      <link>https://www.cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module/</link>
+      <description>SECO SOM-SMARC-Dragonwing-IQ8 is a SMARC 2.2 system-on-module powered by the 40 TOPS Qualcomm Dragonwing QCS8275 octa-core Arm Cortex-A78/A55 Edge AI SoC found in the Arduino VENTUNO Q SBC. The SMARC module features up to 32 GB of LPDDR5(x) memory, up to 1 TB of UFS 3.1 storage, and a TPM 2.0 security chip. All I/Os are accessible through a standard 314-pin MXM 3.0 edge connector, including DP and LVDS display interfaces, 2.5GbE and GbE networking, PCIe Gen4 x4, and more. SECO SOM-SMARC-Dragonwing-IQ8 specifications: SoC – Qualcomm Dragonwing IQ8 QCS8275-0-AA or QCS8275-0-AC CPU – Octa-core Kryo Gen 6 (Arm Cortex-A78/A55) processor GPU – Adreno A623 @ 877 Hz AI accelerator -Hexagon Tensor AI Processor (NPU) up to 40 dense TOPS ISP – Qualcomm Spectra 692/690 ISP System Memory – Up to 32GB LPDDR5/LPDDR5X Storage – Up to 1TB UFS 3.1 Gen4 2-lane drive 314-pin MXM 3.0 edge connector Storage – SDIO [...] The post SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-4df88e81a63fed0f</guid>
+      <pubDate>Wed, 09 Dec 2026 04:57:33 +0000</pubDate>
+    </item>
     <item>
       <title>ICYMI: The Python on Microcontrollers Newsletter: MicroPythonOS 0.23.0, Daily Pi OS Builds, MicroPython AI Policy Update and More!</title>
       <link>https://blog.adafruit.com/2026/12/08/icymi-the-python-on-microcontrollers-newsletter-micropythonos-0-23-0-daily-pi-os-builds-micropython-ai-policy-update-and-more/</link>
@@ -726,86 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-184adc14ff6a8dc4</guid>
       <pubDate>Fri, 27 Nov 2026 17:00:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
-      <link>https://blog.adafruit.com/2026/11/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-27-3/</link>
-      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-f8e32af76e163245</guid>
-      <pubDate>Fri, 27 Nov 2026 15:55:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Classic Pokemon Goes Widescreen</title>
-      <link>https://hackaday.com/2026/11/27/classic-pokemon-goes-widescreen/</link>
-      <description>There are a great many handheld gaming platforms on the market these days, many of which are specifically designed for emulating old console games. They can be a great way …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-0d4de37533a2c650</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Seeed Studio Launches a "Light Customization" Service for Its reComputer Range</title>
-      <link>https://www.hackster.io/news/seeed-studio-launches-a-light-customization-service-for-its-recomputer-range-35f7311a070c</link>
-      <description>New Seeed Fusion offering lets you add storage, communications modules, cameras, and more ahead of your project's deployment.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-97783ebc60702a2f</guid>
-      <pubDate>Fri, 27 Nov 2026 10:45:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC</title>
-      <link>https://www.cnx-software.com/2026/11/27/shimetapi-pico-g1-a-compact-ai-vision-linux-sbc-powered-by-goke-gk7206-4k-camera-soc/</link>
-      <description>ShiMetaPi Pico-G1 is a compact development board with Ethernet and MIPI CSI connectors designed for AI Vision applications and powered by a GOKE GK7206 dual-core Cortex-A7 SoC with 128MB or 256MB on-chip DDR3L memory. The board also features a 16MB SPI flash and a microSD card for storage, a USB Type-C port for power and OS flashing, an RTC battery connector, and two 20-pin GPIO headers for expansion with I2C, UART, PWM, SPI, and so on. ShiMetaPi Pico-G1 specifications: SoC – GOKE GK7206 CPU Dual-core Cortex-A7 processor clocked up to 1.0 GHz RISC-V coprocessor up to 400 MHz GPU – N/A VPU – H.265 / H.264 hardware encoder ISP – 2F-WDR, AI NR, 3DNR, LDC; input up to 3840 x 2160 @ 20 fps NPU – 1.0 TOPS On-chip Memory – 128MB DDR3L (GK7206V11A) or 256MB DDR3L (GK7206V12A) Storage 16 MB NOR flash MicroSD card slot Camera Interface – 4-lane [...] The post ShiMetaPi Pico-G1 – A compact AI Vision Linux SBC powered by GOKE GK7206 4K camera SoC appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-9691d039dc63d5e4</guid>
-      <pubDate>Fri, 27 Nov 2026 10:37:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Remote play GTA VI with Raspberry Pi and Greenlight</title>
-      <link>https://www.raspberrypi.com/news/remote-play-gta-vi-with-raspberry-pi-and-greenlight/</link>
-      <description>We show you how to play your new favourite game on your Raspberry Pi. The post Remote play GTA VI with Raspberry Pi and Greenlight appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-bb39d817726d51a2</guid>
-      <pubDate>Fri, 27 Nov 2026 10:14:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>usb-rea generates a Linux driver for your Windows-only USB gadget</title>
-      <link>https://www.cnx-software.com/2026/11/27/usb-rea-generates-a-linux-driver-for-your-windows-only-usb-gadget/</link>
-      <description>usb-rea is an MIT-licensed tool for people who own a USB gadget that only ships with a Windows program. It captures packets while you use the Windows app and generates a pyusb driver for Linux. Many years ago, I had to reverse-engineer a USB video capture card, whose vendor didn’t want to work with a company specializing in “small-volume production”. I had to capture the packets with Wireshark and manually implement code to replay URB (USB Request Block) packets using libusb, while paying close attention to timings. A tool like usb-rea would have been useful at the time. More specifically, usb-rea captures USB traffic with USBPcap or usbmon while the user clicks through the vendor app and labels the actions. The open-source program then infers the command structure (constants, counters, value fields, lookup tables, CRCs) and writes a Markdown protocol report plus a standalone Linux driver. The developer, Emir Mrkaljevic, [...] The post usb-rea generates a Linux driver for your Windows-only USB gadget appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-5e451d80607ae381</guid>
-      <pubDate>Fri, 27 Nov 2026 08:02:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Waveshare ESP32-S3-Touch-LCD-3.49 gets open-source retro firmware with clock, internet radio, games…</title>
-      <link>https://www.cnx-software.com/2026/11/27/waveshare-esp32-s3-touch-lcd-3-49-gets-open-source-retro-firmware-with-clock-internet-radio-games/</link>
-      <description>Phosphor is an open-source firmware for the Waveshare ESP32-S3-Touch-LCD-3.49 wide display (640×172) devkit that turns it into a retro desk gadget. The firmware implements a clock with alarm, weather, internet radio, timers, touchable pixel scenes, three games, and small tools in four different styles, namely VFD, C64, Amiga, and Atari 2600. Phophor firmware highlights Written in Arduino C++; the radio on one of the ESP32-S3 cores, and the UI on the other core Clock and alarm Internet radio with genre buttons, dancing couple, and equalizer; supports Radio Browser, MP3 and AAC streams Three games – Blackjack, Lighthouse Keeper, and Runner Other screens – Fish tank, Lighthouse, Ocean liner, focus timer, snowy cabin, hourglass, coin flip, etc… Settings Theme – select between VFD, C64 (16 colors), Amiga (32 out of 4096 colors), and Amiga 2600 (4 colors by line) styles Time/date, units, language, brightness QR code for other settings (e.g., WiFi [...] The post Waveshare ESP32-S3-Touch-LCD-3.49 gets open-source retro firmware with clock, internet radio, games… appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-5422286c5f1b614c</guid>
-      <pubDate>Fri, 27 Nov 2026 03:26:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Happy Thanksgiving 2026!</title>
-      <link>https://blog.adafruit.com/2026/11/26/happy-thanksgiving-2026/</link>
-      <description>The folks here are Adafruit would like to wish each and every one of you a Happy Thanksgiving! We would also like to thank you for the support – we’re excited to keep growing with you. To celebrate Thanksgiving this year we wanted to focus on all that we’re thankful for, so we asked our […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-2d7b94f813974e43</guid>
-      <pubDate>Thu, 26 Nov 2026 21:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
-      <link>https://blog.adafruit.com/2026/11/26/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-26-2/</link>
-      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-399ac065306cc901</guid>
-      <pubDate>Thu, 26 Nov 2026 18:00:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>NASA’s Perseverance and Odyssey Teams Investigate Technical Issues</title>
-      <link>https://hackaday.com/2026/11/26/nasas-perseverance-and-odyssey-teams-investigate-technical-issues/</link>
-      <description>Teams over at NASA are currently dealing with two major issues affecting the Perseverance rover and the 2001 Mars Odyssey orbiter, with the former losing one of its two UHF radios and …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-a160a298d291a546</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:24 +0000</pubDate>
     </item>
   </channel>
 </rss>
