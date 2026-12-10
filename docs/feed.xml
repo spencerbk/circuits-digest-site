@@ -5,8 +5,72 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Christmas Gift Card Holder #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/10/christmas-gift-card-holder-3dthursday-3dprinting/</link>
+      <description>Pitshaftshares: A print-in-place gift card holder — prints in a single run. Choose from preset text: ‘Merry Christmas,’ ‘Joyeux Noël,’ ‘Frohe Weihnachten,’ or a minimalist template for custom text in Bambu Studio. Merry Christmas variant: 49 min, 1 plate, 4.7★. Blank text variant: 37 min, 1 plate, 4.9★. 0.2mm layer, 2 walls, 15% infill. By […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-7740589f55c82121</guid>
+      <pubDate>Thu, 10 Dec 2026 14:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>🎂🍰Happy Birthday, Ada Lovelace🍰 🎂</title>
+      <link>https://blog.adafruit.com/2026/12/10/%f0%9f%8e%82%f0%9f%8d%b0happy-birthday-ada-lovelace%f0%9f%8d%b0-%f0%9f%8e%82/</link>
+      <description>Today we celebrate our namesake and the first computer programer – Ada Lovelace!! The pioneering mathematician was born 211 years ago today. You can see we like to post about Ada. More from Britannica: Ada Lovelace, in full Ada King, countess of Lovelace, original name Augusta Ada Byron, Lady Byron, (born December 10, 1815, Piccadilly […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-f0e0f560c3aeaa53</guid>
+      <pubDate>Thu, 10 Dec 2026 13:26:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage</title>
+      <link>https://www.cnx-software.com/2026/12/10/jetway-f35-twl3-a-3-5-inch-intel-n150-sbc-for-industrial-control-factory-automation-and-digital-signage/</link>
+      <description>Jetway F35-TWL3 3.5-inch SBC is powered by a quad-core Intel N150 Twin Lake SoC and targets industrial control, factory automation, and digital signage applications. It supports up to 32GB of DDR5 SO-DIMM memory, NVMe and/or SATA storage, and features HDMI, DisplayPort, and LVDS/eDP display interfaces, two GbE ports, M.2 sockets for wireless and cellular connectivity, four USB ports, and a range of serial and GPIO headers. Jetway F35-TWL3 specifications SoC – Intel Processor N150 CPU – Quad-core processor @ 800 MHz / 3.6 GHz (Turbo) with 6MB cache GPU – 24EU Intel UHD graphics @ 1.0 GHz TDP – 6W System Memory – Up to 32GB DDR5 4800 MHz via 1x SO-DIMM socket (as advertised, the maximum should be 64GB RAM) Storage NVMe SSD via M.2 Key-M socket SATA III connector + SATA power connector Display Interfaces 2x HDMI 2.1 TMDS ports up to 4096 x 2160 @ 60Hz DP 1.4A [...] The post Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-df21b8faf8e4cbf9</guid>
+      <pubDate>Thu, 10 Dec 2026 13:14:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Twisted Spiral Christmas Tree Ornament #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/10/twisted-spiral-christmas-tree-ornament-3dthursday-3dprinting/</link>
+      <description>NoNameTooshares: A twisted spiral Christmas tree ornament printed in Vase Mode using only a few grams of filament. Works with a standard 12mm Christmas ball hook OR a printed cap-with-hook (included). Press-fit and glue-on cap versions listed — glue-on preferred (press-fit not guaranteed). Vase Mode parts can be fragile — use a scraper when removing […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-c1bf1b37535d318e</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Riscfruit Laboratory's FramePico2 Packs a Raspberry Pi RP2354 Dev Board Into Any Framework Laptop</title>
+      <link>https://www.hackster.io/news/riscfruit-laboratory-s-framepico2-packs-a-raspberry-pi-rp2354-dev-board-into-any-framework-laptop-96b9e095e9d2</link>
+      <description>Open-hardware expansion card focuses on the microcontroller's two RISC-V cores, rather than the more commonly-used Arm cores.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-bfc670f07dbff201</guid>
+      <pubDate>Thu, 10 Dec 2026 12:36:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Faradaic Printer Extrudes, Electroplates</title>
+      <link>https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/</link>
+      <description>[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d554682ad885ae26</guid>
+      <pubDate>Thu, 10 Dec 2026 11:19:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Orange Pi AIFLY Hi3403V100 AI Vision SBC targets drones, robots, battery-powered camera applications</title>
+      <link>https://www.cnx-software.com/2026/12/10/orange-pi-aifly-hi3403v100-ai-vision-sbc-targets-drones-robots-battery-powered-camera-applications/</link>
+      <description>Orange Pi AI FLY is a single board computer (SBC) powered by a HiSilicon Hi3403V100 SoC delivering up to 10.4 TOPS of AI performance, and mostly made for drones, robots, and other battery-powered smart camera applications. The board comes with up to 8GB of LPDDR4x memory, supports eMMC or SPI flash storage, and offers HDMI 2.0 and MIPI DSI display interfaces, two MIPI CSI connectors for stereo vision, an audio jack, Gigabit Ethernet, WiFi 5, and Bluetooth 5.0 connectivity, four USB ports, and a 40-pin GPIO header for expansion. Orange Pi AI FLY specifications: SoC – HiSilicon Hi3403V100 CPU – Quad-Core ARM Cortex-A55 @ 1.4GHz MCU – 32-bit MCU @ 500MHz ISP – 4K AI-ISP VPU H.264/H.265 multi-stream encoding 3840 × 2160 @ 60fps + 1280 × 720 @ 30fps 7680 × 4320 @ 15fps H.264/H.265/MPEG-4 multi-stream decoding – 3840 × 2160 @ 60fps + 1920 × 1080 @ [...] The post Orange Pi AIFLY Hi3403V100 AI Vision SBC targets drones, robots, battery-powered camera applications appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-98e2d743587c4b22</guid>
+      <pubDate>Thu, 10 Dec 2026 09:12:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding)</title>
+      <link>https://www.cnx-software.com/2026/12/10/dragon-labs-cr-8-8-channel-coherent-sdr-supports-up-to-8-mhz-per-channel-25-mhz-to-1750-mhz-tuning-range/</link>
+      <description>Dragon Labs CR-8 is an affordable, 8-channel coherent SDR receiver that supports 8 MHz per channel and can tune from 25 MHz to 1750 MHz. The CR-8 was designed by Alexandre Rouma, the developer of the popular SDR++ software. It uses a Lattice ECP5 FPGA, a Microchip MCP37211-200 12-bit ADC, and eight Rafael Micro tuners, and connects to the host via a USB 3.0 Type-C connector. Dragon Labs CR-8 specifications: Main chips (subject to change) FPGA – Lattice ECP5 LFE5U-85F, also runs a soft 6502 CPU Tuners – 8x Rafael Micro R820T2 ADC – Microchip MCP37211-200, an 8-channel, 12-bit converter USB 3.0 to FIFO bridge – FTDI FT601 Clock generator – Si5351C, fed by a 25 MHz TCXO, 2.5 ppm over -20°C to +85°C (-4°F to 185°F) Phase calibration synthesizer – TI LMX2572LP Key features Channels – 8 Bandwidth – 8 MHz per channel Sample Depth – 12-bit Tuning Range: [...] The post Dragon Labs CR-8 8-channel coherent SDR supports up to 8 MHz per channel, 25 MHz to 1750 MHz tuning range (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-512c4b8c7a6fdba5</guid>
+      <pubDate>Thu, 10 Dec 2026 04:44:55 +0000</pubDate>
+    </item>
     <item>
       <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
       <link>https://blog.adafruit.com/2026/12/09/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-9-2/</link>
@@ -742,70 +806,6 @@
       <category>hackaday</category>
       <guid isPermaLink="false">circuits-bbfc96ea9658ced2</guid>
       <pubDate>Sun, 29 Nov 2026 06:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>The return of the Xenon flash bug – Radxa Dragon Q8B edition</title>
-      <link>https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/</link>
-      <description>As I’m reviewing the Radxa Dragon Q8B single board computer, I noticed the board would hang (black screen, no SSH access) every time I took a photo with my DSLR camera. Let’s investigate. After running sbc-bench.sh on the board successfully, I switched to the glmark2-es2-wayland 3D graphics benchmark. It ran well for a while, but I noticed the board would just hang after a while… I initially thought the graphics stack in the Armbian image might have an issue. I gave up and opened the CNX Software website in Chromium to take a photo for the review, and the board hung again right when I took a photo. I thought to myself there must definitely be an issue with the graphics stack, as the board was even unstable while browsing. But then, my brain finally woke up, and I had a “wait a minute!” moment. So I power-cycled the board [...] The post The return of the Xenon flash bug – Radxa Dragon Q8B edition appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-996b948e120eb30d</guid>
-      <pubDate>Sun, 29 Nov 2026 04:13:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meet The Rockefeller Center Christmas Tree</title>
-      <link>https://blog.adafruit.com/2026/11/28/meet-the-rockefeller-center-christmas-tree/</link>
-      <description>Next week on Wednesday, December 2, the Rockefeller tree will be lit up! This year the tree is a Norway Spruce from West Edmeston, New York. It is 76 feet tall, 50 feet in diameter, weighs 11 tons and was 75 years old [rip] Via Rockefeller Center What I look for is a tree you’d […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-20044ab0a911b329</guid>
-      <pubDate>Sat, 28 Nov 2026 18:27:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
-      <link>https://blog.adafruit.com/2026/11/28/the-python-on-microcontrollers-newsletter-subscribe-for-free-11-27-2/</link>
-      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-23cec14c35050134</guid>
-      <pubDate>Sat, 28 Nov 2026 15:55:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Robot Jellyfish Swims On Solar Power</title>
-      <link>https://hackaday.com/2026/11/28/robot-jellyfish-swims-on-solar-power/</link>
-      <description>Jellyfish are fun, gloopy creatures that have a unique swimming style very much of their own. [Robert Skinner] has managed to emulate the vibes of these unique creatures with a …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-78d6a90bd21c8535</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who Resurrected the Electric Car?</title>
-      <link>https://hackaday.com/2026/11/28/who-resurrected-the-electric-car/</link>
-      <description>There are a few cars that serve as touchstones of the state-of-the-art, even if they weren’t necessarily a commercial success. Some only survive as memories, but a restored EV1 has …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-7f62b663d119843a</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux</title>
-      <link>https://www.cnx-software.com/2026/11/28/vzmore-ix9-max-mini-pc-review-part-3-ubuntu-26-04-linux/</link>
-      <description>After checking out the hardware with an unboxing and a teardown of the VZMORE iX9 Max mini PC in the first part of the review, we tested the Intel Core Ultra 9 185H Meteor Lake mini PC on Windows 11 Pro using different “V-Boost Pro” power modes and compared the results to the very similar GEEKOM IT13 Max model in the second part. We’ve now had time to install Ubuntu 26.04.1 and test how well the VZMORE iX9 Max mini PC works under Linux. The review includes a system overview, a Bluetooth fix, benchmarks, WiFi 6 throughput testing, a stress test to evaluate the thermal performance of the cooling solution, and measurements of fan noise and power consumption. Again, we compared the VZMORE iX9 Max to the GEEKOM IT13 Max since both are based on the same motherboard with differences in storage, wireless module, and mechanical design. Ubuntu 26.04 System [...] The post VZMORE iX9 Max mini PC review – Part 3: Ubuntu 26.04 Linux appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-3dcc6b48cf5398ea</guid>
-      <pubDate>Sat, 28 Nov 2026 08:06:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Can an SNES Run an LLM?</title>
-      <link>https://www.hackster.io/news/can-an-snes-run-an-llm-02242594bb5e</link>
-      <description>Benj Edwards pushed local AI to the extreme by running an LLM on a real, unmodified SNES.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-bc6f637a69231032</guid>
-      <pubDate>Fri, 27 Nov 2026 20:44:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Grill Thermometer Dashboard #AdafruitIO</title>
-      <link>https://blog.adafruit.com/2026/11/27/grill-thermometer-dashboard-adafruitio-2/</link>
-      <description>If you’re still grilling this year, why not make your own thermometer dashboard so you can spend more time with family, friends, and/or football. Cook your meats and non-meats with ultimate instrumentation! The Grill Thermometer Dashboard lets you monitor common Bluetooth LE temperature probes over the internet — thanks to the dual BLE/WiFi capabilities of […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-184adc14ff6a8dc4</guid>
-      <pubDate>Fri, 27 Nov 2026 17:00:34 +0000</pubDate>
     </item>
   </channel>
 </rss>
