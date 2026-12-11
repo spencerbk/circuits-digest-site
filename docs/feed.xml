@@ -5,8 +5,88 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>New Project Brings Nifty Features to SteamVR Lighthouse Trackers</title>
+      <link>https://hackaday.com/2026/12/11/new-project-brings-nifty-features-to-steamvr-lighthouse-trackers/</link>
+      <description>The VR world may have largely moved to camera-based tracking, but the original SteamVR “Lighthouse” base stations are still in widespread use. [YusufOzmen01]’s openhouse driver and firmware brings new features …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d38c230d0dd127ca</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/11/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-11-2/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-4fbedf2492d47388</guid>
+      <pubDate>Fri, 11 Dec 2026 10:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package</title>
+      <link>https://www.cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/</link>
+      <description>M5Stack Stamp-S3 Mini module is a smaller version of the company’s Stamp-S3A that adds 8MB of PSRAM thanks to a 7x7mm ESP32-S3-PICO-1-N8R8 system-in-package. The new ESP32-S3 module still features 8MB of flash, but offers slightly fewer GPIOs (27 vs 29), doesn’t come with any button, gets an external IPEX-1 antenna instead of an onboard 3D antenna, and implements a built-in battery charger. M5Stamp-S3A specifications: System-in-Package – Espressif Systems ESP32-S3-PICO-1-N8R8 SiP CPU Dual-core 32-bit Xtensa LX7 microcontroller with AI vector instructions up to 240MHz RISC-V ULP co-processor Memory – 512KB SRAM, 8MB PSRAM Storage – 8MB flash Wireless 2.4 GHz WiFi 4, 20 MHz and 40 MHz bandwidth, IEEE 802.11 b/g/n protocol, up to 150 Mbps Bluetooth 5, Bluetooth Mesh, with support for 125 Kbps, 500 Kbps, 1 Mbps, 2 Mbps bitrates, long-range mode USB – USB Type-C port for power and programming Expansion 2.54mm and 1.27mm pitch headers and castellated [...] The post M5Stack Stamp-S3 Mini module shrinks, yet adds 8MB PSRAM thanks to ESP32-S3-PICO-1-N8R8 system-in-package appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-780cd2d21738aae8</guid>
+      <pubDate>Fri, 11 Dec 2026 10:13:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Who Says a Raspberry Pi Can’t Run DOS!</title>
+      <link>https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/</link>
+      <description>Ever since the first Raspberry Pi appeared in 2012, people have been using them to run emulators. Even the original Pi could emulate a 1990s PC very slowly, we remember …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-440bff87e368c769</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reducing Raspberry Pi’s carbon footprint with the right low-power modes</title>
+      <link>https://www.raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes/</link>
+      <description>Changing how a Raspberry Pi waits can cut its yearly energy use and carbon footprint by up to 87%. The post Reducing Raspberry Pi’s carbon footprint with the right low-power modes appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-e638c8b4a0957096</guid>
+      <pubDate>Fri, 11 Dec 2026 08:50:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more</title>
+      <link>https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/</link>
+      <description>AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit is now available with advanced I/Os, low-power operation, high-speed transceivers, integrated LPDDR4X/5/5X memory controllers, and hard IP (e.g., PCIe Gen4). We previously noted the existence of the development kit when covering the Kintex UltraScale+ Gen 2 mid-range FPGA family last February, but details were sparse at the time. Since it’s now for sale, AMD has released more technical details, so let’s take a closer look. AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit (EK-SCU200-G) specfications: FPGA – AMD Spartan UltraScale+ XCSU200P-2SBVA1024E 219K logic cells 100K CLB LUTs 384 DSP slices 26.79 Mbit total RAM 2x LPDDR4x/5 memory controllers 8x 16.375 Gb/s or 12.5 Gb/s transceivers PCIe Gen4 x8 or 2x Gen4 x4 Up to 572 I/O pins System Controller – AMD Kria K24 SoM MPSoC – Custom-built Zynq Ultrascale+ XCK24 Quad-core Arm Cortex-A53 processor up to 1.3 GHz Dual-core Arm Cortex-R5F real-time processor up to [...] The post $2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-91328f46f31f7107</guid>
+      <pubDate>Fri, 11 Dec 2026 08:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules</title>
+      <link>https://www.cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules/</link>
+      <description>Waveshare RPI-HMI-21.5H-ACCE is a 21.5-inch All-in-One touch display designed to work with Raspberry Pi SBCs, as well as Computer Modules through an adapter board. The solution features a 1920×1080 IPS panel with 10-point touch support. Raspberry Pi boards can connect directly without cables, but other boards and computers can make use of the HDMI and USB-C ports on the main box. Audio is supported through built-in stereo speakers and a standard 3.5mm audio jack. Waveshare RPI-HMI-21.5H-ACCE specifications: Supported boards Raspberry Pi 3A+/4A/4B/5B and Zero 2W single board computers Raspberry Pi Compute Module 4/5 with CM4-to-Pi4 or CM5-to-Pi5 adapter Display 21.5-inch IPS display panel Resolution – 1920 × 1080 Viewing angle – 178 degrees Brightness – 500 cd/m² Colors – 16.7M Color gamut – Up to 72% NTSC Touch panel 10-point capacitive touch panel Optical bonding tempered glass, 6H hardness Inputs (when not using a Raspberry Pi) Display – HDMI port [...] The post The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-e79d878c434e424d</guid>
+      <pubDate>Fri, 11 Dec 2026 03:56:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Christmas Snowman Tea Light #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/10/christmas-snowman-tea-light-3dthursday-3dprinting/</link>
+      <description>Maxx_Designshares: Add a cozy Christmas atmosphere to your home with this delightful snowman tealight holder. The warm glow shining through the patterned surface creates a festive and charming accent for your winter decorations download the files on: https://makerworld.com/en/models/1966269-christmas-snowman-tea-light Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-1cd0c3c8a456884f</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jumbo Christmas Tree Light Hanging Bulb Vase Mode #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/10/jumbo-christmas-tree-light-hanging-bulb-vase-mode-3dthursday-3dprinting/</link>
+      <description>Shared by im.jackharvest on Maker World: These are VERY easy to make, and are FAST to print. Similar decor is sold at Walmart for $30 per bulb. Yuck! This one comes in 3 flavors: JUMBO (H2 Series Printers) MEGA (P1 Series Printers) I-THINK-I-CAN (A1 Mini) [Incoming] Download the files and learn more Every Thursday is […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-a19e68206cfc5fbd</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Maker Renaissance At Maker Faire Shenzhen 2026</title>
+      <link>https://makezine.com/article/maker-news/the-maker-renaissance-at-maker-faire-shenzhen-2026/</link>
+      <description>There is a particular kind of magic in Shenzhen. Part of it comes from the region’s place as a lynchpin of technological innovation—a place where ideas can become prototypes and prototypes turn into products. It’s a city where hardware isn’t an abstraction. It’s something you can touch, modify, break, improve, and build again. And that […] The post The Maker Renaissance At Maker Faire Shenzhen 2026 appeared first on Make: DIY Projects and Ideas for Makers.</description>
+      <category>makezine</category>
+      <guid isPermaLink="false">circuits-09fb04b86051b4b9</guid>
+      <pubDate>Thu, 10 Dec 2026 21:06:08 +0000</pubDate>
+    </item>
     <item>
       <title>Christmas Gift Card Holder #3DThursday #3DPrinting</title>
       <link>https://blog.adafruit.com/2026/12/10/christmas-gift-card-holder-3dthursday-3dprinting/</link>
@@ -726,86 +806,6 @@
       <category>hackster-news</category>
       <guid isPermaLink="false">circuits-aa607bb04176433a</guid>
       <pubDate>Mon, 30 Nov 2026 12:42:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rotating String Instrument</title>
-      <link>https://hackaday.com/2026/11/30/rotating-string-instrument/</link>
-      <description>What do you get when you cross a bicycle wheel with a harp? If you’re lucky, something like [Keizo Ishibashi]’s new, as-yet-unnamed rotating stringed instrument, which you can hear in action …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-6f1e990baf9d39c5</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0</title>
-      <link>https://www.cnx-software.com/2026/11/30/sbc-os-releases-armbian-26-11-dietpi-v10-9-and-plaid-pi-plus-7-0/</link>
-      <description>SBC vendor images are not always up to the task, but there are projects like Armbian, DietPi, or even board-specific images like Plaid Pi Plus that can provide a better experience. The most popular option is probably Armbian, which provides Debian- and Ubuntu-based images for a wide range of boards, and the Armbian 26.11 release was out on November 25. That said, I’ve also seen the lightweight, Debian-based DietPi project used in a range of projects, with the latest version 10.9 released on November 21, 2026, and if you own an Orange Pi 5 Plus, the audio-focused Plaid Pi Plus 7.0 desktop image might be worth a look. Armbian 26.11 release Armbian is released every quarter. The latest Armbian 26.11 release focuses on three main topics: a kernel CVE backporting program, a new first-run experience, and board and bootloader modernization across the Rockchip, Sunxi, and Qualcomm families. Armbian 26.11 highlights: [...] The post SBC OS releases – Armbian 26.11, DietPi v10.9 , and Plaid Pi Plus 7.0 appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-1f2587ffa5a6680f</guid>
-      <pubDate>Mon, 30 Nov 2026 07:49:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>EEVblog 1788 – AI put in a PCB Spark Gap, will it work?</title>
-      <link>https://www.eevblog.com/2026/11/30/eevblog-1788-ai-put-in-a-pcb-spark-gap-will-it-work/</link>
-      <description>Answering a question from X, will this PCB Spark Gap put in by Fable AI actually do anything? https://x.com/Michaelskywal/status/2126349958160732327 00:00 – Question , will this PCB Spark Gap put in by Fable AI actually do anything? 04:49 – What does a PCB Spark Gap do? 06:25 – Rule of thumb spark gap formula 08:07 – …</description>
-      <category>eevblog</category>
-      <guid isPermaLink="false">circuits-15402d8d9237ce29</guid>
-      <pubDate>Mon, 30 Nov 2026 06:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>EEVblog 1787 – Top 5 Jellybean Diodes</title>
-      <link>https://www.eevblog.com/2026/11/30/eevblog-1787-top-5-jellybean-diodes/</link>
-      <description>Dave’s Top 5 Jellybean Diodes 00:00 – The Top 5 Jelly Bean Diodes 01:19 – What is a Jellybean component? 04:53 – The 1N4148 / 1N914 Signal diode 16:03 – BAT54 Dual Schottky signal diode 24:52 – Beware of non-industry standard prefixes and suffixes 25:50 – BAV99 Dual PN diode 29:02 – 1N400x Power PN …</description>
-      <category>eevblog</category>
-      <guid isPermaLink="false">circuits-55a61f5ef44f7316</guid>
-      <pubDate>Mon, 30 Nov 2026 06:05:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>EEVblog 1786 – OWON ADS3500A 500MHz Oscilloscope TEARDOWN</title>
-      <link>https://www.eevblog.com/2026/11/30/eevblog-1786-owon-ads3500a-500mhz-oscilloscope-teardown/</link>
-      <description>Teardown of the OWON ADS3500A 12 bit 500MHz android based oscilloscope. https://en.owon.com.cn/productsdetail/ads3000a-series-12-bits-multifunction-digital-oscilloscope.html 00:00 – OWON ADS3500A 12 bit 500MHz android based oscilloscope 01:02 – Is it secretly recording your lab conversations? 03:36 – Teardown 04:36 – Bodge! 08:27 – Thermal analysis 09:38 – WTF, thermal pads going NOWHERE? 13:07 – Talking Dave head PCB analysis …</description>
-      <category>eevblog</category>
-      <guid isPermaLink="false">circuits-55ac12c9719f2b0e</guid>
-      <pubDate>Mon, 30 Nov 2026 06:02:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP-IDF User Guide for ESP32-P4, SDK v5.4.5</title>
-      <link>https://www.espressif.com/en/node/11693</link>
-      <description>Language English ESP32-P4The ESP-IDF Programming Guide provides an extensive overview of official development framework by Espressif for its SoCs, enabling the creation of robust and efficient embedded applications. It covers everything from setting up the development environment to advanced features like network protocols, security, and peripheral drivers, offering developers the tools they need for seamless integration and development.v5.4.5Monday, November 30, 2026https://docs.espressif.com/projects/esp-idf/en/v5.4.5/esp32p4/index.htmlSend add/update notification to subscribers: Product type: SoCsDocument Type: GuideDoc Status: Show</description>
-      <category>espressif</category>
-      <guid isPermaLink="false">circuits-5e8903086e7c9690</guid>
-      <pubDate>Mon, 30 Nov 2026 04:19:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP-IDF User Guide for ESP32-H2, SDK v5.4.5</title>
-      <link>https://www.espressif.com/en/node/11689</link>
-      <description>Language English ESP32-H2The ESP-IDF Programming Guide provides an extensive overview of official development framework by Espressif for its SoCs, enabling the creation of robust and efficient embedded applications. It covers everything from setting up the development environment to advanced features like network protocols, security, and peripheral drivers, offering developers the tools they need for seamless integration and development.v5.4.5Monday, November 30, 2026https://docs.espressif.com/projects/esp-idf/en/v5.4.5/esp32h2/index.htmlSend add/update notification to subscribers: Product type: SoCsDocument Type: GuideDoc Status: Show</description>
-      <category>espressif</category>
-      <guid isPermaLink="false">circuits-1c679a40fbbc84e8</guid>
-      <pubDate>Mon, 30 Nov 2026 04:17:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>3D Printed Pocket Watch For People With Big Pockets</title>
-      <link>https://hackaday.com/2026/11/29/3d-printed-pocket-watch-for-people-with-big-pockets/</link>
-      <description>In this case, we mean “big pockets” quite literally — it wouldn’t cost much to print all the parts for [Nerd3D]’s 3D-printed pocket watch, but at the size of an …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-fcffe638dee01cde</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Building an Interferometer with a Single Laser Diode</title>
-      <link>https://hackaday.com/2026/11/29/building-an-interferometer-with-a-single-laser-diode/</link>
-      <description>For measuring extremely small displacements, there’s no substitute for an interferometer: these instruments use interference between two beams of light to track shifts in optical path length, reaching resolutions measured …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-652bf33fed5d3d97</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32 DevKit Becomes Retro-Style Desk Gadget</title>
-      <link>https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/</link>
-      <description>Some days you want to break out KiCAD and go an an epic journey of hardware hacking. Other days, you look at the myriad dev kits on the market, and …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-bbfc96ea9658ced2</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
