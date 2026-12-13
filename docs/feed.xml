@@ -5,8 +5,56 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 14:45:05 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Commodore 128 Ship Tracker Learns ADS-B</title>
+      <link>https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/</link>
+      <description>A couple of months ago we first brought you word of AIS4CBM, a project to display real-time Automatic Identification System (AIS) data on the Commodore 128. But as impressive as …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-36f4cb05d9fca175</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reviving a Mini Laptop with a Custom SSD</title>
+      <link>https://hackaday.com/2026/12/13/reviving-a-mini-laptop-with-a-custom-ssd/</link>
+      <description>The Sony Vaio P-series mini laptops were impressive computers for their time: lightweight, small enough to fit in a pocket, with a high-resolution display and a sturdier build than most …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-227e7caadf31e96f</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta Muse Charm – A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity</title>
+      <link>https://www.cnx-software.com/2026/12/13/meta-muse-charm-a-snapdragon-wear-elite-powered-pocket-ai-assistant-with-5g-redcap-cellular-connectivity/</link>
+      <description>Meta Muse Charm is a keychain-sized AI assistant built around a Qualcomm Snapdragon Wear Elite SoC with 4GB RAM and 64GB of onboard storage. Designed to give access to the company’s Muse personal AI agent without needing a nearby smartphone, the device features a 2-inch OLED touchscreen, 5G RedCap, WiFi 6, Bluetooth 6.0, and GPS. The device also integrates a 9MP rear camera, a 5MP front-facing camera, a three-microphone array and a speaker for voice interaction, and a fingerprint sensor for authentication. The 72-gram device features a translucent enclosure with an IP54 rating and a rechargeable battery good for up to 24 hours on a single charge. Meta Muse Charm specifications: SoC – Qualcomm Snapdragon Wear Elite CPU – Five-core Arm processor with one Cortex-A78 core at up to 2.1 GHz and four Cortex-A55 cores GPU – Qualcomm Adreno GPU AI accelerator – Qualcomm Hexagon NPU delivering up to 12 [...] The post Meta Muse Charm – A Snapdragon Wear Elite-powered pocket AI assistant with 5G RedCap cellular connectivity appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-6997acd50b99f00d</guid>
+      <pubDate>Sun, 13 Dec 2026 04:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adafruit New Products this Week</title>
+      <link>https://blog.adafruit.com/2026/12/12/adafruit-new-products-this-week-5/</link>
+      <description>This week we debuted 8 New Products. Keep up with all the new at Adafruit.com/NEW. Want to get new products info beamed straight into your inbox? New nEw NEWs From Adafruit is an email newsletter sent once a week to subscribers only. It features new products, special offers, exciting original content, and more. Sign-up for […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-4d73ed8ea71a370d</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Cyberdeck with a Lot of Heart</title>
+      <link>https://www.hackster.io/news/a-cyberdeck-with-a-lot-of-heart-c202be3bffab</link>
+      <description>This Raspberry Pi-powered cyberdeck hides a custom mechanical keyboard and trackball inside a Polly Pocket playset.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-e8b71bef7099000f</guid>
+      <pubDate>Sun, 13 Dec 2026 00:41:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>NASA’s Guide to Aerodynamics</title>
+      <link>https://blog.adafruit.com/2026/12/12/nasas-guide-to-aerodynamics/</link>
+      <description>Translation and Rotation described in the Basic Object Motion module NASA has a ton of great resources if: you’re a teacher, interested in flight, or just interested in learning. This course on aerodynamics will have you feeling the wind with dozens of lessons and learning modules. The word comes from two Greek words: aerios, […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-8aa7587e61dae4a8</guid>
+      <pubDate>Sat, 12 Dec 2026 18:32:07 +0000</pubDate>
+    </item>
     <item>
       <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
       <link>https://blog.adafruit.com/2026/12/12/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-12-3/</link>
@@ -758,54 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-84d7ed540a3da1bb</guid>
       <pubDate>Wed, 02 Dec 2026 11:02:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Windows 10/11 Arm on Rockchip RK3576 boards with open UEFI firmware, GPU and NPU drivers, MaskROM installer</title>
-      <link>https://www.cnx-software.com/2026/12/02/windows-10-11-arm-on-rockchip-rk3576-boards-with-open-uefi-firmware-gpu-and-npu-drivers-maskrom-installer/</link>
-      <description>After working on reverse-engineering the NPU on the Rockchip RK3576, Jiaxing Hu (Ga Hing Woo) has now brought up Windows 10/11 on Arm on the Rockchip RK3576 with open-source UEFI firmware (EDK2), GPU and NPU drivers, and a web interface to flash the UEFI firmware and installer app. The solution has been tested on three Rockchip RK3576 boards: LCKFB TaishanPi 3M, ArmSoM CM5-IO, and Radxa ROCK 4D. More specifically, Windows 11 23H2 (build 22631) on all three, and Windows 10 (19041 to 19045) on the TaishanPi 3M and CM5-IO. A notable limitation is that Windows 11 24H2 and later cannot run because they need Armv8.1 atomics, and the Cortex-A72/A53 cores are only Armv8.0. The project is comprised of five repositories: UEFI firmware (edk2-rk3576) with ACPI for Windows and a device tree for Linux, a boot-time system picker for dual-boot setups, and Simplified Chinese menus. Windows drivers (woa-rk3576): eMMC, SD, NVMe, [...] The post Windows 10/11 Arm on Rockchip RK3576 boards with open UEFI firmware, GPU and NPU drivers, MaskROM installer appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-09913cbbe7b99285</guid>
-      <pubDate>Wed, 02 Dec 2026 07:57:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>retro-bionic: a circuit board to run retro hardware CPUs</title>
-      <link>https://blog.adafruit.com/2026/12/01/retro-bionic-a-circuit-board-to-run-retro-hardware-cpus/</link>
-      <description>Tadashi G. Takaoka has published Bionic on GitHub. It runs real vintage processors, a great many different ones. A chip like the Z80 goes into a ZIF socket. It can be stepped one bus cycle at a time from a terminal. A Teensy 4.1 is wired to all of the pins of the processor. It […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-1adaf626b5f80f6e</guid>
-      <pubDate>Tue, 01 Dec 2026 14:26:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>ICYMI: The Python on Microcontrollers Newsletter: CircuitPython 11 Beta, VS Code Decline, 700 CP Boards, Dabao Support and More!</title>
-      <link>https://blog.adafruit.com/2026/12/01/icymi-the-python-on-microcontrollers-newsletter-circuitpython-11-beta-vs-code-decline-700-cp-boards-dabao-support-and-more/</link>
-      <description>If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,335 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-274278f89ca3fc9f</guid>
-      <pubDate>Tue, 01 Dec 2026 14:16:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter</title>
-      <link>https://www.cnx-software.com/2026/12/01/sonoff-launches-pro-ct-pro-3pct120-three-phase-wi-fi-power-meter/</link>
-      <description>SONOFF has finally launched its first three-phase Wi-Fi smart power meter: the Pro CT (PRO-3PCT120), equipped with three 120A current transformers (CTs). That means people with a three-phase, four-wire installation can now use one device instead of three separate single-phase devices like the POW Ring. The company says active energy measurement meets IEC Class 0.5 accuracy requirements, and the device supports both Wi-Fi and Ethernet connectivity, along with Modbus TCP (Ethernet) and Modbus RTU (RS485) for easy integration with Building Management Systems (BMS) and Energy Management Systems (EMS). SONOFF Pro CT (PRO-3PCT120) specifications: Current transformer Type – Clip-on CT sensor Inner Diameter – 16mm Measurement Type – Real-time measurement of electrical parameters in three-phase AC systems (voltage / current / active power / apparent power / energy / power factor / frequency) Voltage Range – 100~260V ±0.5% Current Range – 0~120A ±1% (0.1~0.25A) and ±0.5% (0.25~120A) Power Accuracy – ±1% [...] The post SONOFF launches Pro CT (PRO-3PCT120) three-phase Wi-Fi power meter appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-e3cf886348c5849f</guid>
-      <pubDate>Tue, 01 Dec 2026 13:40:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Commodore That Lives Up to Its Name</title>
-      <link>https://www.hackster.io/news/a-commodore-that-lives-up-to-its-name-34f536711b97</link>
-      <description>AIS4CBM puts a 40-year-old Commodore 128 back to work as a real-time ship tracking system capable of monitoring 1,000 vessels.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-7805c6ea04277071</guid>
-      <pubDate>Tue, 01 Dec 2026 13:39:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Arduino UNO Q Gets a Little Protection, in the Form of a Brand-New Official Enclosure</title>
-      <link>https://www.hackster.io/news/the-arduino-uno-q-gets-a-little-protection-in-the-form-of-a-brand-new-official-enclosure-260234029220</link>
-      <description>A combination of hard acrylic and soft silicone provides bump protection, improved friction, and retains carrier board compatibility.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-45b53f552842f3b5</guid>
-      <pubDate>Tue, 01 Dec 2026 13:21:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
