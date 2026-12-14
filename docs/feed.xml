@@ -5,8 +5,80 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 14:45:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:45:09 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>A Helicopter the Size of a Coin</title>
+      <link>https://www.hackster.io/news/a-helicopter-the-size-of-a-coin-f0c93f5ce65c</link>
+      <description>Coin-Copter is a coin-sized, one-gram helicopter that can stabilize itself in flight and lift more than four times its own weight.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-52b07547bfc841ae</guid>
+      <pubDate>Mon, 14 Dec 2026 13:18:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adafruit’s Top Blog Posts of 2026 #AdafruitRewind</title>
+      <link>https://blog.adafruit.com/2026/12/14/adafruits-top-blog-posts-of-2026-adafruitrewind/</link>
+      <description>We are winding back the year to see what our readers wanted most. An iron ring and glowing orbs balance out the policy and decompiles for 2026’s top blog posts. 10.) MenuetOS: a PC operating system written totally in assembly 9.) You Bought Zuck’s Ray-Bans. Now Someone in Nairobi Is Watching You Poop. 8.) […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-c7a690b2b5123d3f</guid>
+      <pubDate>Mon, 14 Dec 2026 13:16:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering</title>
+      <link>https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/</link>
+      <description>Ronetix RNX-OSM-CARRIER v2.0 is a carrier board for Open Standard Modules (OSM v1.2) in sizes S, M, and L that features an LGA622 socket to easily switch between modules. OSM modules are designed to be soldered on a carrier board, but during development and when testing OSM modules during production, it’s not always practical to solder modules on a carrier board, especially when evaluating multiple OSM solutions. The Ronetix carrier board fixes that. Ronetix RNX-OSM-CARRIER v2.0 specifications: LGA662 socket for OSM v1.2 modules compatible with sizes S, M, and L. Custom-designed press plate in the lid made to fit a specific module (made from a 3D STEP model) Storage – MicroSD card slot Display Interfaces – HDMI, dual-channel LVDS, MIPI-DSI (Raspberry Pi CM4 IO board pinout), RGB display headers Camera Interfaces – 2x 4-lane MIPI-CSI connectors (Raspberry Pi CM4 IO board pinout) Audio – PMOD Type 7 (I2S) connector, e.g., [...] The post Ronetix OSM v1.2 carrier board with LGA662 socket enables module switching without soldering appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-08265018a24a3b6a</guid>
+      <pubDate>Mon, 14 Dec 2026 13:13:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cheap Hotplate Gets Brain Transplant, New Enclosure</title>
+      <link>https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure/</link>
+      <description>There’s no shortage of cheap hot plates on Amazon and AliExpress, and for the price, they’re handy enough tools to have around for basic reflowing tasks or to quickly strip …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-bf530c069ccafb55</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pironman 5 Ultra – A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets</title>
+      <link>https://www.cnx-software.com/2026/12/14/pironman-5-ultra-a-raspberry-pi-5-enclosure-with-built-in-ups-two-m-2-pcie-sockets/</link>
+      <description>When I reviewed the Pironman 5 Pro MAX Raspberry Pi 5 enclosure, I was also sent a PiPower 5 UPS board. While the UPS solution worked, it wasn’t ideal because the board had to connect to the 40-pin GPIO connector, and both the batteries and UPS board were mounted outside the enclosure instead of inside. SunFounder has now launched a proper Raspberry Pi 5 case with a built-in UPS using a 7.4V/2000 mAh battery. The Pironman 5 Ultra still features two M.2 PCIe sockets for NVMe storage or AI accelerators, three PWM Fans, a small information OLED, built-in speakers, full-size HDMI ports, and more. Pironman 5 Ultra enclosure specifications: Designed for the Raspberry Pi 5 and compatible SBCs Storage Pironman 5 Dual NVMe PiP supporting 2x M.2 2230, 2242, 2260, or 2280 NVMe SSDs at up to PCIe 2.0 x1 speeds due to the switch used; RAID 0/1 support MicroSD [...] The post Pironman 5 Ultra – A Raspberry Pi 5 enclosure with built-in UPS, two M.2 PCIe sockets appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-4a7640e11f74c9de</guid>
+      <pubDate>Mon, 14 Dec 2026 09:12:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>RP2040 Fills in For Webcam</title>
+      <link>https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam/</link>
+      <description>Video calls and meetings have become commonplace these days for many of us. But unless you’re the one leading the discussion or presenting something, your visual representation is usually limited …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d083807bd8fb1fc7</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Goodreads Readers’ Favorite Science Fiction of 2026 #SciFiSunday</title>
+      <link>https://blog.adafruit.com/2026/12/14/goodreads-readers-favorite-science-fiction-of-2026-scifisunday/</link>
+      <description>Checkout Goodreads’ reader voted favorite science fiction of the year. Matt Dinniman’s Dungeon Crawler Carl series continues to dominate in 2026 with book 8, A Parade of Horribles, garnering over two times as many votes as the first runner up. The other top picks were: Victorious by Victoria Schwab, We Burned So Bright by […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-edbb086f5c3e5240</guid>
+      <pubDate>Mon, 14 Dec 2026 06:39:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>VZMORE Early Christmas Deals: Save Big on the Flagship AX9 Max and Core Ultra 9 iX9 Max Mini PCs (Sponsored)</title>
+      <link>https://www.cnx-software.com/2026/12/14/vzmore-early-christmas-deals-save-big-on-the-flagship-ax9-max-and-core-ultra-9-ix9-max-mini-pcs/</link>
+      <description>Mini PC manufacturer VZMORE has launched early Christmas 2026 deals for its AMD Ryzen AI 9 HX 470-powered AX9 Max and Intel Core Ultra 185H-powered iX9 Max mini computers, offering up to a 27% discount. VZMORE AX9 Max mini PC VZMORE AX9 Max specifications: SoC – AMD Ryzen AI 9 HX 470 CPU – 12-core/24-thread processor (4x Zen 5, 8x Zen 5c) clocked at up to 5.2 GHz GPU – 16-core AMD Radeon 890M clocked at up to 3.1 GHz AI accelerator – 55 TOPS Ryzen AI NPU; Up to 86 combined TOPS Power Modes Silent – 45 W Balanced – 54 W Performance – 65 W System Memory – 32GB dual-channel DDR5 SO-DIMM memory; upgradeable up to 256GB Storage 1TB NVMe SSD in M.2 2280 PCIeGen4 x4 socket; upgradeable up to 4 TB M.2 2230 PCIe Gen4 x4 SSD socket; up to 1 TB Full-size SD 4.0 card slot [...] The post VZMORE Early Christmas Deals: Save Big on the Flagship AX9 Max and Core Ultra 9 iX9 Max Mini PCs (Sponsored) appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-81c79501c3851ec4</guid>
+      <pubDate>Mon, 14 Dec 2026 04:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, 2026 Holiday Gift Guide &amp; More!</title>
+      <link>https://blog.adafruit.com/2026/12/13/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-2026-holiday-gift-guide-more/</link>
+      <description>ADAFRUIT WEEKLY EDITORIAL ROUND-UP We’ve got so much happening here at Adafruit that it’s not always easy to keep up! Don’t fret, we’ve got you covered. Each week we’ll be posting a handy round-up of what we’ve been up to, ranging from learn guides to blog articles, videos, and more. BLOG ⌨️ Adafruit Holiday Shipping […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-bc8996b3624fea0e</guid>
+      <pubDate>Sun, 13 Dec 2026 20:00:33 +0000</pubDate>
+    </item>
     <item>
       <title>Commodore 128 Ship Tracker Learns ADS-B</title>
       <link>https://hackaday.com/2026/12/13/commodore-128-ship-tracker-learns-ads-b/</link>
@@ -78,6 +150,22 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-ca0b4a71db469f6d</guid>
       <pubDate>Sat, 12 Dec 2026 05:01:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>EEVblog 1790 – It’s Alive! Sharp X68000 Restoration Part 2</title>
+      <link>https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/</link>
+      <description>Part 2 of restoring the 1987 Sharp X68000 personal computer. It’s alive! 00:00 – Part 2 X68000 Boogaloo 02:03 – Powering up via the base PCB 03:14 – 5V ain’t 5V 05:47 – No more fart arsing arounf! 09:12 – Logic Probe time! 11:43 – The pesky +5V standby 13:39 – Time to dust off …</description>
+      <category>eevblog</category>
+      <guid isPermaLink="false">circuits-ed3497896c7bb611</guid>
+      <pubDate>Sat, 12 Dec 2026 04:12:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>EEVblog 1789 – Sharp X68000 Restoration – Part 1</title>
+      <link>https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/</link>
+      <description>Looking at restoring a classic 1987 Sharp X68000 personal computer, the most powerful graphic and gaming computer of the 1980’s. Part 1 is a teardown and Dave and Sagan look at seeing if the main processor boots. Basically just bumbing around having fun! 00:00 – An original Sharp X68000 from 1987 07:30 – Power supply …</description>
+      <category>eevblog</category>
+      <guid isPermaLink="false">circuits-d855241745a8af7a</guid>
+      <pubDate>Sat, 12 Dec 2026 03:45:06 +0000</pubDate>
     </item>
     <item>
       <title>Making Room for Possibility: Inside Hudson Montessori’s School Maker Faire</title>
@@ -718,94 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-910dd498fe2c5acf</guid>
       <pubDate>Thu, 03 Dec 2026 11:08:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator</title>
-      <link>https://www.cnx-software.com/2026/12/03/wch-based-miniware-ts1c-cordless-soldering-station-gets-open-source-firmware-web-based-simulator/</link>
-      <description>Miniware TS1C is a cordless soldering station using Bluetooth connectivity between the supercapacitor soldering iron and a station, both based on a WCH CH579M Cortex-M0 BLE microcontroller. Vlad Zaytsev decided to rewrite “the bad firmware of Miniware’s excellent hardware“, so we now have an open-source firmware implementation, as well as a web-based simulator to try the user interface without the hardware. The TS1C station works on any USB-C source (the stock one shows CONFIG without USB PD), the iron takes PD up to 12 V and heats straight from the cable, charges even from a 5V/2A charger, heats without the station on a press of its button, and a Web Bluetooth page (aka “Phone app”) can replace the station. Here are the main differences between the stock (v1.40) firmware and the new open-source firmware for the iron itself… … and for the station. As noted in the introduction, you can [...] The post WCH-based Miniware TS1C cordless soldering station gets open-source firmware, web-based simulator appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-3f4b6d1654af0a9c</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block</title>
-      <link>https://www.cnx-software.com/2026/12/03/mekotronics-r52-a-compact-rockchip-rk3572-embedded-arm-pc-with-30-pole-gpio-terminal-block/</link>
-      <description>Mekotronics R52 Arm PC is powered by a Rockchip RK3572 octa-core Cortex-A73/A55 “HMI” SoC designed for digital signage, edge computing, and other AIoT applications. The embedded system features up to 8GB of RAM, 64GB eMMC flash, a 4K-capable HDMI 2.1 video output, a 3.5mm audio jack, Gigabit Ethernet, WiFi 6, four USB 3.2 ports, and a 30-pole GPIO terminal block for expansion, with everything housed in a fanless metal enclosure. Mekotronics R52 specifications: SoC – Rockchip RK3572 Octa-core CPU – 2x Arm Cortex-A73 @ up to 2.2 GHz+ 2x Arm Cortex-A53 @ up to 2.1 GHz + 4x Arm Cortex-A53 @ up to 2.1 GHz GPU – Arm Mali-G310V2 MC1 with support for OpenGL ES 1.1/2.0/3.2, OpenCL 3.0, and Vulkan 1.2 VPU Hardware Encoding – H.264, H265, 4K @ 40fps; MJPEG up to 4K @ 60fps Hardware Decoding – H.265, VP9, AV1, AVS2, 8K @ 30fps or 4K @ 120fps; [...] The post Mekotronics R52 – A compact Rockchip RK3572 embedded Arm PC with 30-pole GPIO terminal block appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-554bec4c124ed828</guid>
-      <pubDate>Thu, 03 Dec 2026 07:14:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Altair 8800 simulator: front panel, 8080 assembler and 4K BASIC</title>
-      <link>https://blog.adafruit.com/2026/12/02/altair-8800-simulator-front-panel-8080-assembler-and-4k-basic/</link>
-      <description>The Altair 8800 Simulator is a browser-based recreation of the 1975 machine. The front panel works, with its switches and lamps. A Teletype runs Microsoft’s 4K BASIC, and there’s an 8080 assembler with a debugger. The assembler’s Examples menu has fourteen programs, from blinking the front panel lamps to a game played on the Teletype. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-7a4e834a45c1a869</guid>
-      <pubDate>Wed, 02 Dec 2026 14:38:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>PP-1 turns your iPhone into a Teenage Engineering OP-1 inspired pocket studio</title>
-      <link>https://blog.adafruit.com/2026/12/02/pp-1-turns-your-iphone-into-a-teenage-engineering-op-1-inspired-pocket-studio/</link>
-      <description>synthhead at Synthtopia reports that Headwind Lab has released PP-1, a pocket music app with a synthesizer, a drum machine and a four-track tape recorder. The interface is based on the Teenage Engineering OP-1. The sample engine records from the device microphone or from PP-1’s own output. Effects include spring reverb, tape delay and a […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-dc3bf1929574d944</guid>
-      <pubDate>Wed, 02 Dec 2026 14:32:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Floppy Emu redesign and brainstorming</title>
-      <link>https://blog.adafruit.com/2026/12/02/floppy-emu-redesign-and-brainstorming/</link>
-      <description>Steve of Big Mess o’ Wires is planning a full teardown and rebuild of the BMOW Floppy Emu. It’s a floppy drive emulator for vintage Macs, Apple II and Lisa machines. He expects a Floppy Emu II to arrive in 2027. The hardware is one reason. The ATMEGA microcontroller and Xilinx CPLD in the current […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-792a92971dbff062</guid>
-      <pubDate>Wed, 02 Dec 2026 14:29:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>TNY-360 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos</title>
-      <link>https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/</link>
-      <description>TNY Robotics has developed the TNY-360 V2, an open-source hardware, ESP32-S3-powered, 3D-printable quadruped robot dog. It uses twelve modified MG996R servomotors with analog position feedback, a 200Hz motion control loop, and a modular PCB architecture for easier assembly, repair, and hardware expansion. Designed by Paul Loisil for robotics education and development, the robot features two motorized ears, an OV3660 camera, a ToF distance sensor, a 6-axis IMU, four Hall-effect ground contact sensors, an OLED display, and integrated audio. The firmware supports automatic joint calibration, hardware diagnostics, and autonomous behaviors. It also includes a web interface for controlling and programming the robot, plus block-based programming tools and Python and JavaScript/TypeScript SDKs. TNY-360 V2 specifications: Wireless module – ESP32-S3-WROOM-1U-N16R8 SoC – Espressif Systems ESP32-S3 CPU – Dual-core Tensilica LX7 up to 240 MHz Memory – 512KB SRAM, up to 8MB PSRAM Storage – 16 MB flash Wireless – WiFi 4 and Bluetooth [...] The post TNY-360 – An ESP32-S3 quadruped robot with 200Hz closed-loop control and modified MG996R servos appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-7e11aa356de6db2b</guid>
-      <pubDate>Wed, 02 Dec 2026 14:26:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>New from Raspberry Pi Press: Learn to Code with C</title>
-      <link>https://www.raspberrypi.com/news/new-from-raspberry-pi-press-learn-to-code-with-c/</link>
-      <description>A guide to learning to program in C from the very first principles. The post New from Raspberry Pi Press: Learn to Code with C appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-c5ef8c08c0e2fea7</guid>
-      <pubDate>Wed, 02 Dec 2026 13:04:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>With Omnidrive One Blu-Ray Drive Can Backup Them All</title>
-      <link>https://hackaday.com/2026/12/02/with-omnidrive-one-blu-ray-drive-can-backup-them-all/</link>
-      <description>Setting disc cases on a bookshelf in alphabetical order is not a plan for the future. No matter how temperature controlled a room is, silent killers such as bit rot …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-b72acd98503e9a88</guid>
-      <pubDate>Wed, 02 Dec 2026 12:00:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tinned Whiskers' Vaporpad Macro Puts a Working Keyboard on Your Steam Deck Portable</title>
-      <link>https://www.hackster.io/news/tinned-whiskers-vaporpad-macro-puts-a-working-keyboard-on-your-steam-deck-portable-6d44bf7ade9c</link>
-      <description>Clipping beneath the controls, the open-hardware Vaporpad Macro offers 35 customizable keys and scope for hardware expansion.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-108c947308219474</guid>
-      <pubDate>Wed, 02 Dec 2026 11:54:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Efinix Makes Titanium Edge FPGA Development Easier with the Ti125 Development Kit</title>
-      <link>https://www.hackster.io/news/efinix-makes-titanium-edge-fpga-development-easier-with-the-ti125-development-kit-b23ed94d2d69</link>
-      <description>New development board includes a Ti125 FPGA plus 8Gb of DDR3/3L memory and 128Mb of SPI flash with microSD expansion.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-9e34d435348b77d8</guid>
-      <pubDate>Wed, 02 Dec 2026 11:44:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI changes the way open-source projects operate due to security and high submission volumes</title>
-      <link>https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/</link>
-      <description>Artificial intelligence is dramatically changing how we operate, including open-source projects that can’t keep up with the volume of pull requests submitted and the number of security vulnerabilities AI discovers and fixes. I’ve noticed some have already made dramatic changes. For instance, Raspberry Pi OS is now released daily to handle security issues, Home Assistant has decided to stop adding submitted integrations to the Core, and projects like curl have discontinued their bug bounty programs. Raspberry Pi OS – Daily releases Raspberry Pi has announced a “new approach to Raspberry Pi OS releases” on November 30, mostly to better handle security. Several key changes include: Daily updates – Raspberry Pi used to update release images whenever significant changes were made, typically every few months. This has now changed, and the images on the Download page are now updated every day. Chromium or Firefox web browsers are not included in the [...] The post AI changes the way open-source projects operate due to security and high submission volumes appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-84d7ed540a3da1bb</guid>
-      <pubDate>Wed, 02 Dec 2026 11:02:23 +0000</pubDate>
     </item>
   </channel>
 </rss>
