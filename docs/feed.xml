@@ -5,8 +5,72 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 14:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:45:11 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Reading unreadable QIC backup tapes</title>
+      <link>https://blog.adafruit.com/2026/12/15/reading-unreadable-qic-backup-tapes/</link>
+      <description>Dmitry Brant built a universal reader for mini QIC tape cartridges and wrote up the method on his site. A customer sent him DC2000 cartridges that his tape drives rejected. The tapes were written before the QIC-40 standard and use a flux format from a manufacturer long out of business. A tape drive checks the […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-dcf25e9f6500f2e8</guid>
+      <pubDate>Tue, 15 Dec 2026 14:11:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skip Waiting for Toasted Bread with a 12 kW Toaster</title>
+      <link>https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/</link>
+      <description>As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d1fc53e5f82d1eb8</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Graphics on a 16×2 LCD</title>
+      <link>https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/</link>
+      <description>The 16×2 character LCD, complete with I2C “backpack” that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-0b3594bd876abc43</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>AGM Micro AG32 – A 248 MHz RISC-V MCU with CPLD programmable logic, optional 8MB PSRAM</title>
+      <link>https://www.cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram/</link>
+      <description>AGM Micro AG32 is a 248 MHz 32-bit RISC-V MCU family that embeds a 2K CPLD programmable logic device and an optional 8MB PSRAM. The microcontroller features 128 KB SRAM, 256KB or 1MB flash, a 10/100 Mbps Ethernet MAC, a USB full-speed + OTG interface, a CAN 2.0 Bus, and various analog and digital peripherals. AGM Micro AG32 key features and specifications: MCU core – 32-bit RISC-V core (RV32IMAFC) clocked at up to 248 MHz Memory 128 KB SRAM 8 MB PSRAM (AG32VH303RCT6 and AG32VH407VGT6 only) Storage – 256KB or 1MB flash memory with zero-wait-state execution CPLD – 2K CPLD () of ASIC logics Peripherals 10/100 Mbps Ethernet MAC 1x USB full speed + OTG 1x CAN 2.0 5x UART, 2x I2C, SPI Up to 78x user I/Os Analog 3x 12 bit, 1 MSPS ADCs (up to 16 channels), up to 3 MSPS in triple-interleaved mode Up to 2x 10 [...] The post AGM Micro AG32 – A 248 MHz RISC-V MCU with CPLD programmable logic, optional 8MB PSRAM appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-e3fd3a426d5cbc2c</guid>
+      <pubDate>Tue, 15 Dec 2026 07:33:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator</title>
+      <link>https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/</link>
+      <description>Many Arm Linux SBCs come with an SoC featuring an AI accelerator for computer vision or LLM/VLM workloads, and implementations usually work in a standalone way with all processing happening on the board itself. But Jeremy Ray had another idea and decided to leverage the 3 TOPS NPU in the Allwinner A733 SoC by transforming its Orange Pi 4 Pro SBC into a low-power, network-connected AI accelerator, offloading processing of four concurrent RTSP video feeds using the YOLOv5s model. Jeremy could have added a graphics card to a PCIe slot in his workstation and used an AI cloud service. Instead, he selected a cheap Orange Pi 4 Pro SBC with 4GB of RAM, an active cooler, and a dedicated Gigabit Ethernet connection on his local network. The workstation supplies the workload, namely four concurrent RTSP video feeds encoded and streamed on the fly at 640 × 640 input resolution, while [...] The post Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-d08c1d2265760ca2</guid>
+      <pubDate>Tue, 15 Dec 2026 03:04:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>AI Agents Get Sidetracked by Tetris</title>
+      <link>https://blog.adafruit.com/2026/12/14/ai-agents-get-sidetracked-by-tetris/</link>
+      <description>AI, it’s just like us. We’ve all been there: a deadline is approaching, a big project is looming, but you have to get just one more game in. A research team from Tracebit sent AI agents out to do some hacking, with a few games planted in their path. And it worked! The agents got […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-b8d38a34c35b468a</guid>
+      <pubDate>Mon, 14 Dec 2026 21:11:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Make a Raspberry Pi-powered cyberdeck</title>
+      <link>https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/</link>
+      <description>Make a personal computer as unique as you are. The post Make a Raspberry Pi-powered cyberdeck appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-9559bc30a6801ec1</guid>
+      <pubDate>Mon, 14 Dec 2026 17:31:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Teaching computing in low-resource settings: Join the research seminar mini-series</title>
+      <link>https://www.raspberrypi.org/blog/teaching-computing-in-low-resource-settings-join-the-research-seminar-mini-series/</link>
+      <description>For the last six years, once a month, we have hosted an online seminar sharing computing education research. We usually organise the seminars as year-long series with changing themes. In 2026, our theme was ‘Applied AI: Teaching about AI across the curriculum’ and in 2025 it was ‘Teaching about AI and data science’. Unsurprisingly, our… The post Teaching computing in low-resource settings: Join the research seminar mini-series appeared first on Raspberry Pi Foundation.</description>
+      <category>raspberry-pi-foundation</category>
+      <guid isPermaLink="false">circuits-f2594bf49628b589</guid>
+      <pubDate>Mon, 14 Dec 2026 16:25:35 +0000</pubDate>
+    </item>
     <item>
       <title>A Helicopter the Size of a Coin</title>
       <link>https://www.hackster.io/news/a-helicopter-the-size-of-a-coin-f0c93f5ce65c</link>
@@ -742,70 +806,6 @@
       <category>hackster-news</category>
       <guid isPermaLink="false">circuits-b595eb770582d016</guid>
       <pubDate>Fri, 04 Dec 2026 11:42:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications</title>
-      <link>https://www.cnx-software.com/2026/12/04/allwinner-v883-soc-features-five-risc-v-cores-and-a-4-tops-npu-for-industrial-4k-ai-vision-applications/</link>
-      <description>Allwinner V883 is an industrial vision SoC comprised of five RISC-V cores (four 64-bit application cores at 1.8GHz, one MCU core at 600 MHz). It supports up to 4K video encoding and decoding, and features a 4 TOPS NPU. The company says the V883 can be integrated into solutions connecting to up to sixteen HD cameras and two HD displays. Target applications include handheld cameras, dash cams, AI livestreaming cameras, multi-channel edge detection devices, and machine control. Allwinner V883 specifications: CPU – Quad-Core RISC-V XuanTie C907, up to 1.8GHz MCU – RISC-V XuanTie E907, up to 600MHz VPU Video Encoder – H.265 4K @ 75fps; H.264 4K @ 40fps; JPEG 4K @ 60fps Video Decoder – H.265 4K @ 60fps; H.264 4K @ 30fps; JPEG 4K @ 30fps ISP 4K @ 30fps AI-ISP Multi-spectral fusion EIS – 1x 4K @ 60fps or 2x 4K @ 30fps PDAF (phase-detect autofocus) up [...] The post Allwinner V883 SoC features five RISC-V cores and a 4 TOPS NPU for industrial 4K AI vision applications appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-0a3c8b9cbce37ef0</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meet the UI designer for Raspberry Pi OS</title>
-      <link>https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/</link>
-      <description>Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-c563ebbae813505b</guid>
-      <pubDate>Fri, 04 Dec 2026 09:39:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>BetterSPICE – An open-source circuit editor and simulator with MCU code support</title>
-      <link>https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/</link>
-      <description>BetterSPICE is an open-source circuit simulator working natively on Windows, Linux, and macOS, and a web-based version is also available. The way it works is that you build the circuit in the drag-and-drop user interface, write the code for the microcontroller (if any), and run the firmware inside the circuit against the real pin voltages for GPIO, ADC, DAC, PWM, timers, UART, I2C, SPI, and CAN Bus. The circuit runs live while you draw with wires colored by voltage, current moving through the parts, and the developer, Arwid Vasilev, says it’s fast enough to keep a 578-part board running live. BetterSPICE highlights: Circuit schematic editor Create and edit circuits using components, wires, hierarchical sheets, and interactive controls Import schematics from KiCad, LTspice, EasyEDA Pro, Altium, and Multisim. Live simulation – Watch voltages, currents, and waveforms change in real time as you draw or modify a circuit. Adjust component values and [...] The post BetterSPICE – An open-source circuit editor and simulator with MCU code support appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-c5a636b3ba06e9dc</guid>
-      <pubDate>Fri, 04 Dec 2026 08:20:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to build a ZX48 8-bit computer on a CYD ESP32</title>
-      <link>https://blog.adafruit.com/2026/12/03/how-to-build-a-zx48-8-bit-computer-on-a-cyd-esp32/</link>
-      <description>Hacktuber has built a ZX48 home computer on a CYD. The CYD is a cheap ESP32 board with a 2.8 inch color display built in. It sells for a few dollars on AliExpress. The board carries the display, the touch panel and the microcontroller together, so it’s a common starting point for small projects. Hacktuber […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-57c08581e67e5df7</guid>
-      <pubDate>Thu, 03 Dec 2026 14:43:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>A DIY indoor air quality monitor running ESPHome</title>
-      <link>https://blog.adafruit.com/2026/12/03/a-diy-indoor-air-quality-monitor-running-esphome/</link>
-      <description>Salim Benbouziyane has published iaq-monitor on GitHub, a DIY indoor air quality monitor he built for his workshop. It’s based on an ESP32-C6. A Sensirion SEN66 sensor reads dust, CO2, humidity and temperature in one package. The board has a custom e-paper display and a diffused status light that shows the overall air quality score. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-0bd5d8c7cd8e8fdc</guid>
-      <pubDate>Thu, 03 Dec 2026 14:36:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Colorful ancient Roman altars recreated using X-ray scans</title>
-      <link>https://blog.adafruit.com/2026/12/03/colorful-ancient-roman-altars-recreated-using-x-ray-scans/</link>
-      <description>Andrew Paul, writing for Popular Science, reports on a University of Glasgow team that worked out the original colors of Roman sculptures at the National Museum of Scotland. Archaeologist Louisa Campbell and her colleagues scanned the stone with portable X-ray scanners to find traces of chemicals. They matched the traces to pigments Roman artisans used. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-35d9f07bd6e34765</guid>
-      <pubDate>Thu, 03 Dec 2026 14:25:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dragon Labs Launches Crowdfunding for the CR-8 Eight-Channel Coherent SDR — Priced at Just $650</title>
-      <link>https://www.hackster.io/news/dragon-labs-launches-crowdfunding-for-the-cr-8-eight-channel-coherent-sdr-priced-at-just-650-048f1ef0ce4c</link>
-      <description>Board outperforms its closes rival, Dragon Labs claims, while undercutting it in price by $100.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-d0862f9c4ca317c1</guid>
-      <pubDate>Thu, 03 Dec 2026 12:40:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>$10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs</title>
-      <link>https://www.cnx-software.com/2026/12/03/10-spi2hdmi-module-lets-you-connect-microcontrollers-to-hdmi-monitors-and-tvs/</link>
-      <description>Sipeed’s SPI2HDMI is a tiny GOWIN GW1NSR FPGA module that allows any microcontroller with SPI to connect to an HDMI monitor or TV for under $10. The SPI part is compatible with the ILI9341 display controller commands, so you can use your existing SPI driver implementation, and the HDMI part supports up to 720p. Performance should be decent as everything is handled by the small FPGA. Sipeed SPI2HDMI specifications: FPGA – Gowin GW1NSR-LV4C as found in the Sipeed Tang Nano 4K board 4608 logical units (LUTs) 3456 registers 16 multiplier parameters 180Kbit block SRAM, 64Mbit PSRAM (used for the framebuffer in this board) 2x PLL Up to 44x user I/O Arm Cortex-M3 hard processor Video and audio output HDMI up to 640×480 @ 60 Hz or 1280×720 @ 30 Hz Color depth – RGB565, 256 colors, grey, and monochrome Integer pixel zoom Audio – 48 kHz 16-bit mono Host interface [...] The post $10 SPI2HDMI module lets you connect microcontroller boards to HDMI monitors and TVs appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-910dd498fe2c5acf</guid>
-      <pubDate>Thu, 03 Dec 2026 11:08:19 +0000</pubDate>
     </item>
   </channel>
 </rss>
