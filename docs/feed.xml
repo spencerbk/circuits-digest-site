@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 14:45:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:45:09 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>LED tree that follows the music with ESP32 and WLED</title>
+      <link>https://blog.adafruit.com/2026/12/16/led-tree-that-follows-the-music-with-esp32-and-wled/</link>
+      <description>DB Making builds a Christmas tree lit with addressable LEDs that react to music. The board is an ESP32 D1 Mini. The lights are NeoPixel WS2812B strips, and he wires them to the board and wraps them around the tree. WLED runs the lights. It’s open source firmware for addressable LED strips, and he flashes […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-7aeca4dd1c5daf4f</guid>
+      <pubDate>Wed, 16 Dec 2026 14:41:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Syntiant Turns Down the Power on Audio AI</title>
+      <link>https://www.hackster.io/news/syntiant-turns-down-the-power-on-audio-ai-23f51df38617</link>
+      <description>Syntiant's NDP130 chip packs three processing engines into one, cutting always-on audio AI power use by up to 80% in earbuds and glasses.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-bd349139d26ac3fc</guid>
+      <pubDate>Wed, 16 Dec 2026 13:40:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adafruit Rewind: Top New Products of 2026</title>
+      <link>https://blog.adafruit.com/2026/12/16/adafruit-rewind-top-new-products-of-2026/</link>
+      <description>Winding back Adafruit’s Top New Products of 2026! 11.) LT8912B DSI to DVI Converter If you have a chip or computer with DSI you can connect many panel displays to it, and now thanks to the Adafruit LT8912B DSI to DVI Converter you can connect a DSI output to a DVI or HDMI monitor! This […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-fa808d2ee20fd3bf</guid>
+      <pubDate>Wed, 16 Dec 2026 13:30:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Modern Alternative to RTL-SDR</title>
+      <link>https://hackaday.com/2026/12/16/a-modern-alternative-to-rtl-sdr/</link>
+      <description>Some time over a decade and a half ago it was discovered that a digital TV chipset using an RTL2832U demodulator could be persuaded to act as software-defined radio (SDR) …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-c0ba64707094b9ba</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pull The Chain, Stop the Train? Not So Fast</title>
+      <link>https://hackaday.com/2026/12/16/pull-the-chain-stop-the-train-not-so-fast/</link>
+      <description>If you were on British Rail during the right era, you may remember the slogan “Pull the Chain, Stop the Train” as it pertained to the passenger alarm system. The …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-dff6189a9a41a5ed</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC</title>
+      <link>https://www.cnx-software.com/2026/12/16/onlogic-fanless-wildcat-lake-hardware-helix-hx430-industrial-pc-tacton-tc300-panel-pc/</link>
+      <description>OnLogic has introduced the Helix HX430 fanless industrial PC and the Tacton TC300 fanless all-in-one industrial panel PC, both of which are built around Intel Core Series 3 “Wildcat Lake” processors and can be configured with the penta-core Core 3 304 up to the hexa-core Core 7 350, with up to 40 TOPS of combined AI performance and up to 32GB of LPDDR5X memory. Both systems feature M.2 NVMe SSD storage, three 2.5GbE ports with Time-Sensitive Networking (TSN), two USB4 ports, HDMI video output, optional WiFi and 4G/5G cellular connectivity, RS232/RS422/RS485 interfaces, and optically isolated digital I/Os. The Helix HX430 comes in a 33mm-thick fanless enclosure, while the Tacton TC300 features touchscreen displays configurable from 12.1 to 23.8 inches for industrial automation, machine vision, and human-machine interface (HMI) applications. OnLogic Helix HX430 and Tacton TC300 specifications: SoC – Intel Core Series 3 Wildcat Lake processor (one or the other) Intel [...] The post OnLogic fanless Wildcat Lake hardware: Helix HX430 industrial PC, Tacton TC300 panel PC appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-2b38b316c41aa891</guid>
+      <pubDate>Wed, 16 Dec 2026 07:54:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP-IDF User Guide for ESP32-C61, SDK v5.5.7</title>
+      <link>https://www.espressif.com/en/node/11741</link>
+      <description>Language English ESP32-C61The ESP-IDF Programming Guide provides an extensive overview of official development framework by Espressif for its SoCs, enabling the creation of robust and efficient embedded applications. It covers everything from setting up the development environment to advanced features like network protocols, security, and peripheral drivers, offering developers the tools they need for seamless integration and development.v5.5.7Wednesday, December 16, 2026https://docs.espressif.com/projects/esp-idf/en/v5.5.7/esp32c61/index.htmlSend add/update notification to subscribers: Product type: SoCsDocument Type: GuideDoc Status: Show</description>
+      <category>espressif</category>
+      <guid isPermaLink="false">circuits-3cdac8f52c82427a</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:51 +0000</pubDate>
+    </item>
     <item>
       <title>Reading unreadable QIC backup tapes</title>
       <link>https://blog.adafruit.com/2026/12/15/reading-unreadable-qic-backup-tapes/</link>
@@ -750,62 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-ebad56842025bde8</guid>
       <pubDate>Fri, 04 Dec 2026 22:19:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6</title>
-      <link>https://www.cnx-software.com/2026/12/05/m5stack-corep4x-an-esp32-p4x-iot-controller-with-a-2-64-inch-touchscreen-ethernet-and-optional-wifi-6/</link>
-      <description>M5Stack has introduced the CoreP4X, an ESP32-P4X IoT controller with a 2.64-inch capacitive touchscreen, 10/100Mbps Ethernet, 16MB flash, and 32MB PSRAM. The device is built around the Stamp-P4X module and supports optional 2.4GHz WiFi 6 connectivity through an ESP32-C6 expansion module. The controller also includes two MEMS microphones with acoustic echo cancellation (AEC) support, a 1W speaker, a 6-axis IMU, an RTC, IR transmission and reception, and a microSD card slot. Expansion interfaces include three USB ports, a 30-pin M5-Bus connector, a Grove port, a two-lane MIPI CSI camera interface, and a connector for PoE expansion, making it suitable for smart home control panels, voice interaction terminals, and industrial HMI applications. M5Stack CoreP4X specifications: Core module – Stamp-P4X SoC – Espressif Systems ESP32-P4NRW32X CPU Dual-core 32-bit RISC-V high-performance processor @ 400 MHz Single-core RISC-V low-power processor @ 40 MHz GPU – 2D Pixel Processing Accelerator (PPA) VPU – H.264 and [...] The post M5Stack CoreP4X – An ESP32-P4X IoT controller with a 2.64-inch touchscreen, Ethernet, and optional WiFi 6 appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-e216391274f87353</guid>
-      <pubDate>Fri, 04 Dec 2026 17:01:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
-      <link>https://blog.adafruit.com/2026/12/04/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-4-2/</link>
-      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-61841579e2d66c4a</guid>
-      <pubDate>Fri, 04 Dec 2026 14:38:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>NEW GUIDE: Adafruit Fruit Jam Touch Deck #AdafruitLearningSystem @Adafruit</title>
-      <link>https://blog.adafruit.com/2026/12/04/new-guide-adafruit-fruit-jam-touch-deck-adafruitlearningsystem-adafruit/</link>
-      <description>This is the Adafruit Fruit Jam Touch Deck and is the first add-on attachment designed to fit nicely onto Adafruit Fruit Jam. It’s a 2.8″ 320×240 TFT Resistive Touch Display that plugs into the 32 pin block header on the Fruit Jam, giving you direct interaction with whatever fun apps you have loaded onto it. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-2420f235c21589e2</guid>
-      <pubDate>Fri, 04 Dec 2026 14:35:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>NEW PRODUCT – CircuitPython 11 Poster – Turbo Blinka!</title>
-      <link>https://blog.adafruit.com/2026/12/04/new-product-circuitpython-11-poster-turbo-blinka/</link>
-      <description>NEW PRODUCT – CircuitPython 11 Poster – Turbo Blinka! __________________________________________________________________________________________________ It goes to 11. Blinka’s behind the wheel for CircuitPython 11, and we gave our favorite coding snake a whole 24″ × 18″ poster to put the pedal down. We sometimes look to the past for inspiration, so we’re celebrating this new release in “software […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-fba846efc4e1e6ad</guid>
-      <pubDate>Fri, 04 Dec 2026 14:30:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Unleashing an ESP32-Powered Quadruped</title>
-      <link>https://www.hackster.io/news/unleashing-an-esp32-powered-quadruped-efdd946d4300</link>
-      <description>Domino is a DIY ESP32-powered robot dog with a virtual counterpart that lets you teach it new tricks without breaking any hardware.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-64106a9482f95ecf</guid>
-      <pubDate>Fri, 04 Dec 2026 12:57:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Examining Counterfeit Micro SD Cards in Linux</title>
-      <link>https://hackaday.com/2026/12/04/examining-counterfeit-micro-sd-cards-in-linux/</link>
-      <description>As the cost of storage climbs, so to do does the likelihood that you’ll come across counterfeit hardware in the wild. Unfortunately these fake storage devices are also becoming increasingly …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-b09e3bc2f382df63</guid>
-      <pubDate>Fri, 04 Dec 2026 12:00:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Makes Every Xbox a Developer's Kit via XRAD — With a Few Restrictions</title>
-      <link>https://www.hackster.io/news/microsoft-makes-every-xbox-a-developer-s-kit-via-xrad-with-a-few-restrictions-327085a876ba</link>
-      <description>Xbox boss Asha Sharma is looking to boost independent game development on the platform.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-b595eb770582d016</guid>
-      <pubDate>Fri, 04 Dec 2026 11:42:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
