@@ -5,8 +5,88 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:45:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:45:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>NEW GUIDE: Adafruit Newxie Nine Controller Board #AdafruitLearningSystem @Adafruit</title>
+      <link>https://blog.adafruit.com/2026/12/17/new-guide-adafruit-newxie-nine-controller-board-adafruitlearningsystem-adafruit/</link>
+      <description>The Newxie Nine is a 9″ x 1.25″ controller board that drives NINE Adafruit 1.14″ 240×135 Color Newxie TFT Displays. We originally designed it to either function as a TFT menorah (yes, technically a hannukiah because it has 9 not 7 lights), or a desk clock with animated digits. But there’s probably other ridiculous possibilities! […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-1ee45c1c19de60a2</guid>
+      <pubDate>Thu, 17 Dec 2026 14:25:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Santa Claus SWORD #3Dprinting #3DThursday</title>
+      <link>https://blog.adafruit.com/2026/12/17/santa-claus-sword-3dprinting-3dthursday/</link>
+      <description>SEVALS2 Shares this great design for a Santa Sword! download the files on: https://makerworld.com/en/models/2088895-santa-claus-sword Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday we […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-2bacf1e0da6fefc5</guid>
+      <pubDate>Thu, 17 Dec 2026 14:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Gridfinity Screw Organizer #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/17/gridfinity-screw-organizer-3dthursday-3dprinting/</link>
+      <description>Dingwerkshares: A compact Gridfinity-compatible organizer for screws, nuts, and washers. Keeps small fasteners sorted, visible, and easy to grab. Designed for makers, workshops, and electronics builds. ~1.8h, 1 plate. 5.0★ from 14 ratings. Stackable, modular. Workshop-essential pick for Adafruit’s maker audience — complements the Oct 29 Gridfinity Knife Block + Nov 5 Desktop Tool Organizer […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-f9db53bd9d93352c</guid>
+      <pubDate>Thu, 17 Dec 2026 13:50:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Powered by Raspberry Pi – a distinctive badge of quality</title>
+      <link>https://www.raspberrypi.com/news/powered-by-raspberry-pi-a-distinctive-badge-of-quality/</link>
+      <description>A distinctive badge of quality, our very own accreditation scheme is now an invaluable resource. The post Powered by Raspberry Pi – a distinctive badge of quality appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-7dc227a8c6315e1a</guid>
+      <pubDate>Thu, 17 Dec 2026 13:48:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Random Bits From Nuclear Decay Made Publicly Available</title>
+      <link>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/</link>
+      <description>There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-2f6381459377aee8</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5</title>
+      <link>https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/</link>
+      <description>Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with 2GB or 4GB of LPDDR5 memory, features an 8MB SPI flash for the bootloader, supports eMMC or M.2 NVMe storage, and offers HDMI 2.0 video output, 2.5GbE networking, four USB 3.2/2.0 ports, and two GPIO headers for expansion. ODROID-R1 specifications: SoC – Realtek RTD1501 CPU Quad-core Arm Cortex-A78 (ARMv8.2-A) clocked up to 2.0GHz (or up to 2.3GHz with user overclock setting) GPU – Arm Mali-G310 V5 with support for OpenGLES 3.2, Vulkan 1.1, OpenCL 2.0 VPU Decoder – 4K AV1, H.264/AVC, H.265/HEVC, VP9 Encoder – 4K H.265 and H.264 Simultaneous decoding and encoding supported System Memory – 2GB or 4GB 32-bit LPDDR5 Storage eMMC [...] The post ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5 appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-f63cf4e9b715964c</guid>
+      <pubDate>Thu, 17 Dec 2026 10:20:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets</title>
+      <link>https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/</link>
+      <description>The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC – Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory – 520 KB on-chip SRAM Package – QFN-60 Storage – 4MB Winbond QSPI flash (2MB allocated to flight logs) USB – 8-pin FFC connector for an external [...] The post AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-95215533074eb18b</guid>
+      <pubDate>Thu, 17 Dec 2026 07:57:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot</title>
+      <link>https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/</link>
+      <description>We’ve received a sample of the KAMRUI G2 PRO mini PC for review. It’s powered by an AMD Ryzen 9 270 featuring an 8core/16-thread Zen 4 processor, Radeon 780M graphics (RDNA 3), and a Ryzen AI Engine that delivers up to 39 TOPS of AI processing performance (combined CPU, GPU, and NPU). Our sample is equipped with 32GB of LPDDR5-6400 RAM and a 1TB NVMe PCIe 4.0 SSD. The Windows 11 Pro mini PC supports up to 4 simultaneous displays via HDMI, DisplayPort, and USB4 Type-C ports, and features an OCuLink port for connecting an external graphics card (eGPU), three USB 3.2 Gen 2 Type-A ports, one USB 2.0 Type-A port, two 2.5GbE LAN ports, Wi-Fi 6E, and Bluetooth 5.2. We’ll start the review by checking out the specifications, going through an unboxing and a teardown to examine the internal components, and quickly booting the system into Windows 11 Pro. [...] The post KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-9d9a1f4db8c1a3be</guid>
+      <pubDate>Thu, 17 Dec 2026 07:08:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Engineezy Made Chrome’s Dino Game Real</title>
+      <link>https://www.hackster.io/news/engineezy-made-chrome-s-dino-game-real-c2c2ffae41dd</link>
+      <description>Chrome's Dinosaur Game is now so iconic that YouTube superstar Engineezy set out to build a mechanical version in real life.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-5a6d9d9c135e8f56</guid>
+      <pubDate>Wed, 16 Dec 2026 22:19:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why computer science belongs in every classroom: Q&amp;A with CSTA’s Jake Baskin</title>
+      <link>https://www.raspberrypi.org/blog/why-computer-science-belongs-in-every-classroom-qa-with-cstas-jake-baskin/</link>
+      <description>As artificial intelligence (AI) continues to reshape how we live, learn, teach, and work, teachers are asking big questions about the future of computer science education. Should we still be teaching young people how to code? How do we ensure computer science isn’t treated as a niche subject reserved for a select few? And what… The post Why computer science belongs in every classroom: Q&amp;A with CSTA’s Jake Baskin appeared first on Raspberry Pi Foundation.</description>
+      <category>raspberry-pi-foundation</category>
+      <guid isPermaLink="false">circuits-9986f7be05bc0cd0</guid>
+      <pubDate>Wed, 16 Dec 2026 16:09:03 +0000</pubDate>
+    </item>
     <item>
       <title>LED tree that follows the music with ESP32 and WLED</title>
       <link>https://blog.adafruit.com/2026/12/16/led-tree-that-follows-the-music-with-esp32-and-wled/</link>
@@ -726,86 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-cea38ade68e46381</guid>
       <pubDate>Sun, 06 Dec 2026 03:02:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adafruit New Products 12/4/2026 – Adafruit Newxie &amp; more!</title>
-      <link>https://blog.adafruit.com/2026/12/05/adafruit-new-products-12-4-2026-adafruit-newxie-more/</link>
-      <description>We’ve got the New nEw NEW for you right here This week we debuted 12 New Products. Visit www.adafruit.com/new for more info. Want to get new products info beamed straight into your inbox? New nEw NEWs From Adafruit is an email newsletter sent once a week to subscribers only. It features new products, special offers, […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-bd226a2537d04193</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Little LiDAR Goes a Long Way</title>
-      <link>https://www.hackster.io/news/a-little-lidar-goes-a-long-way-2cffe7f1582f</link>
-      <description>Add high-resolution LiDAR to your next project for less than $50 with this tiny, open source USB-C sensor.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-40352f4a83dcfaf2</guid>
-      <pubDate>Sat, 05 Dec 2026 20:22:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Artport: A History of Internet Art at The Whitney</title>
-      <link>https://blog.adafruit.com/2026/12/05/artport-a-history-of-internet-art-at-the-whitney/</link>
-      <description>Screenshots from select projects commissioned by the Whitney Museum of American Art for its artport website. Image courtesy New Information, via Whitney.org The Whitney is putting the internet on the walls. For 25 years the museum has collected net art through its online gallery space, and now Artport is bringing the works off the […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-2d5351f329bbbf0e</guid>
-      <pubDate>Sat, 05 Dec 2026 19:31:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems: adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support</title>
-      <link>https://blog.adafruit.com/2026/12/05/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support/</link>
-      <description>Developer ages2001 has released WINDRV, a driver pack for DOS, Windows 3.1 and Windows 9x on current PCs, as reported by Tom’s Hardware. It supports hardware as new as Socket AM5. WINAUDIO handles wave playback and recording, and it emulates a Sound Blaster 16 on integrated audio. WINDISK covers IDE, SATA and NVMe storage along […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-ef718d37cafa2b70</guid>
-      <pubDate>Sat, 05 Dec 2026 19:23:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>SPICE, Only Better</title>
-      <link>https://www.hackster.io/news/spice-only-better-cb00db10129a</link>
-      <description>BetterSPICE brings circuits to life in your web browser, letting you see voltages and currents change in real-time as you tweak your design.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-18ce167dbbadd0e6</guid>
-      <pubDate>Sat, 05 Dec 2026 13:08:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeBSD Removes i386. Will Anyone Notice?</title>
-      <link>https://hackaday.com/2026/12/05/freebsd-removes-i386-will-anyone-notice/</link>
-      <description>A little aside which almost passed by unnoticed in a GitHub commit message, support for the i386 is disappearing from FreeBSD. If you’re old enough to remember the days when …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-75aa105a73b1b65f</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>11 Maker Gifts for the Holidays</title>
-      <link>https://makezine.com/article/maker-news/11-maker-gifts-for-the-holidays/</link>
-      <description>11 handpicked gifts for the holidays for the makers in your life. The post 11 Maker Gifts for the Holidays appeared first on Make: DIY Projects and Ideas for Makers.</description>
-      <category>makezine</category>
-      <guid isPermaLink="false">circuits-2458bf1da6f7c836</guid>
-      <pubDate>Sat, 05 Dec 2026 01:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>An interactive reading of the leaked Windows XP code</title>
-      <link>https://blog.adafruit.com/2026/12/04/an-interactive-reading-of-the-leaked-windows-xp-code/</link>
-      <description>A blog post on lr0.org works through the Windows XP SP1 source that leaked in 2020. The writer ported several pieces to JavaScript so they run as demos in the browser. Some demos load the original data, including the boot bitmap from the kernel. One find is an unshipped full-screen Start page, switched on by […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-05011f62f354f8d2</guid>
-      <pubDate>Fri, 04 Dec 2026 22:31:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>What animal is Krampus supposed to be? Scientists and scholars weigh in</title>
-      <link>https://blog.adafruit.com/2026/12/04/what-animal-is-krampus-supposed-to-be-scientists-and-scholars-weigh-in/</link>
-      <description>Jennifer Byrne asked folklorists, anthropologists and a zoo director what animal Krampus is meant to be, writing for Popular Science. In Austrian and southern German folklore, Krampus is St. Nicholas’s horned, hoofed enforcer who punishes badly behaved children on Krampusnacht. Austria’s Zoo Linz runs a tour where children hunt for the animals that inspired him. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-19402880194a2052</guid>
-      <pubDate>Fri, 04 Dec 2026 22:27:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>GitHub commit history exposes 80,409 espionage commands from hackers</title>
-      <link>https://blog.adafruit.com/2026/12/04/github-commit-history-exposes-80409-espionage-commands-from-hackers/</link>
-      <description>The Hacker News reports on an analysis from security firm Apiiro that found 80,409 espionage commands hidden in the commit history of public GitHub repositories. The commands came from Operation ShadowCloud, an attack cluster that targeted government agencies in Asia and Africa. It uses backdoors called GitDoor and GraphDoor. Kaspersky documented the campaign last month. […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-ebad56842025bde8</guid>
-      <pubDate>Fri, 04 Dec 2026 22:19:41 +0000</pubDate>
     </item>
   </channel>
 </rss>
