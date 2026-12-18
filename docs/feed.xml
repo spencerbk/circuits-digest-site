@@ -5,8 +5,80 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 14:45:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>New Learn Guide: Calendar Printer on Fruit Jam #Tools #AdafruitLearningSystem</title>
+      <link>https://blog.adafruit.com/2026/12/18/new-learn-guide-calendar-printer-on-fruit-jam-tools-adafruitlearningsystem/</link>
+      <description>If you like the structure of a monthly calendar, but don’t like having to buy new ones every year, this project is for you. This calendar maker app runs on the Adafruit Fruit Jam and can generate calendar pages for any month and year. You can customize the style and color of your calendar. Birthdays […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-e237a9e5ef188583</guid>
+      <pubDate>Fri, 18 Dec 2026 14:41:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor</title>
+      <link>https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/</link>
+      <description>SpotPear has introduced the RPi CM0 to PI3B, a Raspberry Pi 3 Model B/B+ form factor single-board computer (SBC) based on the Raspberry Pi Compute Module Zero (CM0) with the same Raspberry Pi RP3A0 system-in-package (SiP) found in the Raspberry Pi Zero 2 W. The board features 512MB LPDDR2 RAM, a microSD card slot, a full-size HDMI port, four USB 2.0 Type-A ports, a Fast Ethernet RJ45 port, a 3.5mm headphone jack, MIPI CSI and DSI connectors, and a color-coded 40-pin Raspberry Pi GPIO header, with most connectors located in the same positions as on the original Raspberry Pi 3B/3B+. SpotPear RPi CM0 to PI3B specifications: System-on-Module – Raspberry Pi Compute Module Zero (CM0 Lite) SiP – Raspberry Pi RP3A0 CPU – Quad-core Arm Cortex-A53 processor @ 1.0 GHz GPU – Broadcom VideoCore IV System Memory – 512MB LPDDR2 SDRAM Wireless – 2.4 GHz 802.11 b/g/n WiFi 4 and Bluetooth [...] The post SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-b7f625dd38992026</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Line Follower Uses Reinforcement Learning</title>
+      <link>https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/</link>
+      <description>Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d89e68c08362b29f</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Raspberry Pi Pico relay choir</title>
+      <link>https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/</link>
+      <description>A Raspberry Pi engineer's tinkering turned festively musical while experimenting with Pico boards. The post Raspberry Pi Pico relay choir appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-572315c91cfcf66f</guid>
+      <pubDate>Fri, 18 Dec 2026 09:52:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fresh Baked Apple Pi Brings Back Hackintosh</title>
+      <link>https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/</link>
+      <description>Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of “Hackintosh” enthusiasts trying to run Curputino’s operating system on PC hardware. That’s …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-cdc78bef39745005</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software</title>
+      <link>https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/</link>
+      <description>The Pixel Pump 2 is an evolution of the original Pixel Pump open-source manual pick-and-place machine introduced in 2022, with a smaller vacuum pump and support for USB-C power and data. It’s now more than just a vacuum pump to pick and place SMT components, since Robins Tools now also offers modular SMD component magazines to keep parts organized and the Boardfactory companion desktop software allowing users to import all their projects for guidance during the assembly. Pixel Pump 2 pick-and-place machine highlights: Tactile silicone buttons and a multifunction rotary dial RGB ring light integrated into the rotary dial for state indication Supports up to two foot pedals Primary pedal: trigger vacuum Optional secondary pedal: advance to next component in software or trigger advanced functions Vacuum pump system Pen and set of vacuum nozzles covering all common SMD package sizes Heat-resistant and flexible silicone hose connecting the pen and the [...] The post Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-27bda366198c44f9</guid>
+      <pubDate>Fri, 18 Dec 2026 07:49:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mimic Christmas Ornament #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/17/mimic-christmas-ornament-3dthursday-3dprinting/</link>
+      <description>50ShadesOfPLA shares: The perfect Christmas ornament for all dnd players. download the files on: https://makerworld.com/en/models/3755876-mimic-christmas-ornament Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-bda94b216bcbf4ab</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Designer Christmas Tea Light Ornament #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/17/designer-christmas-tea-light-ornament-3dthursday-3dprinting/</link>
+      <description>Shared by Maxx Design on Maker World: This designer tealight ornament adds a cozy sparkle to your Christmas decor. Its delicate openwork structure lets the light shine through and cast elegant patterns all around, creating a warm, festive highlight in any holiday setting. Download the files and learn more Every Thursday is #3dthursday here at […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-4ecbbc928c09f302</guid>
+      <pubDate>Fri, 18 Dec 2026 00:07:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Arduino Goes the Distance with UWB</title>
+      <link>https://www.hackster.io/news/arduino-goes-the-distance-with-uwb-067bb6250110</link>
+      <description>Arduino's new $36 UNO UWB Shield brings centimeter-accurate indoor positioning and ranging to the UNO Q.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-b45e55844a9b21e4</guid>
+      <pubDate>Thu, 17 Dec 2026 17:05:59 +0000</pubDate>
+    </item>
     <item>
       <title>NEW GUIDE: Adafruit Newxie Nine Controller Board #AdafruitLearningSystem @Adafruit</title>
       <link>https://blog.adafruit.com/2026/12/17/new-guide-adafruit-newxie-nine-controller-board-adafruitlearningsystem-adafruit/</link>
@@ -734,78 +806,6 @@
       <category>hackster-news</category>
       <guid isPermaLink="false">circuits-2f127e3fb67ae02c</guid>
       <pubDate>Mon, 07 Dec 2026 12:34:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>The z86_pc Puts a '90s Intel Pentium Pro PC into an Inexpensive AMD FPGA Board</title>
-      <link>https://www.hackster.io/news/the-z86-pc-puts-a-90s-intel-pentium-pro-pc-into-an-inexpensive-amd-fpga-board-c08d7cd7f462</link>
-      <description>The SystemVerilog project, created by "nand2mario," is positioned as the first open-source superscalar out-of-order x86 design.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-340b8d6a60ffc62e</guid>
-      <pubDate>Mon, 07 Dec 2026 12:05:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Our Favorite Atompunk Nipkow Drum Wristwatch</title>
-      <link>https://hackaday.com/2026/12/07/our-favorite-atompunk-nipkow-drum-wristwatch/</link>
-      <description>Granted, we’ve only ever seen one atomic-age Nipkow-drum-based wristwatch, but even if we had seen plenty, we would still showcase this one. [Sebastian Kraus]’s stunning timepiece is a beautiful mix …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-23a6aa51be978145</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>There is no AI without CS</title>
-      <link>https://www.raspberrypi.org/blog/there-is-no-ai-without-cs/</link>
-      <description>This Computer Science Education Week (CSEdWeek), I’m heading into classrooms in Georgia to spend time with students and teachers exploring how artificial intelligence (AI) actually works. Two of our Experience AI fellows will be there too, helping students understand what’s going on behind the AI models they hear about every day. Where does the data… The post There is no AI without CS appeared first on Raspberry Pi Foundation.</description>
-      <category>raspberry-pi-foundation</category>
-      <guid isPermaLink="false">circuits-6566d3fbc0972ab7</guid>
-      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display</title>
-      <link>https://www.cnx-software.com/2026/12/07/esp32-s3-watch-like-development-kit-features-1-69-inch-full-color-round-e-paper-display/</link>
-      <description>We’ve seen plenty of ESP32-based round display boards and rectangular e-paper display boards, but we had yet to see an ESP32-S3-powered circular color e-paper development kit. That’s just what the Waveshare ESP32-S3-ePaper-1.69-ER2 has to offer. The watch-like board offers 8MB PSRAM, 32MB SPI flash, two MEMS microphones, an external speaker, a 6-axis motion sensor, an RTC, and a USB-C port for power and programming. You can also connect a small 3.7V Li-ion battery for power with charging/discharging handled through a proper PMIC. Waveshare ESP32-S3-ePaper-1.69-ER2 specifications: SoC – Espressif ESP32-S3R8 CPU – Dual-core Tensilica LX7 microcontroller up to 240 MHz with vector instructions for AI acceleration Memory – 8MB PSRAM Wireless – WiFi 4 and Bluetooth 5.0 LE + Mesh connectivity Storage – 32MB SPI NOR flash, microSD card socket Display – 1.69-inch E6 full-color e-paper screen Resolution – 400 × 400 pixels Display color – E6 full color (E Ink Spectra [...] The post ESP32-S3 watch-like development kit features 1.69-inch full color round e-paper display appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-4e0736ce587f2ef5</guid>
-      <pubDate>Mon, 07 Dec 2026 09:14:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding)</title>
-      <link>https://www.cnx-software.com/2026/12/07/purism-librem-5-v2-risc-v-linux-smartphone-features-rva23-compliant-spacemit-k3-soc/</link>
-      <description>Purism Librem 5 v2 is a privacy-focused Linux smartphone powered by an RVA23-compliant SpacemiT K3 octa-core RISC-V processor paired with 8GB of RAM and 128GB of storage. The RISC-V Linux smartphone also features a 5.7-inch touchscreen display, 4G LTE, GPS, WiFi, and Bluetooth connectivity, front-facing and rear cameras, a microSD card slot, a 3.5mm audio jack, and hardware kill switches for camera/microphone, WiFi/Bluetooth, and cellular. Librem 5 v2 specifications: SoC – SpacemiT K3 CPU 8x 64-bit RISC-V X100 “big” cores clocked up to 2.4 GHz, RVA23 compliance; 130 KDMIPS performance (similar to RK3588) 8x RISC-V A100 AI Cores with support for up to 1024-bit RVV1.0 parallel computing, optimized for matrix operations. GPU – Imagination Technologies BXM4-64-MC1 GPU with Vulkan 1.3, OpenCL 3.0, and OpenGL ES 1.1/2.0/3.2 support VPU Video decoder – H.265, H.264, VP9 up to 4K @ 120 FPS Video encoder – H.265, H.264 up to 4K @ 60 FPS [...] The post Purism Librem 5 v2 RISC-V Linux smartphone features RVA23-compliant SpacemiT K3 SoC (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-ec7acdbac0b994d1</guid>
-      <pubDate>Mon, 07 Dec 2026 04:35:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Suspend to RAM comes to Raspberry Pi 5</title>
-      <link>https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/</link>
-      <description>We’re releasing a preview of suspend to RAM for some Raspberry Pi 5 models and we'd like you to try it. The post Suspend to RAM comes to Raspberry Pi 5 appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-1fe0b8fbe4c6802b</guid>
-      <pubDate>Mon, 07 Dec 2026 04:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stop Motion and Modern 3D Printing</title>
-      <link>https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/</link>
-      <description>Modern CGI and green screens have led most movie studios to abandon traditional filmmaking methods. However, certain mediums persist during the takeover of 3D animation, with some modern touches. Stop …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-f28fe3ebc585245b</guid>
-      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Freaking Metal Bending Lasers</title>
-      <link>https://hackaday.com/2026/12/06/freaking-metal-bending-lasers/</link>
-      <description>For those familiar with welding, there is a good chance that you have had an unpleasant run-in with thermal warping in your project. But what if you used this warping …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-0bdf547bad5ffd43</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards</title>
-      <link>https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/</link>
-      <description>Radxa has introduced the CM-A7, a Raspberry Pi CM5-compatible Compute Module powered by an Allwinner A733 octa-core Arm Cortex-A76/A55 SoC with a 3 TOPS NPU, paired with up to 16GB of LPDDR5 memory and optional eMMC flash. The 55 x 40 mm compute module supports the Raspberry Pi Compute Module 5 IO board and other CM5 carrier boards, and targets embedded vision, robotics, and edge AI applications. The module also integrates a Gigabit Ethernet PHY, WiFi 6 and Bluetooth 5.4 wireless connectivity, and an audio codec, while HDMI 2.0, DisplayPort 1.4, MIPI DSI and CSI, USB 3.1 Gen 2, PCIe Gen 3, UFS 3.0 storage, and various low-speed peripherals are accessible through three 100-pin board-to-board connectors. Radxa CM-A7 specifications: SoC – Allwinner A733 CPU Dual-core Arm Cortex-A76 @ up to 2.00 GHz Hexa-core Arm Cortex-A55 @ up to 1.80 GHz Coprocessor – Single-core RISC-V E902 real-time core @ up to 200 [...] The post Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-cea38ade68e46381</guid>
-      <pubDate>Sun, 06 Dec 2026 03:02:15 +0000</pubDate>
     </item>
   </channel>
 </rss>
