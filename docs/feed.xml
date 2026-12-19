@@ -5,8 +5,56 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Altair 8800 kits went on sale December 19, 1974</title>
+      <link>https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/</link>
+      <description>Dave Farquhar, writing at The Silicon Underground, marks the day MITS started selling Altair 8800 kits, December 19, 1974. It was the first commercially successful personal computer, and the cover of Popular Electronics helped sell it. The kit cost $439. A data terminal gave the Altair its keyboard and display. The front-panel switches also programmed […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-7d10d28268ea05d3</guid>
+      <pubDate>Sat, 19 Dec 2026 14:30:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>WiiDot: Porting the Godot Engine to the Nintendo Wii</title>
+      <link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link>
+      <description>The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87] …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-1bd1539590ab2290</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-2/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-bdcc93315a70c353</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Festive Ring Accelerator for the Holidays</title>
+      <link>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/</link>
+      <description>The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-c4296a05b8d7077a</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers</title>
+      <link>https://makezine.com/article/digital-fabrication/laser-cutting-digital-fabrication/creality-falcon-t1-laser-multitools-arent-just-for-3d-printers/</link>
+      <description>Creality’s Falcon T1 laser cutter has fantastically capable hardware, but the documentation has room to improve. The post Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers appeared first on Make: DIY Projects and Ideas for Makers.</description>
+      <category>makezine</category>
+      <guid isPermaLink="false">circuits-497d90d070a88631</guid>
+      <pubDate>Fri, 18 Dec 2026 23:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Open-source FPGA board uses Lattice iCE40UP5K</title>
+      <link>https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/</link>
+      <description>chipfoundry has designed the TT06-FPGA-ICE40UP5K, an open-source FPGA breakout board built around the Lattice iCE40UP5K-SG48I. It’s a standalone platform for trying out FPGA designs and it can host Tiny Tapeout ASIC projects. The board uses a four-layer PCB and measures 50x53mm. A 24MHz clock source and an AP2112K-1.2 voltage regulator support the FPGA. The board […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-9abb2666c1c70b1f</guid>
+      <pubDate>Fri, 18 Dec 2026 22:30:06 +0000</pubDate>
+    </item>
     <item>
       <title>New Learn Guide: Calendar Printer on Fruit Jam #Tools #AdafruitLearningSystem</title>
       <link>https://blog.adafruit.com/2026/12/18/new-learn-guide-calendar-printer-on-fruit-jam-tools-adafruitlearningsystem/</link>
@@ -758,54 +806,6 @@
       <category>hackaday</category>
       <guid isPermaLink="false">circuits-3400e865c6980058</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller</title>
-      <link>https://www.cnx-software.com/2026/12/08/gigabyte-wildcat-lake-mini-pc-supports-up-to-96gb-ddr5-so-dimm-memory-m-2-ufs-module-features-realtek-rtl9151-2-5gbe-controller/</link>
-      <description>GIGABYTE’s latest family of BRIX mini PCs is based on Intel Core Series 3 “Wildcat Lake” processors and includes the GB-BRC7-350 (Core 7 350), GB-BRC5-320 (Core 5 320), and GB-BRC3-304 (Core 3 304). I would have said that it was yet another Wildcat Lake mini PC were it not for three oddities in the specs. First, the company claims it can support up to 96 GB of DDR5 SO-DIMM memory in a single slot (a Wildcat Lake limitation), and second, the M.2 Key-M socket lists UFS 3.1 alongside PCIe and SATA. Finally, the mini PC features a new Realtek RTL9151 2.5GbE controller/bridge instead of the more common RTL8125 2.5GbE controller. GIGABYTE BRIX Wildcat Lake specifications: SoC – Intel Core Series 3 “Wildcat Lake” processors GB-BRC7-350 – Intel Core 7 350 CPU – 6-core (2x P-cores + 4x LP-E cores), up to 4.8 GHz GPU – 2-core Intel Xe3 Graphics @ [...] The post GIGABYTE Wildcat Lake mini PC supports up to 96GB DDR5 SO-DIMM memory, M.2 UFS module, features Realtek RTL9151 2.5GbE controller appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-b17dfbe5f143d7cd</guid>
-      <pubDate>Tue, 08 Dec 2026 11:01:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block</title>
-      <link>https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/</link>
-      <description>The HiSilicon Hi3403V100 is a quad-core Cortex-A55 processor designed for 4K AI Vision applications such as smart cameras and drones, with 10.4 TOPS of AI performance and a motor control block for PTZ and autofocus. The chip also integrates a 4Kp60 H.265/H.264 video encoder/decoder, a 4K ISP with digital image stabilization and rolling-shutter correction, and a graphics engine for scaling and stitching multiple camera streams. It supports up to 8GB of memory and offers a range of interfaces such as MIPI CSI, HDMI Tx, Gigabit Ethernet, SDIO 3.0 for SD card and WiFi, PCIe and so on. HiSilicon Hi3403V100 specifications: CPU cores Quad-core Arm Cortex-A55 processor @ 1.4 GHz with 32KB I-Cache, 32KB D-Cache / 512KB L3 cache 32-bit MCU @ 500MHz with 32KB I-Cache, 32KB D-Cache / 64KB TCM ISP Time-division multiplexed processing of multiple sensor inputs 3A (AE/AWB/AF), user-adjustable Fixed pattern noise (FPN) removal Defective pixel correction and [...] The post HiSilicon Hi3403V100 4K AI vision SoC offers Cortex-A55 cores, 10.4 TOPS of AI performance, motor control block appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-d13d9752fc6d789d</guid>
-      <pubDate>Tue, 08 Dec 2026 04:39:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Examining a vintage RAM chip, I find a counterfeit with an entirely different die inside</title>
-      <link>https://blog.adafruit.com/2026/12/07/examining-a-vintage-ram-chip-i-find-a-counterfeit-with-an-entirely-different-die-inside/</link>
-      <description>Ken Shirriff analyzed the die of a 74LS189, a static RAM chip from 1976. Robert Baruch bought the chip on eBay and took the die photos. The die held two small ROMs and a resistor ladder where rows of memory cells should be. Other details were off as well. The power and ground pads are […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-96de58435874e4cb</guid>
-      <pubDate>Mon, 07 Dec 2026 14:35:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>USB-LiDAR-VL53L9: USB accessory device with VL53L9 Time of Flight sensor</title>
-      <link>https://blog.adafruit.com/2026/12/07/github-remifm-usb-lidar-vl53l9-usb-accessory-device-with-vl53l9-time-of-flight-sensor-dtof-3d-lidar-6-axis-imu/</link>
-      <description>Remi De Coster has published USB-LiDAR-VL53L9 on GitHub. The USB-C board pairs STMicroelectronics’ VL53L9 time-of-flight LiDAR with a 6-axis motion sensor. The LiDAR measures distance by timing light pulses. It’s aimed at mobile robots and small drones. He designed the hardware in KiCad. The board shows up as a virtual serial port and sends data […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-5f50086bf539e1c4</guid>
-      <pubDate>Mon, 07 Dec 2026 14:29:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>MicroGUI: design ESP32 touch screens in your browser, no code needed</title>
-      <link>https://blog.adafruit.com/2026/12/07/microgui-design-esp32-touch-screens-in-your-browser-no-code-needed/</link>
-      <description>Rui Santos has released MicroGUI, firmware that turns an ESP32 touch display into its own screen editor. The display serves the editor, so screens are designed from a browser on a computer or phone. The firmware is flashed over USB once with a web flash tool. On first boot the board opens a setup network […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-40cbac2e14b4368c</guid>
-      <pubDate>Mon, 07 Dec 2026 14:10:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Purism Boosts the Librem 5 v2's Performance, Compatibility with Free SpacemiT K3 Chip Upgrade</title>
-      <link>https://www.hackster.io/news/purism-boosts-the-librem-5-v2-s-performance-compatibility-with-free-spacemit-k3-chip-upgrade-3d83ec450b2d</link>
-      <description>Plans to use the RVA22-based K1 have been shelved, and all Librem 5 v2 phones will now ship with the RVA23 K3 instead.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-2f127e3fb67ae02c</guid>
-      <pubDate>Mon, 07 Dec 2026 12:34:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
