@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>A DVD Player for the Sega Genesis</title>
+      <link>https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/</link>
+      <description>Back in the 90s, video game console manufacturers had to plan a bit for the future. Hardware and software improved so rapidly back then that a console could be wildly …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-dee113a8833fbaa6</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nothing Jingles Like Bells You Make Yourself</title>
+      <link>https://hackaday.com/2026/12/20/nothing-jingles-like-bells-you-make-yourself/</link>
+      <description>Here’s a simple, totally analog holiday project to get your hands dirty with: making your own sleigh bells out of brass sheet, with hand tools. It’s easier than it looks …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-058b3c52ec245b97</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn</title>
+      <link>https://www.cnx-software.com/2026/12/20/laservii-m1s-review-a-24w-blue-diode-fully-enclosed-laser-engraver-with-usb-camera-tested-using-lightburn/</link>
+      <description>We’ve received the Laservii M1s fully enclosed 24W blue diode laser engraver and cutter for review. The machine features a CoreXY drive system with a maximum speed of 36,000 mm/min, along with a smoke extraction system and Safety Door Control that stops the laser when the cover is opened. It is suitable for engraving and cutting materials such as wood, MDF, paper, leather, and certain types of acrylic, The laser engraver supports interchangeable laser modules via a one-click system, available in three models: 12W blue diode, 24W blue diode, and 2W infrared. The 24W model we received can cut up to 15 mm thick pine wood, while the 12W model can handle up to 8 mm, and the Infrared 2W is suitable for engraving on metal and plastic surfaces. Our kit includes the M1s laser engraver with the 24W blue diode laser module, a camera kit, an air assist pump, [...] The post Laservii M1s review – A 24W blue diode fully enclosed laser engraver with USB camera tested using Lightburn appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-2acf98a38cfd268d</guid>
+      <pubDate>Sun, 20 Dec 2026 07:21:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-3/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-0e1f9140e30829ef</guid>
+      <pubDate>Sun, 20 Dec 2026 02:00:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, &amp; more!</title>
+      <link>https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/</link>
+      <description>ADAFRUIT WEEKLY EDITORIAL ROUND-UP We’ve got so much happening here at Adafruit that it’s not always easy to keep up! Don’t fret, we’ve got you covered. Each week we’ll be posting a handy round-up of what we’ve been up to, ranging from learn guides to blog articles, videos, and more. CERN releases its KiCad component […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-1fed128d57da7a93</guid>
+      <pubDate>Sat, 19 Dec 2026 22:28:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate</title>
+      <link>https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/</link>
+      <description>If you are overthinking a gift to give to the tinkerer who has it all, put the decision making in their court and get them an Adafruit Gift Certificate. No shipping delays or gift wrapper paper cuts required!</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-99739d5c88cd2ace</guid>
+      <pubDate>Sat, 19 Dec 2026 21:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Taking Multiplication Out of the AI Equation</title>
+      <link>https://www.hackster.io/news/taking-multiplication-out-of-the-ai-equation-a67151e8f8b9</link>
+      <description>By eliminating matrix multiplication and using brain-inspired chips, researchers got an LLM to generate 100 tokens per second on just 2.5 W.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-d4df78808af08a10</guid>
+      <pubDate>Sat, 19 Dec 2026 16:36:37 +0000</pubDate>
+    </item>
     <item>
       <title>Altair 8800 kits went on sale December 19, 1974</title>
       <link>https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/</link>
@@ -750,62 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-040d21ff582c8008</guid>
       <pubDate>Wed, 09 Dec 2026 05:01:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module</title>
-      <link>https://www.cnx-software.com/2026/12/09/seco-som-smarc-dragonwing-iq8-a-smarc-2-2-compliant-qualcomm-qcs8275-system-on-module/</link>
-      <description>SECO SOM-SMARC-Dragonwing-IQ8 is a SMARC 2.2 system-on-module powered by the 40 TOPS Qualcomm Dragonwing QCS8275 octa-core Arm Cortex-A78/A55 Edge AI SoC found in the Arduino VENTUNO Q SBC. The SMARC module features up to 32 GB of LPDDR5(x) memory, up to 1 TB of UFS 3.1 storage, and a TPM 2.0 security chip. All I/Os are accessible through a standard 314-pin MXM 3.0 edge connector, including DP and LVDS display interfaces, 2.5GbE and GbE networking, PCIe Gen4 x4, and more. SECO SOM-SMARC-Dragonwing-IQ8 specifications: SoC – Qualcomm Dragonwing IQ8 QCS8275-0-AA or QCS8275-0-AC CPU – Octa-core Kryo Gen 6 (Arm Cortex-A78/A55) processor GPU – Adreno A623 @ 877 Hz AI accelerator -Hexagon Tensor AI Processor (NPU) up to 40 dense TOPS ISP – Qualcomm Spectra 692/690 ISP System Memory – Up to 32GB LPDDR5/LPDDR5X Storage – Up to 1TB UFS 3.1 Gen4 2-lane drive 314-pin MXM 3.0 edge connector Storage – SDIO [...] The post SECO SOM-SMARC-Dragonwing-IQ8 – A SMARC 2.2-compliant Qualcomm QCS8275 system-on-module appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-4df88e81a63fed0f</guid>
-      <pubDate>Wed, 09 Dec 2026 04:57:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>ICYMI: The Python on Microcontrollers Newsletter: MicroPythonOS 0.23.0, Daily Pi OS Builds, MicroPython AI Policy Update and More!</title>
-      <link>https://blog.adafruit.com/2026/12/08/icymi-the-python-on-microcontrollers-newsletter-micropythonos-0-23-0-daily-pi-os-builds-micropython-ai-policy-update-and-more/</link>
-      <description>If you missed this week’s Python on Microcontrollers Newsletter, here is the ICYMI (in case you missed it) version. To never miss another issue, subscribe now! – You’ll get a terrific newsletter each Monday (which is out before this post). 12,328 subscribers worldwide! The next newsletter goes out Monday morning and subscribing is the best […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-f5b9e30cd511266a</guid>
-      <pubDate>Tue, 08 Dec 2026 14:43:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graduate class introduces little-known Dutch artworks to the world #ArtTuesday</title>
-      <link>https://blog.adafruit.com/2026/12/08/graduate-class-introduces-little-known-dutch-artworks-to-the-world-arttuesday/</link>
-      <description>Peter Dizikes reports at MIT News on a graduate art history class that built a public exhibition from MIT’s own 17th-century Dutch and Flemish art. The works came to MIT decades ago through a donor’s bequest, and they stayed in storage for years. The show is “Appetite for Art: 17th-Century Dutch Works from the MIT […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-49d05d6123c40c07</guid>
-      <pubDate>Tue, 08 Dec 2026 14:28:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Raspberry Pi children’s NFC music player</title>
-      <link>https://blog.adafruit.com/2026/12/08/a-raspberry-pi-childrens-nfc-music-player/</link>
-      <description>Matthew Harmon built an NFC music player, featured in the Raspberry Pi Official Magazine. It’s a Raspberry Pi jukebox in a 3D printed case shaped like a robot, and it plays the tracks loaded onto it. Tapping an NFC tag starts the music. A child can pick a song by tapping one. It’s Matthew’s second […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-eb273ce7cef30c3f</guid>
-      <pubDate>Tue, 08 Dec 2026 14:14:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>CircuitPython Cranks It Up to 11</title>
-      <link>https://www.hackster.io/news/circuitpython-cranks-it-up-to-11-667b2e277415</link>
-      <description>CircuitPython 11 is here with 3D graphics, faster displays, USB camera support, and more room to run complex projects.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-a850bd201c16f230</guid>
-      <pubDate>Tue, 08 Dec 2026 13:08:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>The MiniForge A4 Puts an Ultra-Compact Four-Axis CNC Mill on Your Desk</title>
-      <link>https://www.hackster.io/news/the-miniforge-a4-puts-an-ultra-compact-four-axis-cnc-mill-on-your-desk-75f64a86921b</link>
-      <description>The footprint of a piece of A4 paper, if you don't count the optional dust collector, the MiniForge A4 takes aim at smaller projects.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-372defe6d1b4d58b</guid>
-      <pubDate>Tue, 08 Dec 2026 12:55:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Careful Cuts Hack the SwitchBot Dashboard</title>
-      <link>https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard/</link>
-      <description>The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-3400e865c6980058</guid>
-      <pubDate>Tue, 08 Dec 2026 12:00:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
