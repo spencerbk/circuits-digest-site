@@ -5,8 +5,72 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>A very 70s Sci-Fi Art Christmas  #ArtTuesday</title>
+      <link>https://blog.adafruit.com/2026/12/22/a-very-70s-sci-fi-art-christmas-arttuesday/</link>
+      <description>Adam Rowe tours Christmas-themed retro science fiction art at 70s Sci-Fi Art to pick the most Christmas-y illustration ever painted. Frank Kelly Freas painted a nativity scene for Astounding in 1959, with an argument over which tree species belongs in a diorama of the event. Edoardo Legati’s Amiga Byte cover has a star made of […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-e1dcdaa0b1eace40</guid>
+      <pubDate>Tue, 22 Dec 2026 14:30:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Generative snowflakes ready for the laser cutter #ArtTuesday</title>
+      <link>https://blog.adafruit.com/2026/12/22/generative-snowflakes-ready-for-the-laser-cutter-arttuesday/</link>
+      <description>bleeptrack has built fr0zen system, a generative art project that draws snowflakes and prepares them for a laser cutter. The generator runs in a browser. Every run produces a new six-fold snowflake design. The branches and the inner cuts are arranged differently each time. The output is vector artwork, so it goes straight to a […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-e4f8a078cfe6d2c8</guid>
+      <pubDate>Tue, 22 Dec 2026 13:30:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>The UNO Q Gets the Cardputer Treatment</title>
+      <link>https://www.hackster.io/news/the-uno-q-gets-the-cardputer-treatment-76928ddc530b</link>
+      <description>M5Stack's new Cardputer turns the Arduino UNO Q into a pocket-sized Linux hacking rig with a keyboard, screen, camera, and sensors.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-3004f79842b367ee</guid>
+      <pubDate>Tue, 22 Dec 2026 13:30:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Making a 100 year old Airplane with 21st Century Technology</title>
+      <link>https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/</link>
+      <description>The years between World War One and World War Two saw some of the greatest advances in aviation. This Golden Age of Aviation saw airships, the beginnings of commercial aviation, …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-f739a08a94869729</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to use heat sinks</title>
+      <link>https://blog.adafruit.com/2026/12/22/how-to-use-heat-sinks/</link>
+      <description>Dave Farquhar has written up how he adds heat sinks to vintage computer chips at The Silicon Underground. One piece of metal covering the whole chip works better than several small GPU or Raspberry Pi heat sinks doubled up. Heat sinks sized for 40-pin DIP chips, the packages used in early PCs and 8-bit computers, […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-ba5e561065220b3c</guid>
+      <pubDate>Tue, 22 Dec 2026 11:16:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bicycle Provides Power for Thresher</title>
+      <link>https://hackaday.com/2026/12/22/bicycle-provides-power-for-thresher/</link>
+      <description>For the bulk of human history, most people spent a large portion of their time finding and preparing food or producing textiles from plants. Even after the agricultural revolution, a …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-e3405a01ee82230d</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5</title>
+      <link>https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/</link>
+      <description>You’d think the more cores you use, the better the performance, and for a single-thread workload, the number of cores wouldn’t matter because it would run on one core. One exception is heterogeneous processors (e.g., Arm DynamIQ, Intel P-Core/E-Cores), where you may want to pin a specific task on a high-performance core. It turns out another exception is memory-bandwidth-limited workloads. Manu Nicholas Jacob has the numbers to back this up since he tested it using his own llama-roofline open-source Python tool running Qwen2.5 models on a Raspberry Pi 5 2GB. The chart below shows better dual-core performance than when using three or four cores on the Raspberry Pi 5. The utility measures both prefill (question/prompt) and decode (answer), with the key difference between the two explained below. Prompt processing (prefill) reads your whole prompt at once. Each weight that comes out of memory is used for every prompt token in [...] The post When 2 cores are faster than 4: LLM decoding on Raspberry Pi 5 appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-4cd11a94b7fba5a3</guid>
+      <pubDate>Tue, 22 Dec 2026 07:45:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding)</title>
+      <link>https://www.cnx-software.com/2026/12/22/snowx-snowpod-a-desktop-metal-3d-printer-with-a-200w-fiber-laser-and-30%ce%bcm-layer-thickness/</link>
+      <description>The SnowX SnowPod is a desktop metal 3D printer based on Selective Laser Melting (SLM), also known as Laser Powder Bed Fusion (LPBF), featuring a 200W fiber laser with a 40μm spot size, an 80 x 80 x 100 mm build volume, and support for printing with 316L and 17-4PH stainless steel, as well as cobalt-chromium (CoCr) alloys. The printer offers a layer thickness of 30 to 60 μm, a printing speed of up to 800 mm/s, and a reported dimensional accuracy of ±0.05 mm. It also features an enclosed powder handling and recovery system, dual HEPA filters, a built-in camera with AI-based defect detection, WiFi 6, Ethernet, and USB-C connectivity. SnowX SnowPod specifications: Printing technology – Selective Laser Melting (SLM) / Laser Powder Bed Fusion (LPBF) Build volume – 80 x 80 x 100 mm (640 cm³) Laser system 200W fiber laser Approximately 40μm laser spot diameter Printing performance [...] The post SnowX SnowPod – A desktop metal 3D printer with a 200W fiber laser and 30μm layer thickness (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-425c24ed830c4138</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:40 +0000</pubDate>
+    </item>
     <item>
       <title>A Grinchy box</title>
       <link>https://blog.adafruit.com/2026/12/21/a-grinchy-box/</link>
@@ -742,70 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-a19e68206cfc5fbd</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Maker Renaissance At Maker Faire Shenzhen 2026</title>
-      <link>https://makezine.com/article/maker-news/the-maker-renaissance-at-maker-faire-shenzhen-2026/</link>
-      <description>There is a particular kind of magic in Shenzhen. Part of it comes from the region’s place as a lynchpin of technological innovation—a place where ideas can become prototypes and prototypes turn into products. It’s a city where hardware isn’t an abstraction. It’s something you can touch, modify, break, improve, and build again. And that […] The post The Maker Renaissance At Maker Faire Shenzhen 2026 appeared first on Make: DIY Projects and Ideas for Makers.</description>
-      <category>makezine</category>
-      <guid isPermaLink="false">circuits-09fb04b86051b4b9</guid>
-      <pubDate>Thu, 10 Dec 2026 21:06:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Christmas Gift Card Holder #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/10/christmas-gift-card-holder-3dthursday-3dprinting/</link>
-      <description>Pitshaftshares: A print-in-place gift card holder — prints in a single run. Choose from preset text: ‘Merry Christmas,’ ‘Joyeux Noël,’ ‘Frohe Weihnachten,’ or a minimalist template for custom text in Bambu Studio. Merry Christmas variant: 49 min, 1 plate, 4.7★. Blank text variant: 37 min, 1 plate, 4.9★. 0.2mm layer, 2 walls, 15% infill. By […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-7740589f55c82121</guid>
-      <pubDate>Thu, 10 Dec 2026 14:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎂🍰Happy Birthday, Ada Lovelace🍰 🎂</title>
-      <link>https://blog.adafruit.com/2026/12/10/%f0%9f%8e%82%f0%9f%8d%b0happy-birthday-ada-lovelace%f0%9f%8d%b0-%f0%9f%8e%82/</link>
-      <description>Today we celebrate our namesake and the first computer programer – Ada Lovelace!! The pioneering mathematician was born 211 years ago today. You can see we like to post about Ada. More from Britannica: Ada Lovelace, in full Ada King, countess of Lovelace, original name Augusta Ada Byron, Lady Byron, (born December 10, 1815, Piccadilly […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-f0e0f560c3aeaa53</guid>
-      <pubDate>Thu, 10 Dec 2026 13:26:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage</title>
-      <link>https://www.cnx-software.com/2026/12/10/jetway-f35-twl3-a-3-5-inch-intel-n150-sbc-for-industrial-control-factory-automation-and-digital-signage/</link>
-      <description>Jetway F35-TWL3 3.5-inch SBC is powered by a quad-core Intel N150 Twin Lake SoC and targets industrial control, factory automation, and digital signage applications. It supports up to 32GB of DDR5 SO-DIMM memory, NVMe and/or SATA storage, and features HDMI, DisplayPort, and LVDS/eDP display interfaces, two GbE ports, M.2 sockets for wireless and cellular connectivity, four USB ports, and a range of serial and GPIO headers. Jetway F35-TWL3 specifications SoC – Intel Processor N150 CPU – Quad-core processor @ 800 MHz / 3.6 GHz (Turbo) with 6MB cache GPU – 24EU Intel UHD graphics @ 1.0 GHz TDP – 6W System Memory – Up to 32GB DDR5 4800 MHz via 1x SO-DIMM socket (as advertised, the maximum should be 64GB RAM) Storage NVMe SSD via M.2 Key-M socket SATA III connector + SATA power connector Display Interfaces 2x HDMI 2.1 TMDS ports up to 4096 x 2160 @ 60Hz DP 1.4A [...] The post Jetway F35-TWL3 – A 3.5-inch Intel N150 SBC for industrial control, factory automation, and digital signage appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-df21b8faf8e4cbf9</guid>
-      <pubDate>Thu, 10 Dec 2026 13:14:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Twisted Spiral Christmas Tree Ornament #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/10/twisted-spiral-christmas-tree-ornament-3dthursday-3dprinting/</link>
-      <description>NoNameTooshares: A twisted spiral Christmas tree ornament printed in Vase Mode using only a few grams of filament. Works with a standard 12mm Christmas ball hook OR a printed cap-with-hook (included). Press-fit and glue-on cap versions listed — glue-on preferred (press-fit not guaranteed). Vase Mode parts can be fragile — use a scraper when removing […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-c1bf1b37535d318e</guid>
-      <pubDate>Thu, 10 Dec 2026 13:00:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Riscfruit Laboratory's FramePico2 Packs a Raspberry Pi RP2354 Dev Board Into Any Framework Laptop</title>
-      <link>https://www.hackster.io/news/riscfruit-laboratory-s-framepico2-packs-a-raspberry-pi-rp2354-dev-board-into-any-framework-laptop-96b9e095e9d2</link>
-      <description>Open-hardware expansion card focuses on the microcontroller's two RISC-V cores, rather than the more commonly-used Arm cores.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-bfc670f07dbff201</guid>
-      <pubDate>Thu, 10 Dec 2026 12:36:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Faradaic Printer Extrudes, Electroplates</title>
-      <link>https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/</link>
-      <description>[Johnson Che] is working on one of the wildest 3D printers that we’ve seen. Faradaic is a custom tool-changing Voron build that runs a airbrush, an electrolyte dispenser, and an …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-d554682ad885ae26</guid>
-      <pubDate>Thu, 10 Dec 2026 11:19:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Orange Pi AIFLY Hi3403V100 AI Vision SBC targets drones, robots, battery-powered camera applications</title>
-      <link>https://www.cnx-software.com/2026/12/10/orange-pi-aifly-hi3403v100-ai-vision-sbc-targets-drones-robots-battery-powered-camera-applications/</link>
-      <description>Orange Pi AI FLY is a single board computer (SBC) powered by a HiSilicon Hi3403V100 SoC delivering up to 10.4 TOPS of AI performance, and mostly made for drones, robots, and other battery-powered smart camera applications. The board comes with up to 8GB of LPDDR4x memory, supports eMMC or SPI flash storage, and offers HDMI 2.0 and MIPI DSI display interfaces, two MIPI CSI connectors for stereo vision, an audio jack, Gigabit Ethernet, WiFi 5, and Bluetooth 5.0 connectivity, four USB ports, and a 40-pin GPIO header for expansion. Orange Pi AI FLY specifications: SoC – HiSilicon Hi3403V100 CPU – Quad-Core ARM Cortex-A55 @ 1.4GHz MCU – 32-bit MCU @ 500MHz ISP – 4K AI-ISP VPU H.264/H.265 multi-stream encoding 3840 × 2160 @ 60fps + 1280 × 720 @ 30fps 7680 × 4320 @ 15fps H.264/H.265/MPEG-4 multi-stream decoding – 3840 × 2160 @ 60fps + 1920 × 1080 @ [...] The post Orange Pi AIFLY Hi3403V100 AI Vision SBC targets drones, robots, battery-powered camera applications appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-98e2d743587c4b22</guid>
-      <pubDate>Thu, 10 Dec 2026 09:12:50 +0000</pubDate>
     </item>
   </channel>
 </rss>
