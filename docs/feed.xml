@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:45:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/23/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-23-2/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-f0ee2894ea814a93</guid>
+      <pubDate>Wed, 23 Dec 2026 14:29:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3</title>
+      <link>https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/</link>
+      <description>NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3 __________________________________________________________________________________________________ This adapter cable is super handy for anyone doing RF work with modules that have w.FL connectors. It has a tiny MHF3/ IPEX3 / wFL / w.FL connector on both ends – not a uFL connector. This […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-56e6142348212106</guid>
+      <pubDate>Wed, 23 Dec 2026 13:15:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>NEW PRODUCTS – Various USB Plugs to 4-pin XH 2.5mm Cables</title>
+      <link>https://blog.adafruit.com/2026/12/23/new-products-various-usb-plugs-to-4-pin-xh-2-5mm-cables/</link>
+      <description>NEW PRODUCTS – USB C Plug to 4-pin XH 2.5mm Cable __________________________________________________________________________________________________ For some semi-permanent setups, having a USB cable for connectivity is asking for trouble: they can pull out easily and vibrate loose. That’s good for every-day uses but can be trouble for robots, or compact configurations where we want to avoid bulk. This USB […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-4a2d9f35a8371de0</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Flying Whale, Some Strings Attached</title>
+      <link>https://hackaday.com/2026/12/23/a-flying-whale-some-strings-attached/</link>
+      <description>We expect animatronics to be machines that normally fit on the workbench, or at least beside the bench, but [uzupan] created a slick, sinuous cetacean 3.5 meters long. It’s mostly …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-98ccdd7056c6fae6</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Crashing the Bird Feeder Party</title>
+      <link>https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/</link>
+      <description>In an effort to supply birds with the most palatable selection of bird seeds, [Georg] wants to know the bird visitors to his house (translated). He adapted a 3D printed …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-ac0291b8eabe5e13</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor</title>
+      <link>https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/</link>
+      <description>UnexpectedMaker’s FeatherS31[D] is an ESP32-S31 development board in the Adafruit Feather form factor that supports 2.4GHz Wi-Fi 6, Bluetooth 5.4 Classic + LE, and 802.15.4 (Thread 1.4 and Zigbee 3.0) for IoT applications. The board features an ESP32-S31NRV16 SoC with a 16MB PSRAM, a 16MB external QSPI flash, a USB 2.0 OTG/Serial/JTAG Type-C connector, Feather GPIO headers and two STEMMA QT connectors for expansion, a few buttons and LEDs. It takes power from USB, headers, and a LiPo battery. FeatherS31[D] specifications: SoC – Espressif Systems ESP32-S31NRV16 CPU RISC-V HP (High-performance) RV32IMAFC CPU @ 320 MHz with FPU, SIMD, etc. RISC-V LP (Low-power) MCU core Memory – 512 KB SRAM, 16MB PSRAM Wireless 2.4 GHz WiFi 6 (802.11ax) Bluetooth 5.4 with support for LE Audio, direction finding, Bluetooth Mesh 1.1, and Classic (BR/EDR) 802.15.4 radio for Zigbee, Thread, and Matter Storage – 16 MB QSPI flash USB – 1x USB 2.0 OTG port [...] The post FeatherS31[D] – An ESP32-S31 board in Adafruit Feather form factor appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-f6a68421b7242922</guid>
+      <pubDate>Wed, 23 Dec 2026 05:02:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>This New Enhanced SNES Cartridge Design Makes Incredible Things Possible</title>
+      <link>https://www.hackster.io/news/this-new-enhanced-snes-cartridge-design-makes-incredible-things-possible-ce46ff7a608a</link>
+      <description>What could you achieve with a modern Super FX chip in an SNES cartridge? Amazing things, as PPU Toys and Liora Labs discovered.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-e965adffeed86261</guid>
+      <pubDate>Tue, 22 Dec 2026 22:09:11 +0000</pubDate>
+    </item>
     <item>
       <title>A very 70s Sci-Fi Art Christmas  #ArtTuesday</title>
       <link>https://blog.adafruit.com/2026/12/22/a-very-70s-sci-fi-art-christmas-arttuesday/</link>
@@ -750,62 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-780cd2d21738aae8</guid>
       <pubDate>Fri, 11 Dec 2026 10:13:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>ESP ISP Tuning Tool</title>
-      <link>https://www.espressif.com/en/node/11711</link>
-      <description>Language English ESP32-P4ESP32-P4-EYEESP32-P4-Function-EV-BoardESP32-P4X-C5-Function-EV-BoardThe ESP ISP Tuning Tool is a Windows desktop application that connects to an ESP32-P4 development board flashed with calibration firmware.latestFriday, December 11, 2026https://docs.espressif.com/projects/esp-isp-tuning-tool/en/new_isp_tool/index.htmlSend add/update notification to subscribers: Document Type: GuideDoc Status: Show</description>
-      <category>espressif</category>
-      <guid isPermaLink="false">circuits-e4622882e7e20294</guid>
-      <pubDate>Fri, 11 Dec 2026 09:36:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who Says a Raspberry Pi Can’t Run DOS!</title>
-      <link>https://hackaday.com/2026/12/11/who-says-a-raspberry-pi-cant-run-dos/</link>
-      <description>Ever since the first Raspberry Pi appeared in 2012, people have been using them to run emulators. Even the original Pi could emulate a 1990s PC very slowly, we remember …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-440bff87e368c769</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reducing Raspberry Pi’s carbon footprint with the right low-power modes</title>
-      <link>https://www.raspberrypi.com/news/reducing-raspberry-pis-carbon-footprint-with-the-right-low-power-modes/</link>
-      <description>Changing how a Raspberry Pi waits can cut its yearly energy use and carbon footprint by up to 87%. The post Reducing Raspberry Pi’s carbon footprint with the right low-power modes appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-e638c8b4a0957096</guid>
-      <pubDate>Fri, 11 Dec 2026 08:50:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>$2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more</title>
-      <link>https://www.cnx-software.com/2026/12/11/2599-amd-spartan-ultrascale-fpga-scu200-evaluation-kit-targets-post-quantum-security-industrial-automation-medical-equipment-and-more/</link>
-      <description>AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit is now available with advanced I/Os, low-power operation, high-speed transceivers, integrated LPDDR4X/5/5X memory controllers, and hard IP (e.g., PCIe Gen4). We previously noted the existence of the development kit when covering the Kintex UltraScale+ Gen 2 mid-range FPGA family last February, but details were sparse at the time. Since it’s now for sale, AMD has released more technical details, so let’s take a closer look. AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit (EK-SCU200-G) specfications: FPGA – AMD Spartan UltraScale+ XCSU200P-2SBVA1024E 219K logic cells 100K CLB LUTs 384 DSP slices 26.79 Mbit total RAM 2x LPDDR4x/5 memory controllers 8x 16.375 Gb/s or 12.5 Gb/s transceivers PCIe Gen4 x8 or 2x Gen4 x4 Up to 572 I/O pins System Controller – AMD Kria K24 SoM MPSoC – Custom-built Zynq Ultrascale+ XCK24 Quad-core Arm Cortex-A53 processor up to 1.3 GHz Dual-core Arm Cortex-R5F real-time processor up to [...] The post $2,599 AMD Spartan UltraScale+ FPGA SCU200 Evaluation Kit targets post-quantum security, industrial automation, medical equipment, and more appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-91328f46f31f7107</guid>
-      <pubDate>Fri, 11 Dec 2026 08:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules</title>
-      <link>https://www.cnx-software.com/2026/12/11/the-21-5-inch-hmi-all-in-one-touch-display-is-made-for-the-raspberry-pi-sbcs-and-compute-modules/</link>
-      <description>Waveshare RPI-HMI-21.5H-ACCE is a 21.5-inch All-in-One touch display designed to work with Raspberry Pi SBCs, as well as Computer Modules through an adapter board. The solution features a 1920×1080 IPS panel with 10-point touch support. Raspberry Pi boards can connect directly without cables, but other boards and computers can make use of the HDMI and USB-C ports on the main box. Audio is supported through built-in stereo speakers and a standard 3.5mm audio jack. Waveshare RPI-HMI-21.5H-ACCE specifications: Supported boards Raspberry Pi 3A+/4A/4B/5B and Zero 2W single board computers Raspberry Pi Compute Module 4/5 with CM4-to-Pi4 or CM5-to-Pi5 adapter Display 21.5-inch IPS display panel Resolution – 1920 × 1080 Viewing angle – 178 degrees Brightness – 500 cd/m² Colors – 16.7M Color gamut – Up to 72% NTSC Touch panel 10-point capacitive touch panel Optical bonding tempered glass, 6H hardness Inputs (when not using a Raspberry Pi) Display – HDMI port [...] The post The “21.5-inch HMI All-in-One Touch Display” is made for the Raspberry Pi SBCs and Compute Modules appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-e79d878c434e424d</guid>
-      <pubDate>Fri, 11 Dec 2026 03:56:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Christmas Snowman Tea Light #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/10/christmas-snowman-tea-light-3dthursday-3dprinting/</link>
-      <description>Maxx_Designshares: Add a cozy Christmas atmosphere to your home with this delightful snowman tealight holder. The warm glow shining through the patterned surface creates a festive and charming accent for your winter decorations download the files on: https://makerworld.com/en/models/1966269-christmas-snowman-tea-light Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-1cd0c3c8a456884f</guid>
-      <pubDate>Fri, 11 Dec 2026 01:00:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>Jumbo Christmas Tree Light Hanging Bulb Vase Mode #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/10/jumbo-christmas-tree-light-hanging-bulb-vase-mode-3dthursday-3dprinting/</link>
-      <description>Shared by im.jackharvest on Maker World: These are VERY easy to make, and are FAST to print. Similar decor is sold at Walmart for $30 per bulb. Yuck! This one comes in 3 flavors: JUMBO (H2 Series Printers) MEGA (P1 Series Printers) I-THINK-I-CAN (A1 Mini) [Incoming] Download the files and learn more Every Thursday is […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-a19e68206cfc5fbd</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
