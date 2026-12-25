@@ -5,8 +5,40 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:45:08 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>MASS-ively Skeumorphic Interface Makes Digital Music Fun Again</title>
+      <link>https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/</link>
+      <description>There’s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-ea16a10526c139eb</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Experimental Demonstration of Electron–Photon Entanglement</title>
+      <link>https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/</link>
+      <description>In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-90c329994b1069e6</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Unwrapped a Raspberry Pi? Here’s what to do in your first hour, week, and beyond</title>
+      <link>https://www.raspberrypi.com/news/unwrapped-a-raspberry-pi-heres-what-to-do-in-your-first-hour-week-and-beyond/</link>
+      <description>Here is a guide of where to look for help, inspiration, and support during your first year with Raspberry Pi. The post Unwrapped a Raspberry Pi? Here’s what to do in your first hour, week, and beyond appeared first on Raspberry Pi.</description>
+      <category>raspberry-pi</category>
+      <guid isPermaLink="false">circuits-4bf24a2f1362b0c6</guid>
+      <pubDate>Fri, 25 Dec 2026 00:03:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>1802 Animated LED Face Card Blinks Without Code</title>
+      <link>https://makezine.com/projects/1802-animated-face-card-blinks-without-code/</link>
+      <description>The 1802 is a classic microprocessor that controls this animated face LED face without any lines of code! The post 1802 Animated LED Face Card Blinks Without Code appeared first on Make: DIY Projects and Ideas for Makers.</description>
+      <category>makezine</category>
+      <guid isPermaLink="false">circuits-78ee6dcc15132754</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Hark! The Cosmic Particles Sing</title>
       <link>https://www.hackster.io/news/hark-the-cosmic-particles-sing-d2e825430060</link>
@@ -774,38 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-b314e5a1bb3f1cad</guid>
       <pubDate>Sat, 12 Dec 2026 14:30:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Dreamy Underwater World, in a 97 kB HTML File</title>
-      <link>https://hackaday.com/2026/12/12/a-dreamy-underwater-world-in-a-97-kb-html-file/</link>
-      <description>[Noniv]’s Abyssal Garden is a fascinating demonstration of what is possible to pull off in a single, relatively small HTML file that doesn’t need any sort of installation and runs …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-d02f6c3fdc2e4de8</guid>
-      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>UP WCL Review – A Wildcat Lake credit card-sized, industrial SBC tested with Ubuntu 26.04</title>
-      <link>https://www.cnx-software.com/2026/12/12/up-wcl-review-a-wildcat-lake-credit-card-sized-industrial-sbc-tested-with-ubuntu-26-04/</link>
-      <description>AAEON sent me a sample of the credit-card-sized UP WCL industrial Wildcat Lake SBC for review. After unboxing, I’ll check system information and run several benchmarks before testing features, including the AI Boost NPU, and measuring the power consumption. AAEON UP WCL unboxing I received two packages: a white package for a 12V/6A (72W) power adapter and the retail package for the UP WCL board itself. I specifically received the SKU with 8GB of RAM and 128GB UFS storage. The exact Intel Core Series-3 CPU is not mentioned, but the part number (UP-WCL01-A10-304-08128) makes it clear I’ve got an Intel Core 3 304 system here. The white package comes with an FJ 12V/6A power supply and a power cable with two wires and a lockable connector. The UP WCL comes with a safety manual and a small zip bag with standoffs and screws. The board features a green 2-pin terminal [...] The post UP WCL Review – A Wildcat Lake credit card-sized, industrial SBC tested with Ubuntu 26.04 appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-ca0b4a71db469f6d</guid>
-      <pubDate>Sat, 12 Dec 2026 05:01:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>EEVblog 1790 – It’s Alive! Sharp X68000 Restoration Part 2</title>
-      <link>https://www.eevblog.com/2026/12/12/eevblog-1790-its-alive-sharp-x68000-restoration-part-2/</link>
-      <description>Part 2 of restoring the 1987 Sharp X68000 personal computer. It’s alive! 00:00 – Part 2 X68000 Boogaloo 02:03 – Powering up via the base PCB 03:14 – 5V ain’t 5V 05:47 – No more fart arsing arounf! 09:12 – Logic Probe time! 11:43 – The pesky +5V standby 13:39 – Time to dust off …</description>
-      <category>eevblog</category>
-      <guid isPermaLink="false">circuits-ed3497896c7bb611</guid>
-      <pubDate>Sat, 12 Dec 2026 04:12:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>EEVblog 1789 – Sharp X68000 Restoration – Part 1</title>
-      <link>https://www.eevblog.com/2026/12/12/eevblog-1789-sharp-x68000-restoration-part-1/</link>
-      <description>Looking at restoring a classic 1987 Sharp X68000 personal computer, the most powerful graphic and gaming computer of the 1980’s. Part 1 is a teardown and Dave and Sagan look at seeing if the main processor boots. Basically just bumbing around having fun! 00:00 – An original Sharp X68000 from 1987 07:30 – Power supply …</description>
-      <category>eevblog</category>
-      <guid isPermaLink="false">circuits-d855241745a8af7a</guid>
-      <pubDate>Sat, 12 Dec 2026 03:45:06 +0000</pubDate>
     </item>
   </channel>
 </rss>
