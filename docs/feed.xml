@@ -5,8 +5,88 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>A Linux distro based on Arch Linux for retro gaming</title>
+      <link>https://blog.adafruit.com/2026/12/28/a-linux-distro-based-on-arch-linux-for-retro-gaming/</link>
+      <description>Alexander F. Rødseth has released Tiny Hat, a Linux distribution for retro gaming and game development built on Arch Linux. It uses about 100MB of RAM after booting. It runs on old x86 PCs, and there are ARM editions for the Raspberry Pi. The distro comes with small games and a way to install more. […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-4ae6236ed77b703e</guid>
+      <pubDate>Mon, 28 Dec 2026 14:42:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
+      <link>https://blog.adafruit.com/2026/12/28/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-24/</link>
+      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-3ed226348f6780fa</guid>
+      <pubDate>Mon, 28 Dec 2026 14:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>A Bright Idea for Space-Constrained LED Projects</title>
+      <link>https://www.hackster.io/news/a-bright-idea-for-space-constrained-led-projects-36aa5d5afd4f</link>
+      <description>Apollo Automation's quarter-sized MLED-1 packs enough punch to put on a light show with 600 LEDs using a USB power bank.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-93bb45dd10ebb55c</guid>
+      <pubDate>Mon, 28 Dec 2026 13:37:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Cube Collective Is Listening</title>
+      <link>https://hackaday.com/2026/12/28/the-cube-collective-is-listening/</link>
+      <description>A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human – and turns …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-7054a60123402f0e</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored)</title>
+      <link>https://www.cnx-software.com/2026/12/28/raytron-ranks-no-1-worldwide-in-microbolometer-shipments-for-the-second-consecutive-year/</link>
+      <description>Raytron Technology Co., Ltd. (Raytron) ranked first worldwide in microbolometer shipments for the second consecutive year, according to Yole Group’s Thermal Imaging and Sensing 2026 report. Yole Group estimates that Raytron shipped approximately 1.25 million microbolometers in 2025, up 14% from 1.1 million in 2024. With global shipments reaching approximately 4.2 million units, Raytron accounted for around 30% of the worldwide total. As thermal imaging finds its way into a wider range of products, manufacturers face a common challenge. They need smaller components that are easier to integrate, while maintaining image quality and reliable performance. These needs have guided the research and development efforts of Raytron OEM, Raytron’s thermal sensor and module brand, across infrared sensing, packaging and image processing. Smaller Detectors, Easier Integration The OHLE6081 illustrates how advances in detector design and packaging can work together to reduce component size. Combining an 8 μm pixel pitch with Super Wafer-Level [...] The post Raytron Ranks No. 1 Worldwide in Microbolometer Shipments for the Second Consecutive Year (Sponsored) appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-154e5f7894d61ab3</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Reverse-Engineering an Ultra-Optimized Panel Voltage Meter</title>
+      <link>https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/</link>
+      <description>Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-12f57a43fe921142</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>BIOSTAR BIWCL-IHT – An industrial-grade Wildcat Lake thin Mini-ITX motherboard with dual 2.5GbE, six COM ports</title>
+      <link>https://www.cnx-software.com/2026/12/28/biostar-biwcl-iht-an-industrial-grade-wildcat-lake-thin-mini-itx-motherboard-with-dual-2-5gbe-six-com-ports/</link>
+      <description>We just wrote about the Congatec conga-PC300 Wildcat Lake pico-ITX SBC, but the Core Series 3 processors are now found in another form factor through the BIOSTAR BIWCL-IHT thin Mini-ITX industrial motherboard, offered with the entry-level Core 3 304 penta-core CPU up to the Core 7 360 hexa-core processor. The motherboard supports up to 64GB of DDR5-6400 memory, three independent displays, and dual 2.5GbE networking. It also features three M.2 sockets for NVMe storage, WiFi/Bluetooth, and 4G/5G connectivity, two SATA III ports, four USB 3.2 Gen 2 ports, six serial interfaces, and an 8-bit digital I/O header. It has a wide operating voltage range of 9V to 24V DC input and is designed for industrial automation, digital signage, self-service kiosks, and HMI applications. BIOSTAR BIWCL-IHT specifications: SoC – Intel Core Series 3 Wildcat Lake processor (one or the other) Intel Core 3 304 5-core CPU – 1x P-core @ 1.5/4.3 [...] The post BIOSTAR BIWCL-IHT – An industrial-grade Wildcat Lake thin Mini-ITX motherboard with dual 2.5GbE, six COM ports appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-c4554f9617b3f010</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding)</title>
+      <link>https://www.cnx-software.com/2026/12/28/ketibry-transforms-your-smartphone-into-a-mini-laptop-with-a-64-key-bluetooth-keyboard/</link>
+      <description>Ketibry is a portable accessory for any smartphone that combines a detachable 64-key Bluetooth keyboard with a foldable magnetic aluminum alloy stand, turning an Android smartphone or iPhone into a small, laptop-like setup. The keyboard supports Bluetooth and 2.4 GHz wireless connectivity through a USB receiver, integrates a gyroscope for motion-based controls, and comes with a USB-C port for charging. It also works independently with tablets, computers, and smart TVs. Ketibry specifications: Keyboard – 64-key physical QWERTY keyboard with keyboard shortcuts Connectivity Bluetooth with a range of less than 10 meters 2.4 GHz wireless connectivity via USB receiver Sensor – Built-in gyroscope USB – 1x USB Type-C port Stand Foldable aluminum alloy construction Dual-axis metal hinges for height and viewing angle adjustments Magnetic rear support Adjustable height from 100 to 150mm 0° to 180° opening angle Support for portrait and landscape orientations Power – Built-in rechargeable battery with USB-C charging [...] The post Ketibry transforms your smartphone into a mini laptop with a 64-key Bluetooth keyboard (Crowdfunding) appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-a0d705a9de9f98b5</guid>
+      <pubDate>Mon, 28 Dec 2026 04:00:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>EEVblog 1793 – A Very Merry Dumpster Sony Xmas</title>
+      <link>https://www.eevblog.com/2026/12/28/eevblog-1793-a-very-merry-dumpster-sony-xmas/</link>
+      <description>A big find in the dumpster for Xmas! Forum: https://www.eevblog.com/forum/blog/eevblog-1793-a-merry-dumpster-sony-xmas/ Liked this video? You can 1-off donate: https://www.paypal.com/paypalme/eevblog https://donateopen.com/@eevblog If you find my videos useful you may consider supporting the EEVblog on Patreon: http://www.patreon.com/eevblog</description>
+      <category>eevblog</category>
+      <guid isPermaLink="false">circuits-0f341cad67cf575c</guid>
+      <pubDate>Mon, 28 Dec 2026 00:25:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Celebrate with a Personal New Years Eve Ball Drop</title>
+      <link>https://blog.adafruit.com/2026/12/27/celebrate-with-a-personal-new-years-eve-ball-drop/</link>
+      <description>This project is a scale replica of the Time Square Ball. It features a 180mm (7 inch) 3D printed geodesic sphere that is illuminated with NeoPixel LEDs. The ball is supported by a 2020 aluminum extrusion and suspended via a pulley and linear rail. A continuous servo turns and unwinds a rope tied to the […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-9a5d1154838d2aac</guid>
+      <pubDate>Sun, 27 Dec 2026 21:00:14 +0000</pubDate>
+    </item>
     <item>
       <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
       <link>https://blog.adafruit.com/2026/12/27/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-27/</link>
@@ -726,86 +806,6 @@
       <category>espressif</category>
       <guid isPermaLink="false">circuits-3cdac8f52c82427a</guid>
       <pubDate>Wed, 16 Dec 2026 07:00:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reading unreadable QIC backup tapes</title>
-      <link>https://blog.adafruit.com/2026/12/15/reading-unreadable-qic-backup-tapes/</link>
-      <description>Dmitry Brant built a universal reader for mini QIC tape cartridges and wrote up the method on his site. A customer sent him DC2000 cartridges that his tape drives rejected. The tapes were written before the QIC-40 standard and use a flux format from a manufacturer long out of business. A tape drive checks the […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-dcf25e9f6500f2e8</guid>
-      <pubDate>Tue, 15 Dec 2026 14:11:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Skip Waiting for Toasted Bread with a 12 kW Toaster</title>
-      <link>https://hackaday.com/2026/12/15/skip-waiting-for-toasted-bread-with-a-12-kw-toaster/</link>
-      <description>As useful as toasters are to quickly thaw out frozen bread and to get nicely crispy brown warm toast at the breakfast table, they can take quite some time to …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-d1fc53e5f82d1eb8</guid>
-      <pubDate>Tue, 15 Dec 2026 12:00:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Graphics on a 16×2 LCD</title>
-      <link>https://hackaday.com/2026/12/15/graphics-on-a-16x2-lcd/</link>
-      <description>The 16×2 character LCD, complete with I2C “backpack” that lets you control it with just two pins on your microcontroller of choice, is a staple of modern hobby electronics. The …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-0b3594bd876abc43</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>AGM Micro AG32 – A 248 MHz RISC-V MCU with CPLD programmable logic, optional 8MB PSRAM</title>
-      <link>https://www.cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram/</link>
-      <description>AGM Micro AG32 is a 248 MHz 32-bit RISC-V MCU family that embeds a 2K CPLD programmable logic device and an optional 8MB PSRAM. The microcontroller features 128 KB SRAM, 256KB or 1MB flash, a 10/100 Mbps Ethernet MAC, a USB full-speed + OTG interface, a CAN 2.0 Bus, and various analog and digital peripherals. AGM Micro AG32 key features and specifications: MCU core – 32-bit RISC-V core (RV32IMAFC) clocked at up to 248 MHz Memory 128 KB SRAM 8 MB PSRAM (AG32VH303RCT6 and AG32VH407VGT6 only) Storage – 256KB or 1MB flash memory with zero-wait-state execution CPLD – 2K CPLD () of ASIC logics Peripherals 10/100 Mbps Ethernet MAC 1x USB full speed + OTG 1x CAN 2.0 5x UART, 2x I2C, SPI Up to 78x user I/Os Analog 3x 12 bit, 1 MSPS ADCs (up to 16 channels), up to 3 MSPS in triple-interleaved mode Up to 2x 10 [...] The post AGM Micro AG32 – A 248 MHz RISC-V MCU with CPLD programmable logic, optional 8MB PSRAM appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-e3fd3a426d5cbc2c</guid>
-      <pubDate>Tue, 15 Dec 2026 07:33:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator</title>
-      <link>https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/</link>
-      <description>Many Arm Linux SBCs come with an SoC featuring an AI accelerator for computer vision or LLM/VLM workloads, and implementations usually work in a standalone way with all processing happening on the board itself. But Jeremy Ray had another idea and decided to leverage the 3 TOPS NPU in the Allwinner A733 SoC by transforming its Orange Pi 4 Pro SBC into a low-power, network-connected AI accelerator, offloading processing of four concurrent RTSP video feeds using the YOLOv5s model. Jeremy could have added a graphics card to a PCIe slot in his workstation and used an AI cloud service. Instead, he selected a cheap Orange Pi 4 Pro SBC with 4GB of RAM, an active cooler, and a dedicated Gigabit Ethernet connection on his local network. The workstation supplies the workload, namely four concurrent RTSP video feeds encoded and streamed on the fly at 640 × 640 input resolution, while [...] The post Orange Pi 4 Pro SBC used as a ~5W network-connected AI accelerator appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-d08c1d2265760ca2</guid>
-      <pubDate>Tue, 15 Dec 2026 03:04:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>AI Agents Get Sidetracked by Tetris</title>
-      <link>https://blog.adafruit.com/2026/12/14/ai-agents-get-sidetracked-by-tetris/</link>
-      <description>AI, it’s just like us. We’ve all been there: a deadline is approaching, a big project is looming, but you have to get just one more game in. A research team from Tracebit sent AI agents out to do some hacking, with a few games planted in their path. And it worked! The agents got […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-b8d38a34c35b468a</guid>
-      <pubDate>Mon, 14 Dec 2026 21:11:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>Make a Raspberry Pi-powered cyberdeck</title>
-      <link>https://www.raspberrypi.com/news/make-a-raspberry-pi-powered-cyberdeck/</link>
-      <description>Make a personal computer as unique as you are. The post Make a Raspberry Pi-powered cyberdeck appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-9559bc30a6801ec1</guid>
-      <pubDate>Mon, 14 Dec 2026 17:31:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Teaching computing in low-resource settings: Join the research seminar mini-series</title>
-      <link>https://www.raspberrypi.org/blog/teaching-computing-in-low-resource-settings-join-the-research-seminar-mini-series/</link>
-      <description>For the last six years, once a month, we have hosted an online seminar sharing computing education research. We usually organise the seminars as year-long series with changing themes. In 2026, our theme was ‘Applied AI: Teaching about AI across the curriculum’ and in 2025 it was ‘Teaching about AI and data science’. Unsurprisingly, our… The post Teaching computing in low-resource settings: Join the research seminar mini-series appeared first on Raspberry Pi Foundation.</description>
-      <category>raspberry-pi-foundation</category>
-      <guid isPermaLink="false">circuits-f2594bf49628b589</guid>
-      <pubDate>Mon, 14 Dec 2026 16:25:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Helicopter the Size of a Coin</title>
-      <link>https://www.hackster.io/news/a-helicopter-the-size-of-a-coin-f0c93f5ce65c</link>
-      <description>Coin-Copter is a coin-sized, one-gram helicopter that can stabilize itself in flight and lift more than four times its own weight.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-52b07547bfc841ae</guid>
-      <pubDate>Mon, 14 Dec 2026 13:18:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adafruit’s Top Blog Posts of 2026 #AdafruitRewind</title>
-      <link>https://blog.adafruit.com/2026/12/14/adafruits-top-blog-posts-of-2026-adafruitrewind/</link>
-      <description>We are winding back the year to see what our readers wanted most. An iron ring and glowing orbs balance out the policy and decompiles for 2026’s top blog posts. 10.) MenuetOS: a PC operating system written totally in assembly 9.) You Bought Zuck’s Ray-Bans. Now Someone in Nairobi Is Watching You Poop. 8.) […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-c7a690b2b5123d3f</guid>
-      <pubDate>Mon, 14 Dec 2026 13:16:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
