@@ -5,8 +5,64 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Turning an AirPod Into a 3D Controller</title>
+      <link>https://www.hackster.io/news/turning-an-airpod-into-a-3d-controller-c5e080b0011b</link>
+      <description>A clever AirPod hack lets you manipulate 3D models as if you were holding them in your hand — or by simply tilting your head.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-c57ba3ca3f1c1ea7</guid>
+      <pubDate>Wed, 30 Dec 2026 14:06:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Make a Mini-Mechanic Manikin</title>
+      <link>https://hackaday.com/2026/12/30/make-a-mini-mechanic-manikin/</link>
+      <description>It’s the morning after the day before, a new 3D printer appeared under the tree, and everything looks like a 3D printer project. If you have younglings who like robots …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-d4e40a56eba322a8</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Firefly Rockchip RK3572 hardware: 38×38 mm SoM with carrier board, and compact Edge AI SBC</title>
+      <link>https://www.cnx-software.com/2026/12/30/firefly-rockchip-rk3572-hardware-38x38-mm-som-with-carrier-board-and-compact-edge-ai-sbc/</link>
+      <description>About six months ago, we wrote about the Forlinx FET3572-C, the first SoM and dev board based on the Rockchip RK3572 mid-range HMI SoC, followed by the Mekotronics R52 fanless embedded PC earlier this month. Now, Firefly has launched the R3572A SBC and ICORE-3572Q38 SoM, both based on the same octa-core Cortex-A73/A53 processor with a Mali-G310 GPU and a 4 TOPS NPU. Both boards support up to 16GB of LPDDR4/LPDDR4X memory and 128GB of eMMC flash. The SBC also features dual Gigabit Ethernet, WiFi 6, Bluetooth 5.2, an M.2 2280 socket for NVMe or SATA SSDs, and HDMI and MIPI DSI display interfaces, while the 38x38mm SoM exposes most of the processor’s interfaces through two 100-pin high-density board-to-board connectors. Firefly ICORE-3572Q38 – Rockchip RK3572 system-on-module Specifications: SoC – Rockchip RK3572 Octa-core CPU – 2x Arm Cortex-A73 @ up to 2.2 GHz + 2x Arm Cortex-A53 @ up to 2.1 GHz [...] The post Firefly Rockchip RK3572 hardware: 38×38 mm SoM with carrier board, and compact Edge AI SBC appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-ca82d98d26fcfa51</guid>
+      <pubDate>Wed, 30 Dec 2026 09:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>NES/SNES Controllers Can Work on Apple II, No Hardware Mods Needed</title>
+      <link>https://hackaday.com/2026/12/30/nes-snes-controllers-can-work-on-apple-ii-no-hardware-mods-needed/</link>
+      <description>The Apple II design was very flexible, and people with a deeper knowledge of what happens under the hood can pull off some surprising tricks. For example, making unmodified Nintendo …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-f2446eafd7141d42</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator</title>
+      <link>https://www.cnx-software.com/2026/12/30/run-windows-95-freedos-dos-games-and-more-on-esp32-p4-pc-board-with-espc386-x86-emulator/</link>
+      <description>In February 2026, Olimex introduced the ESP32-P4-PC SBC powered by an ESP32-P4 dual-core RISC-V microcontroller with HDMI video output, Ethernet, four USB 2.0 ports, a 3.5mm audio jack, and more. Basically everything you need for a basic PC. But at the time, there was no proper PC-like software for the board. The situation has recently changed thanks to the Sylphide OS and Bare Metal, Do Stuff (BMDS) projects we covered last November. The ESPC386 PC emulator is an option that allows users to run Windows 95, Windows 3.1, FreeDOS 1.4, DOS games like Prince of Persia, and more through x86 emulation. The ESPC386 emulator builds up the tiny386 x86 emulator and the SLJIT Library just-in-time compiler library, and adds hardware support and “creature comforts” (improved usability). ESPC386 highlights: Hardware support – Olimex ESP32-P4-PC Display – 800×480 panel, or HDMI output up to1280×720 at 60 Hz Networking – Ethernet for web page [...] The post Run Windows 95, FreeDOS, DOS Games, and more on ESP32-P4-PC board with ESPC386 x86 emulator appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-5d95701a7f5bbd2c</guid>
+      <pubDate>Wed, 30 Dec 2026 07:37:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Classics, But: games you know, with one rule changed</title>
+      <link>https://blog.adafruit.com/2026/12/29/classics-but-games-you-know-with-one-rule-changed/</link>
+      <description>Hired Hands Games has released Classics, But, a collection of browser games that take familiar arcade and puzzle titles and change a single rule. Some of them swap the roles around, and others play close to the way people remember. The lineup includes Snake, Minesweeper, the Chrome dinosaur game, Flap, Road Crossing, Alien Invasion, Whack-a-Mole […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-d83cc9bd7d1f4c6a</guid>
+      <pubDate>Tue, 29 Dec 2026 22:27:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude Code designed a PCB, and it worked right away</title>
+      <link>https://blog.adafruit.com/2026/12/29/claude-code-designed-my-pcb-and-it-worked-right-away/</link>
+      <description>Martin has built an e-paper Zigbee sensor designed almost entirely by Claude Code, and the first assembled boards worked right away. He supplied the idea and the requirements, and the agent produced the schematic, the layout, the routing and a bill of materials with parts that JLCPCB stocks. A 2.9 inch e-paper display is paired […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-e44bea03ae6ff9e0</guid>
+      <pubDate>Tue, 29 Dec 2026 22:21:13 +0000</pubDate>
+    </item>
     <item>
       <title>What happened to Abit motherboards</title>
       <link>https://blog.adafruit.com/2026/12/29/what-happened-to-abit-motherboards/</link>
@@ -750,62 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-1ee45c1c19de60a2</guid>
       <pubDate>Thu, 17 Dec 2026 14:25:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Santa Claus SWORD #3Dprinting #3DThursday</title>
-      <link>https://blog.adafruit.com/2026/12/17/santa-claus-sword-3dprinting-3dthursday/</link>
-      <description>SEVALS2 Shares this great design for a Santa Sword! download the files on: https://makerworld.com/en/models/2088895-santa-claus-sword Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday we […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-2bacf1e0da6fefc5</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gridfinity Screw Organizer #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/17/gridfinity-screw-organizer-3dthursday-3dprinting/</link>
-      <description>Dingwerkshares: A compact Gridfinity-compatible organizer for screws, nuts, and washers. Keeps small fasteners sorted, visible, and easy to grab. Designed for makers, workshops, and electronics builds. ~1.8h, 1 plate. 5.0★ from 14 ratings. Stackable, modular. Workshop-essential pick for Adafruit’s maker audience — complements the Oct 29 Gridfinity Knife Block + Nov 5 Desktop Tool Organizer […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-f9db53bd9d93352c</guid>
-      <pubDate>Thu, 17 Dec 2026 13:50:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Powered by Raspberry Pi – a distinctive badge of quality</title>
-      <link>https://www.raspberrypi.com/news/powered-by-raspberry-pi-a-distinctive-badge-of-quality/</link>
-      <description>A distinctive badge of quality, our very own accreditation scheme is now an invaluable resource. The post Powered by Raspberry Pi – a distinctive badge of quality appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-7dc227a8c6315e1a</guid>
-      <pubDate>Thu, 17 Dec 2026 13:48:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Random Bits From Nuclear Decay Made Publicly Available</title>
-      <link>https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/</link>
-      <description>There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-2f6381459377aee8</guid>
-      <pubDate>Thu, 17 Dec 2026 12:00:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5</title>
-      <link>https://www.cnx-software.com/2026/12/17/odroid-r1-sbc-features-realtek-rtd1501-quad-core-cortex-a78-4k-multimedia-soc-up-to-4gb-lpddr5/</link>
-      <description>Hardkernel ODROID-R1 SBC is based on a Realtek RTD1501 SoC with four Cortex-A78 cores clocked at up to 2.0/2.3 GHz, an Arm Mali-G310 V5 GPU, and a 4K VPU, and should outperform Raspberry Pi 5 and Rockchip RK3588 boards in most workloads. The board comes with 2GB or 4GB of LPDDR5 memory, features an 8MB SPI flash for the bootloader, supports eMMC or M.2 NVMe storage, and offers HDMI 2.0 video output, 2.5GbE networking, four USB 3.2/2.0 ports, and two GPIO headers for expansion. ODROID-R1 specifications: SoC – Realtek RTD1501 CPU Quad-core Arm Cortex-A78 (ARMv8.2-A) clocked up to 2.0GHz (or up to 2.3GHz with user overclock setting) GPU – Arm Mali-G310 V5 with support for OpenGLES 3.2, Vulkan 1.1, OpenCL 2.0 VPU Decoder – 4K AV1, H.264/AVC, H.265/HEVC, VP9 Encoder – 4K H.265 and H.264 Simultaneous decoding and encoding supported System Memory – 2GB or 4GB 32-bit LPDDR5 Storage eMMC [...] The post ODROID-R1 SBC features Realtek RTD1501 quad-core Cortex-A78 4K multimedia SoC, up to 4GB LPDDR5 appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-f63cf4e9b715964c</guid>
-      <pubDate>Thu, 17 Dec 2026 10:20:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets</title>
-      <link>https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/</link>
-      <description>The AstroNav Nano from YoupSpace is a tiny open-source hardware flight computer and data logger for model rockets based on a Raspberry Pi RP2350A microcontroller, a TDK InvenSense ICM-45686 6-axis IMU, and a Bosch BMP581 barometric pressure sensor. Measuring just 16 x 13.6 mm, the board features 4MB of flash storage, a single parachute deployment channel, two RGB status LEDs, and GPIO expansion with support for UART, I2C, and PWM. The complete flight-ready assembly, including the board, battery, and 3D-printed holder, weighs about 10 grams. AstroNav Nano specifications: SoC – Raspberry Pi RP2350A CPU Dual-core Arm Cortex-M33 @ 150 MHz with Arm Trustzone, Secure boot OR Dual-core RISC-V Hazard3 @ 150 MHz Up to two cores can be used in any combination Memory – 520 KB on-chip SRAM Package – QFN-60 Storage – 4MB Winbond QSPI flash (2MB allocated to flight logs) USB – 8-pin FFC connector for an external [...] The post AstroNav Nano – A tiny RP2350A-powered open-source flight computer for model rockets appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-95215533074eb18b</guid>
-      <pubDate>Thu, 17 Dec 2026 07:57:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot</title>
-      <link>https://www.cnx-software.com/2026/12/17/kamrui-g2-pro-amd-ryzen-9-270-ai-mini-pc-review-part-1-specs-unboxing-teardown-and-first-boot/</link>
-      <description>We’ve received a sample of the KAMRUI G2 PRO mini PC for review. It’s powered by an AMD Ryzen 9 270 featuring an 8core/16-thread Zen 4 processor, Radeon 780M graphics (RDNA 3), and a Ryzen AI Engine that delivers up to 39 TOPS of AI processing performance (combined CPU, GPU, and NPU). Our sample is equipped with 32GB of LPDDR5-6400 RAM and a 1TB NVMe PCIe 4.0 SSD. The Windows 11 Pro mini PC supports up to 4 simultaneous displays via HDMI, DisplayPort, and USB4 Type-C ports, and features an OCuLink port for connecting an external graphics card (eGPU), three USB 3.2 Gen 2 Type-A ports, one USB 2.0 Type-A port, two 2.5GbE LAN ports, Wi-Fi 6E, and Bluetooth 5.2. We’ll start the review by checking out the specifications, going through an unboxing and a teardown to examine the internal components, and quickly booting the system into Windows 11 Pro. [...] The post KAMRUI G2 PRO (AMD Ryzen 9 270) AI mini PC review – Part 1: Specs, unboxing, teardown, and first boot appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-9d9a1f4db8c1a3be</guid>
-      <pubDate>Thu, 17 Dec 2026 07:08:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
