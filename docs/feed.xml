@@ -5,8 +5,72 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 14:45:06 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Found on a CD: The Source For Microsoft Windows 3.1</title>
+      <link>https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/</link>
+      <description>Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It’s purported to be the version shipped with …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-2640e1c75faf63aa</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Year 2026 in review, CNX Software stats, and what to expect in 2027</title>
+      <link>https://www.cnx-software.com/2026/12/31/year-2026-in-review-cnx-software-stats-and-what-to-expect-in-2027/</link>
+      <description>Last day of 2026 and last post of the year on CNX Software. It’s time to look back at key developments and notable products launched in 2026, share some CNX Software website traffic statistics, and look ahead to 2027. Year 2026 in Review When I published the year 2025 in review post, I wrote: “I don’t think it’s a good time for the Raspberry Pi 6, especially with the high RAM prices expected to linger for the rest of the year”. It ended up being even worse than expected, and the crazy high price of memory (and storage) is probably the story of 2026, killing many applications that benefited from low-cost SBCs. Instead, we got several price hikes from Raspberry Pi, notably in April and November, while NVIDIA increased the price of Jetson hardware in July, and the whole SBC market was impacted. Pine64 even decided to stop selling Linux [...] The post Year 2026 in review, CNX Software stats, and what to expect in 2027 appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-ea68ea8280194311</guid>
+      <pubDate>Thu, 31 Dec 2026 09:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>From the mail bag…</title>
+      <link>https://blog.adafruit.com/2026/12/31/from-the-mail-bag-820/</link>
+      <description>From the mail bag! I wanted to thank Adafruit because your company represents the type of learning that helped me grow in high school. I’ve always liked projects where I could connect code to something physical, test an idea, and learn by fixing what did not work the first time. Adafruit made electronics feel more […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-1f7eb133b9d8357f</guid>
+      <pubDate>Thu, 31 Dec 2026 06:30:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485</title>
+      <link>https://www.cnx-software.com/2026/12/31/compact-esp32-c5-1-channel-din-rail-relay-combines-dual-band-wi-fi-6-and-rs485/</link>
+      <description>Waveshare ESP32-C5-Relay-1CH-U is an industrial-grade ESP32-C5-based 1-channel DIN rail relay with an RS485 interface and dual-band WiFi 6 + Bluetooth LE (BLE) connectivity. The device is based on an ESP32-C5-WROOM-1U-N32R8 module with 8MB PSRAM and 32MB flash, and features terminal blocks for RS485, relay, and power (5-36V DC), an SMA antenna connector, an RTC with backup battery support, and a USB-C port for programming. Waveshare ESP32-C5-Relay-1CH-U specifications: Wireless module – Espressif Systems ESP32-C5-WROOM-1U-N32R8 SoC – ESP32-C5HR8 CPU Single-core 32-bit RISC-V processor @ up to 240 MHz Low-power RISC-V core @ 48 MHz acting as the main processor for power-sensitive applications Memory – 384 KB SRAM on-chip, 8MB PSRAM Storage – 320 KB ROM Wireless Connectivity Dual-band (2.4GHz/5 GHz) 802.11ax WiFi 6, with 802.11a/b/g/n WiFi 4 standard fallback Bluetooth 5.0 Low Energy (LE) 802.15.4 radio for Zigbee 3.0 and Thread 1.3 Storage – 32MB flash Antenna – IPEX antenna connector USB [...] The post Compact ESP32-C5 1-channel DIN rail relay combines dual-band Wi-Fi 6 and RS485 appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-49c202c7a896c132</guid>
+      <pubDate>Thu, 31 Dec 2026 04:46:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>CamThink EK410 – A fully integrated ESP32-C61-based 7.09-inch color e-paper display</title>
+      <link>https://www.cnx-software.com/2026/12/31/camthink-ek410-a-fully-integrated-esp32-c61-based-7-09-inch-color-e-paper-display/</link>
+      <description>CamThink is better known for its NeoEyes Edge AI cameras, but the company has now launched the EK410, a fully integrated 7.09-inch six-color e-paper display that offers WiFi 6 and Bluetooth 5.0 LE connectivity through an ESP32-C61 wireless MCU. The indoor wireless display comes with on-chip 2MB PSRAM, just enough to store a 1600×1200 image, 16MB flash for the firmware, a microSD card for data storage, various buttons for control, and an RGB LED for status. It is powered by a 5,000 mAh Li-polymer battery, rechargeable over USBC, and good for up to 6 months per charge (for one daily update). CamThink EK410 specifications: Wireless SoC – Espressif Systems ESP32-C61HR2 CPU – Single 32-bit RISC-V core clocked up to 160MHz Memory – 320KB SRAM, 2MB PSRAM Storage – 256KB flash Wireless WiFi 6 (802.11ax) Bluetooth LE 5.0 for provisioning through NeoLinker software Storage 16 MB NOR flash MicroSD card slot [...] The post CamThink EK410 – A fully integrated ESP32-C61-based 7.09-inch color e-paper display appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-fb435985e415ac3f</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Apple macOS 27 runs natively on ARM PCs via custom builds</title>
+      <link>https://blog.adafruit.com/2026/12/30/apple-macos-27-runs-natively-on-arm-pcs-via-custom-builds/</link>
+      <description>Jeff Geerling has macOS 27 running natively on a Raspberry Pi 5 and on a 128-core System76 Thelio Astra workstation, both with hardware-accelerated graphics. Apple’s XNU kernel runs directly on ARM processors from other makers. Two open-source projects do the groundwork. Project Malum boots macOS on the Raspberry Pi 5, and Pectin covers similar ground […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-345dae7e2985852c</guid>
+      <pubDate>Wed, 30 Dec 2026 22:34:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>QBasically – Basically QBASIC in your browser</title>
+      <link>https://blog.adafruit.com/2026/12/30/qbasically-basically-qbasic-in-your-browser/</link>
+      <description>QBasically is a recreation of QBASIC that runs in a web browser, with the blue editor screen from 1991. It handles graphics, sound and games, along with a few modern additions. The site is free to use and starts in the browser. A helper character called QBIT, pronounced “cube-it”, appears in the Learning Center and […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-00baee3d0f6489b9</guid>
+      <pubDate>Wed, 30 Dec 2026 22:30:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>The InMachines Open Source Metal 3D Printer Looks Very Promising</title>
+      <link>https://www.hackster.io/news/the-inmachines-open-source-metal-3d-printer-looks-very-promising-f544e5920eb8</link>
+      <description>InMachines just released the design for their open source OISK (Open Industrial Starter Kit) metal 3D printer and it looks really good.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-da12da87694a4fec</guid>
+      <pubDate>Wed, 30 Dec 2026 21:14:30 +0000</pubDate>
+    </item>
     <item>
       <title>Turning an AirPod Into a 3D Controller</title>
       <link>https://www.hackster.io/news/turning-an-airpod-into-a-3d-controller-c5e080b0011b</link>
@@ -742,70 +806,6 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-b7f625dd38992026</guid>
       <pubDate>Fri, 18 Dec 2026 13:00:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Line Follower Uses Reinforcement Learning</title>
-      <link>https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/</link>
-      <description>Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-d89e68c08362b29f</guid>
-      <pubDate>Fri, 18 Dec 2026 12:00:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Raspberry Pi Pico relay choir</title>
-      <link>https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/</link>
-      <description>A Raspberry Pi engineer's tinkering turned festively musical while experimenting with Pico boards. The post Raspberry Pi Pico relay choir appeared first on Raspberry Pi.</description>
-      <category>raspberry-pi</category>
-      <guid isPermaLink="false">circuits-572315c91cfcf66f</guid>
-      <pubDate>Fri, 18 Dec 2026 09:52:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fresh Baked Apple Pi Brings Back Hackintosh</title>
-      <link>https://hackaday.com/2026/12/18/fresh-baked-apple-pi-brings-back-hackintosh/</link>
-      <description>Not so long ago, back when Macs ran on Intel x86 CPUs, there was a thriving community of “Hackintosh” enthusiasts trying to run Curputino’s operating system on PC hardware. That’s …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-cdc78bef39745005</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software</title>
-      <link>https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/</link>
-      <description>The Pixel Pump 2 is an evolution of the original Pixel Pump open-source manual pick-and-place machine introduced in 2022, with a smaller vacuum pump and support for USB-C power and data. It’s now more than just a vacuum pump to pick and place SMT components, since Robins Tools now also offers modular SMD component magazines to keep parts organized and the Boardfactory companion desktop software allowing users to import all their projects for guidance during the assembly. Pixel Pump 2 pick-and-place machine highlights: Tactile silicone buttons and a multifunction rotary dial RGB ring light integrated into the rotary dial for state indication Supports up to two foot pedals Primary pedal: trigger vacuum Optional secondary pedal: advance to next component in software or trigger advanced functions Vacuum pump system Pen and set of vacuum nozzles covering all common SMD package sizes Heat-resistant and flexible silicone hose connecting the pen and the [...] The post Pixel Pump 2 speeds up small volume PCBA production with compact vacuum pump, SMD magazines, and desktop software appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-27bda366198c44f9</guid>
-      <pubDate>Fri, 18 Dec 2026 07:49:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mimic Christmas Ornament #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/17/mimic-christmas-ornament-3dthursday-3dprinting/</link>
-      <description>50ShadesOfPLA shares: The perfect Christmas ornament for all dnd players. download the files on: https://makerworld.com/en/models/3755876-mimic-christmas-ornament Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics projects integrated with 3D printed enclosures, brackets, and sculptures, so each Thursday […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-bda94b216bcbf4ab</guid>
-      <pubDate>Fri, 18 Dec 2026 01:00:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Designer Christmas Tea Light Ornament #3DThursday #3DPrinting</title>
-      <link>https://blog.adafruit.com/2026/12/17/designer-christmas-tea-light-ornament-3dthursday-3dprinting/</link>
-      <description>Shared by Maxx Design on Maker World: This designer tealight ornament adds a cozy sparkle to your Christmas decor. Its delicate openwork structure lets the light shine through and cast elegant patterns all around, creating a warm, festive highlight in any holiday setting. Download the files and learn more Every Thursday is #3dthursday here at […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-4ecbbc928c09f302</guid>
-      <pubDate>Fri, 18 Dec 2026 00:07:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Arduino Goes the Distance with UWB</title>
-      <link>https://www.hackster.io/news/arduino-goes-the-distance-with-uwb-067bb6250110</link>
-      <description>Arduino's new $36 UNO UWB Shield brings centimeter-accurate indoor positioning and ranging to the UNO Q.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-b45e55844a9b21e4</guid>
-      <pubDate>Thu, 17 Dec 2026 17:05:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>NEW GUIDE: Adafruit Newxie Nine Controller Board #AdafruitLearningSystem @Adafruit</title>
-      <link>https://blog.adafruit.com/2026/12/17/new-guide-adafruit-newxie-nine-controller-board-adafruitlearningsystem-adafruit/</link>
-      <description>The Newxie Nine is a 9″ x 1.25″ controller board that drives NINE Adafruit 1.14″ 240×135 Color Newxie TFT Displays. We originally designed it to either function as a TFT menorah (yes, technically a hannukiah because it has 9 not 7 lights), or a desk clock with animated digits. But there’s probably other ridiculous possibilities! […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-1ee45c1c19de60a2</guid>
-      <pubDate>Thu, 17 Dec 2026 14:25:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
