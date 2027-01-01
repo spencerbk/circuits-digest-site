@@ -5,8 +5,56 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:45:07 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Nanopositioner Precisely Slides to the Right, Slides to the Left</title>
+      <link>https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/</link>
+      <description>[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable, open source XYZ nanopositioner. Measuring …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-23a64bedbdb74482</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Blendy, CAD for Android</title>
+      <link>https://hackaday.com/2027/01/01/blendy-cad-for-android/</link>
+      <description>Running CAD on Android is one of those things that you don’t often do, and doesn’t sound entirely sane. However sometimes it’s very handy, which is where [Filip Polasik]’s free …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-eecce8ace72505cd</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Happy New Year, 2027! 🪩🥳</title>
+      <link>https://blog.adafruit.com/2026/12/31/happy-new-year-2027-%f0%9f%aa%a9%f0%9f%a5%b3/</link>
+      <description>Happy New Year from Adafruit! Cheers to our community, and here’s to a totally rad 2027. Keep it cool, curious and FUN 💾 in the year ahead! Replay the Hits of 2026</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-772a78cfb6e36bf7</guid>
+      <pubDate>Fri, 01 Jan 2027 04:59:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Raspberry Pi Zero/W, 2 Snap-Fit Case – PETG for Heat Resistance #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/31/raspberry-pi-zero-w-2-snap-fit-case-petg-for-heat-resistance-3dthursday-3dprinting/</link>
+      <description>Shared by Stamatis Sarlis on Maker World: Raspberry Pi Zero, Zero W, Zero 2/W case. Print with PETG for heat resistance. Download the files and learn more Every Thursday is #3dthursday here at Adafruit! The DIY 3D printing community has passion and dedication for making solid objects from digital models. Recently, we have noticed electronics […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-d66ee2aaf5752d1d</guid>
+      <pubDate>Fri, 01 Jan 2027 00:07:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Feather RP2040 USB Host Case – jfedor’s 2-Piece Snap Case #3DThursday #3DPrinting</title>
+      <link>https://blog.adafruit.com/2026/12/31/feather-rp2040-usb-host-case-jfedors-2-piece-snap-case-3dthursday-3dprinting/</link>
+      <description>Shared by jfedor on Printables: This is a case for Adafruit’s Feather RP2040 USB Host board. https://www.adafruit.com/product/5723 It uses M2x4 screws for attaching the board to the case and M2x8 flat head screws for keeping the top and bottom of the case together. Download the files and learn more Every Thursday is #3dthursday here at […]</description>
+      <category>adafruit-blog</category>
+      <guid isPermaLink="false">circuits-163fa0a57200097e</guid>
+      <pubDate>Thu, 31 Dec 2026 22:10:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>This DIY RGB Laser Project Is Amazing</title>
+      <link>https://www.hackster.io/news/this-diy-rgb-laser-project-is-amazing-544a4bc9e419</link>
+      <description>Ben Makes Everything built an incredible RGB laser projector for awesome laser shows.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-650b8fbbe0cec2e8</guid>
+      <pubDate>Thu, 31 Dec 2026 20:50:06 +0000</pubDate>
+    </item>
     <item>
       <title>Found on a CD: The Source For Microsoft Windows 3.1</title>
       <link>https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/</link>
@@ -22,6 +70,14 @@
       <category>cnx-software</category>
       <guid isPermaLink="false">circuits-ea68ea8280194311</guid>
       <pubDate>Thu, 31 Dec 2026 09:48:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>ESP32-P4X-C5-Core-Board User Guide</title>
+      <link>https://www.espressif.com/en/node/11827</link>
+      <description>Language English This user guide will help you get started with ESP32-P4X-C5-Core-Board and provide more in-depth information.latestThursday, December 31, 2026https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32p4/esp32-p4x-c5-core-board/user_guide.htmlSend add/update notification to subscribers: Product type: DevKitsDocument Type: GuideDoc Status: Show</description>
+      <category>espressif</category>
+      <guid isPermaLink="false">circuits-64baa23c558868b1</guid>
+      <pubDate>Thu, 31 Dec 2026 08:25:46 +0000</pubDate>
     </item>
     <item>
       <title>From the mail bag…</title>
@@ -750,62 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-7d10d28268ea05d3</guid>
       <pubDate>Sat, 19 Dec 2026 14:30:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>WiiDot: Porting the Godot Engine to the Nintendo Wii</title>
-      <link>https://hackaday.com/2026/12/19/wiidot-porting-the-godot-engine-to-the-nintendo-wii/</link>
-      <description>The Godot game engine is a pretty spiffy open source game engine, but tragically with one major flaw in that it does not support creating Nintendo Wii games. Fortunately [wiidev87] …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-1bd1539590ab2290</guid>
-      <pubDate>Sat, 19 Dec 2026 12:00:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>The Python on Microcontrollers Newsletter: subscribe for free</title>
-      <link>https://blog.adafruit.com/2026/12/19/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-19-2/</link>
-      <description>The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi). This ad-free, spam-free weekly email is filled with CircuitPython, MicroPython, and Python information that you may have missed, all in one place! You get a summary of all the software, events, projects, and the latest hardware worldwide once a week, no […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-bdcc93315a70c353</guid>
-      <pubDate>Sat, 19 Dec 2026 11:00:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>A Festive Ring Accelerator for the Holidays</title>
-      <link>https://hackaday.com/2026/12/19/a-festive-ring-accelerator-for-the-holidays/</link>
-      <description>The holidays are nearly upon us, and you know what that means — spending time with family and friends, overindulging in your favorite foods, and firing up the yuletide electromagnetic …read more</description>
-      <category>hackaday</category>
-      <guid isPermaLink="false">circuits-c4296a05b8d7077a</guid>
-      <pubDate>Sat, 19 Dec 2026 09:00:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers</title>
-      <link>https://makezine.com/article/digital-fabrication/laser-cutting-digital-fabrication/creality-falcon-t1-laser-multitools-arent-just-for-3d-printers/</link>
-      <description>Creality’s Falcon T1 laser cutter has fantastically capable hardware, but the documentation has room to improve. The post Creality Falcon T1 Laser – Multitools Aren’t Just for 3D Printers appeared first on Make: DIY Projects and Ideas for Makers.</description>
-      <category>makezine</category>
-      <guid isPermaLink="false">circuits-497d90d070a88631</guid>
-      <pubDate>Fri, 18 Dec 2026 23:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Open-source FPGA board uses Lattice iCE40UP5K</title>
-      <link>https://blog.adafruit.com/2026/12/18/open-source-fpga-board-uses-lattice-ice40up5k/</link>
-      <description>chipfoundry has designed the TT06-FPGA-ICE40UP5K, an open-source FPGA breakout board built around the Lattice iCE40UP5K-SG48I. It’s a standalone platform for trying out FPGA designs and it can host Tiny Tapeout ASIC projects. The board uses a four-layer PCB and measures 50x53mm. A 24MHz clock source and an AP2112K-1.2 voltage regulator support the FPGA. The board […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-9abb2666c1c70b1f</guid>
-      <pubDate>Fri, 18 Dec 2026 22:30:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>New Learn Guide: Calendar Printer on Fruit Jam #Tools #AdafruitLearningSystem</title>
-      <link>https://blog.adafruit.com/2026/12/18/new-learn-guide-calendar-printer-on-fruit-jam-tools-adafruitlearningsystem/</link>
-      <description>If you like the structure of a monthly calendar, but don’t like having to buy new ones every year, this project is for you. This calendar maker app runs on the Adafruit Fruit Jam and can generate calendar pages for any month and year. You can customize the style and color of your calendar. Birthdays […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-e237a9e5ef188583</guid>
-      <pubDate>Fri, 18 Dec 2026 14:41:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor</title>
-      <link>https://www.cnx-software.com/2026/12/18/spotpear-rpi-cm0-to-pi3b-a-raspberry-pi-cm0-based-sbc-in-raspberry-pi-3b-form-factor/</link>
-      <description>SpotPear has introduced the RPi CM0 to PI3B, a Raspberry Pi 3 Model B/B+ form factor single-board computer (SBC) based on the Raspberry Pi Compute Module Zero (CM0) with the same Raspberry Pi RP3A0 system-in-package (SiP) found in the Raspberry Pi Zero 2 W. The board features 512MB LPDDR2 RAM, a microSD card slot, a full-size HDMI port, four USB 2.0 Type-A ports, a Fast Ethernet RJ45 port, a 3.5mm headphone jack, MIPI CSI and DSI connectors, and a color-coded 40-pin Raspberry Pi GPIO header, with most connectors located in the same positions as on the original Raspberry Pi 3B/3B+. SpotPear RPi CM0 to PI3B specifications: System-on-Module – Raspberry Pi Compute Module Zero (CM0 Lite) SiP – Raspberry Pi RP3A0 CPU – Quad-core Arm Cortex-A53 processor @ 1.0 GHz GPU – Broadcom VideoCore IV System Memory – 512MB LPDDR2 SDRAM Wireless – 2.4 GHz 802.11 b/g/n WiFi 4 and Bluetooth [...] The post SpotPear RPi CM0 to PI3B – A Raspberry Pi CM0-based SBC in Raspberry Pi 3B form factor appeared first on CNX Software - Embedded Systems News.</description>
-      <category>cnx-software</category>
-      <guid isPermaLink="false">circuits-b7f625dd38992026</guid>
-      <pubDate>Fri, 18 Dec 2026 13:00:48 +0000</pubDate>
     </item>
   </channel>
 </rss>
