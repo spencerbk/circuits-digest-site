@@ -5,8 +5,40 @@
     <link>https://spencerbk.github.io/circuits-digest-site/feed.xml</link>
     <description>Daily Circuits Digest feed</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:45:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:45:06 +0000</lastBuildDate>
     <generator>news-digest/0.1.0</generator>
+    <item>
+      <title>Click Companion to Satisfy the Mechanical Itch on the Go</title>
+      <link>https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/</link>
+      <description>There’s not much more satisfying than the good ole’ click from a mechanical keyboard. Ever had an itch to bring the keyboard with you? Probably not, but why not just …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-af5c33458d241436</guid>
+      <pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Open Source DIY Smart Candle</title>
+      <link>https://hackaday.com/2027/01/02/open-source-diy-smart-candle/</link>
+      <description>There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve this problem. [Localized Tech] …read more</description>
+      <category>hackaday</category>
+      <guid isPermaLink="false">circuits-9553576c83531a78</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core</title>
+      <link>https://www.cnx-software.com/2027/01/02/nucode-nu-54v-dk-nrf54l15-board-is-supported-by-an-open-source-zephyr-based-arduino-core/</link>
+      <description>NUCODE NU-54V DK is a Nordic Semiconductor nRF54L15 board based on the company’s NU-54V wireless module offering Bluetooth LE (BLE) 6.0, NFC, Thread, Zigbee, and Matter connectivity. The Arduino-programmable board features two 30-pin GPIO headers, a Qwiic I2C connector, a Cortex Debug connector, SWD through holes, a USB-C port for power and programming, and a few buttons and LEDs. NUCODE NU-54V DK specifications Wireless Module – NUCODE NU-54V Wireless MCU – Nordic Semi nRF54L15 wireless SoC CPU Arm Cortex-M33 @ up to 128 MHz RISC-V coprocessor for “software-defined peripheral” Memory – 256 KB SRAM Storage – 1.5MB Non-volatile Memory (NVM) Wireless Bluetooth LE 6.0 (includes Channel Sounding) Thread, Zigbee (IEEE 802.15.4-2020) Matter Amazon Sidewalk Proprietary 2.4 GHz protocols with a new 4 Mbps mode NFC support Antenna – TE Connectivity chip antenna; Note: an IPEX version of the module is also available, but not used on the devkit Dimensions – About 17 [...] The post NUCODE NU-54V DK nRF54L15 board is supported by an open-source Zephyr-based Arduino Core appeared first on CNX Software - Embedded Systems News.</description>
+      <category>cnx-software</category>
+      <guid isPermaLink="false">circuits-2ddee0e17539157d</guid>
+      <pubDate>Sat, 02 Jan 2027 04:55:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Turn an ESP32 Into a Tiny Desktop Computer</title>
+      <link>https://www.hackster.io/news/turn-an-esp32-into-a-tiny-desktop-computer-8c3dab11f361</link>
+      <description>Espix gives inexpensive ESP32 microcontrollers a Unix-like operating system, complete with SSH, installable apps, and a graphical desktop.</description>
+      <category>hackster-news</category>
+      <guid isPermaLink="false">circuits-b6e15c3dc4d22414</guid>
+      <pubDate>Fri, 01 Jan 2027 20:26:27 +0000</pubDate>
+    </item>
     <item>
       <title>Nanopositioner Precisely Slides to the Right, Slides to the Left</title>
       <link>https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/</link>
@@ -774,38 +806,6 @@
       <category>adafruit-blog</category>
       <guid isPermaLink="false">circuits-0e1f9140e30829ef</guid>
       <pubDate>Sun, 20 Dec 2026 02:00:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adafruit Weekly Editorial Round-Up: Adafruit Holiday Shipping 2026, CERN releases its KiCad component libraries, &amp; more!</title>
-      <link>https://blog.adafruit.com/2026/12/19/adafruit-weekly-editorial-round-up-adafruit-holiday-shipping-2026-cern-releases-its-kicad-component-libraries-m-ore/</link>
-      <description>ADAFRUIT WEEKLY EDITORIAL ROUND-UP We’ve got so much happening here at Adafruit that it’s not always easy to keep up! Don’t fret, we’ve got you covered. Each week we’ll be posting a handy round-up of what we’ve been up to, ranging from learn guides to blog articles, videos, and more. CERN releases its KiCad component […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-1fed128d57da7a93</guid>
-      <pubDate>Sat, 19 Dec 2026 22:28:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Give the Gift that Let’s Them Decide, An Adafruit Gift Certificate</title>
-      <link>https://blog.adafruit.com/2026/12/19/give-the-gift-that-lets-them-decide-an-adafruit-gift-certificate/</link>
-      <description>If you are overthinking a gift to give to the tinkerer who has it all, put the decision making in their court and get them an Adafruit Gift Certificate. No shipping delays or gift wrapper paper cuts required!</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-99739d5c88cd2ace</guid>
-      <pubDate>Sat, 19 Dec 2026 21:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Taking Multiplication Out of the AI Equation</title>
-      <link>https://www.hackster.io/news/taking-multiplication-out-of-the-ai-equation-a67151e8f8b9</link>
-      <description>By eliminating matrix multiplication and using brain-inspired chips, researchers got an LLM to generate 100 tokens per second on just 2.5 W.</description>
-      <category>hackster-news</category>
-      <guid isPermaLink="false">circuits-d4df78808af08a10</guid>
-      <pubDate>Sat, 19 Dec 2026 16:36:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Altair 8800 kits went on sale December 19, 1974</title>
-      <link>https://blog.adafruit.com/2026/12/19/altair-8800-kits-went-on-sale-december-19-1974/</link>
-      <description>Dave Farquhar, writing at The Silicon Underground, marks the day MITS started selling Altair 8800 kits, December 19, 1974. It was the first commercially successful personal computer, and the cover of Popular Electronics helped sell it. The kit cost $439. A data terminal gave the Altair its keyboard and display. The front-panel switches also programmed […]</description>
-      <category>adafruit-blog</category>
-      <guid isPermaLink="false">circuits-7d10d28268ea05d3</guid>
-      <pubDate>Sat, 19 Dec 2026 14:30:42 +0000</pubDate>
     </item>
   </channel>
 </rss>
